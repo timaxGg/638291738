@@ -1,9 +1,9 @@
 {
- "id": "b-2026-11-28-mittags",
+ "id": "b-2026-11-28-abends",
  "datum": "2026-11-28",
- "slot": "mittags",
- "erstellt": "2026-11-28T12:17:08Z",
- "markt": "Am Wochenende ruhen die Börsen; seit dem Morgen gibt es keine neuen marktbewegenden Meldungen. Die Wall Street hat eine verkürzte Woche mit dem stärksten Wochengewinn seit mehr als einem Jahr beendet, getragen von einer Erholung der KI- und Chipwerte, und der DAX gewann gut 2,5 %. Als Entwarnung gilt das noch nicht: Der Nasdaq liegt weiter unter seinem Oktober-Hoch, und nächste Woche folgen die Wahl in Spanien, Cyber Monday und am 4. Dezember der US-Arbeitsmarktbericht.",
+ "slot": "abends",
+ "erstellt": "2026-11-28T18:16:08Z",
+ "markt": "Am Samstagabend ruhen die Börsen, und seit dem Mittag sind keine neuen marktbewegenden Meldungen zu den ausgewählten Werten erschienen. Die Wall Street hat eine verkürzte Woche mit dem stärksten Wochengewinn seit mehr als einem Jahr beendet, getragen von einer Erholung der KI- und Chipwerte, und der DAX gewann gut 2,5 %. Als Entwarnung gilt das noch nicht: Der Nasdaq liegt weiter unter seinem Oktober-Hoch, und nächste Woche folgen die Wahl in Spanien, Cyber Monday und am 4. Dezember der US-Arbeitsmarktbericht.",
  "marktQuellen": [
   {
    "t": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
