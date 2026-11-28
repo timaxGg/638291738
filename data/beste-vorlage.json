@@ -1,8 +1,8 @@
 {
- "id": "b-2026-11-28-mittags",
+ "id": "b-2026-11-28-abends",
  "datum": "2026-11-28",
- "slot": "mittags",
- "erstellt": "2026-11-28T11:40:42.703Z",
+ "slot": "abends",
+ "erstellt": "2026-11-28T17:40:44.524Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -736,28 +736,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       8.72
-      ],
-      [
-       "17:00",
-       8.736
-      ],
-      [
-       "17:15",
-       8.73
-      ],
-      [
-       "17:30",
-       8.758
-      ],
-      [
-       "17:35",
-       8.758
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1.9,
     "rechenRang": 1
@@ -1417,28 +1396,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       186.35
-      ],
-      [
-       "17:00",
-       186.7
-      ],
-      [
-       "17:15",
-       187
-      ],
-      [
-       "17:30",
-       187.05
-      ],
-      [
-       "17:35",
-       187.05
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 2
@@ -1978,48 +1936,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:55",
-       111.7
-      ],
-      [
-       "17:10",
-       111.6
-      ],
-      [
-       "17:25",
-       111.33
-      ],
-      [
-       "17:40",
-       111.2815
-      ],
-      [
-       "17:55",
-       111.61
-      ],
-      [
-       "18:10",
-       111.23
-      ],
-      [
-       "18:25",
-       111.38
-      ],
-      [
-       "18:40",
-       111.14
-      ],
-      [
-       "20:45",
-       111.26
-      ],
-      [
-       "22:00",
-       111.71
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 3
@@ -2554,52 +2471,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:45",
-       120.59
-      ],
-      [
-       "17:00",
-       120.37
-      ],
-      [
-       "17:15",
-       120.27
-      ],
-      [
-       "17:30",
-       120.26
-      ],
-      [
-       "17:45",
-       120.2988
-      ],
-      [
-       "18:00",
-       120.53
-      ],
-      [
-       "18:15",
-       120.44
-      ],
-      [
-       "18:30",
-       120.6263
-      ],
-      [
-       "18:45",
-       120.44
-      ],
-      [
-       "19:00",
-       120.06
-      ],
-      [
-       "20:50",
-       120.06
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.2,
     "rechenRang": 4
@@ -3139,48 +3011,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:50",
-       155.36
-      ],
-      [
-       "17:05",
-       155.265
-      ],
-      [
-       "17:20",
-       154.53
-      ],
-      [
-       "17:35",
-       154.18
-      ],
-      [
-       "17:50",
-       154.115
-      ],
-      [
-       "18:05",
-       154.69
-      ],
-      [
-       "18:20",
-       154.125
-      ],
-      [
-       "18:35",
-       153.16
-      ],
-      [
-       "18:50",
-       154.495
-      ],
-      [
-       "21:55",
-       152.98
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 5
@@ -3722,74 +3553,6 @@
      },
      "heute": [
       [
-       "16:45",
-       126.98
-      ],
-      [
-       "17:00",
-       127.1396
-      ],
-      [
-       "17:15",
-       126.96
-      ],
-      [
-       "17:30",
-       127.01
-      ],
-      [
-       "17:45",
-       126.84
-      ],
-      [
-       "18:00",
-       126.685
-      ],
-      [
-       "18:15",
-       126.7875
-      ],
-      [
-       "18:30",
-       127.02
-      ],
-      [
-       "18:45",
-       127.02
-      ],
-      [
-       "19:00",
-       127.24
-      ],
-      [
-       "19:25",
-       127.0594
-      ],
-      [
-       "19:45",
-       127.355
-      ],
-      [
-       "20:15",
-       127.24
-      ],
-      [
-       "20:40",
-       127.29
-      ],
-      [
-       "21:20",
-       127.47
-      ],
-      [
-       "21:40",
-       127.61
-      ],
-      [
-       "22:00",
-       127.85
-      ],
-      [
        "22:55",
        127.7
       ]
@@ -4328,52 +4091,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:45",
-       457.695
-      ],
-      [
-       "17:00",
-       457.94
-      ],
-      [
-       "17:15",
-       457.48
-      ],
-      [
-       "17:30",
-       458.22
-      ],
-      [
-       "17:45",
-       458.21
-      ],
-      [
-       "18:00",
-       457.795
-      ],
-      [
-       "18:15",
-       457.3
-      ],
-      [
-       "18:30",
-       458.13
-      ],
-      [
-       "18:45",
-       456.46
-      ],
-      [
-       "19:00",
-       458.3
-      ],
-      [
-       "21:00",
-       466.06
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.8,
     "rechenRang": 7
@@ -4922,84 +4640,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:45",
-       396.855
-      ],
-      [
-       "17:00",
-       398.05
-      ],
-      [
-       "17:15",
-       397.89
-      ],
-      [
-       "17:30",
-       397.53
-      ],
-      [
-       "17:45",
-       395.96
-      ],
-      [
-       "18:00",
-       393.48
-      ],
-      [
-       "18:15",
-       393.355
-      ],
-      [
-       "18:30",
-       395.465
-      ],
-      [
-       "18:45",
-       394.9625
-      ],
-      [
-       "19:00",
-       397.5
-      ],
-      [
-       "19:15",
-       398.5
-      ],
-      [
-       "19:35",
-       399
-      ],
-      [
-       "19:50",
-       399.7
-      ],
-      [
-       "20:05",
-       399.21
-      ],
-      [
-       "20:25",
-       399.1
-      ],
-      [
-       "20:55",
-       399.1
-      ],
-      [
-       "21:25",
-       399.5
-      ],
-      [
-       "22:05",
-       400
-      ],
-      [
-       "22:15",
-       399.52
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -3.9,
     "rechenRang": 8
@@ -5534,52 +5175,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:50",
-       61.8
-      ],
-      [
-       "17:05",
-       61.8
-      ],
-      [
-       "17:20",
-       61.6
-      ],
-      [
-       "17:35",
-       61.5
-      ],
-      [
-       "17:50",
-       61.81
-      ],
-      [
-       "18:05",
-       61.48
-      ],
-      [
-       "18:20",
-       61.47
-      ],
-      [
-       "18:35",
-       61.2
-      ],
-      [
-       "18:50",
-       61.46
-      ],
-      [
-       "19:25",
-       61.6
-      ],
-      [
-       "21:55",
-       61.55
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -3.6,
     "rechenRang": 9
@@ -6234,28 +5830,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       27.52
-      ],
-      [
-       "17:00",
-       27.53
-      ],
-      [
-       "17:15",
-       27.5
-      ],
-      [
-       "17:30",
-       27.46
-      ],
-      [
-       "17:37",
-       27.46
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.3,
     "rechenRang": 10
@@ -6792,52 +6367,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:45",
-       120.59
-      ],
-      [
-       "17:00",
-       120.37
-      ],
-      [
-       "17:15",
-       120.27
-      ],
-      [
-       "17:30",
-       120.26
-      ],
-      [
-       "17:45",
-       120.2988
-      ],
-      [
-       "18:00",
-       120.53
-      ],
-      [
-       "18:15",
-       120.44
-      ],
-      [
-       "18:30",
-       120.6263
-      ],
-      [
-       "18:45",
-       120.44
-      ],
-      [
-       "19:00",
-       120.06
-      ],
-      [
-       "20:50",
-       120.06
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.2,
     "rechenRang": 1
@@ -7492,28 +7022,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       27.52
-      ],
-      [
-       "17:00",
-       27.53
-      ],
-      [
-       "17:15",
-       27.5
-      ],
-      [
-       "17:30",
-       27.46
-      ],
-      [
-       "17:37",
-       27.46
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.3,
     "rechenRang": 2
@@ -8048,60 +7557,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:50",
-       1096.475
-      ],
-      [
-       "17:05",
-       1095.15
-      ],
-      [
-       "17:20",
-       1094.3
-      ],
-      [
-       "17:35",
-       1093.55
-      ],
-      [
-       "17:50",
-       1095.575
-      ],
-      [
-       "18:05",
-       1096.97
-      ],
-      [
-       "18:20",
-       1098.051
-      ],
-      [
-       "18:35",
-       1099.435
-      ],
-      [
-       "18:50",
-       1099.14
-      ],
-      [
-       "19:05",
-       1097
-      ],
-      [
-       "20:15",
-       1097.89
-      ],
-      [
-       "20:35",
-       1099
-      ],
-      [
-       "21:55",
-       1098.6
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1.4,
     "rechenRang": 3
@@ -8756,28 +8212,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       8.72
-      ],
-      [
-       "17:00",
-       8.736
-      ],
-      [
-       "17:15",
-       8.73
-      ],
-      [
-       "17:30",
-       8.758
-      ],
-      [
-       "17:35",
-       8.758
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1.9,
     "rechenRang": 4
@@ -9317,48 +8752,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:55",
-       111.7
-      ],
-      [
-       "17:10",
-       111.6
-      ],
-      [
-       "17:25",
-       111.33
-      ],
-      [
-       "17:40",
-       111.2815
-      ],
-      [
-       "17:55",
-       111.61
-      ],
-      [
-       "18:10",
-       111.23
-      ],
-      [
-       "18:25",
-       111.38
-      ],
-      [
-       "18:40",
-       111.14
-      ],
-      [
-       "20:45",
-       111.26
-      ],
-      [
-       "22:00",
-       111.71
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 5
@@ -9914,78 +9308,6 @@
      },
      "heute": [
       [
-       "16:55",
-       131.96
-      ],
-      [
-       "17:10",
-       132.06
-      ],
-      [
-       "17:25",
-       132.06
-      ],
-      [
-       "17:40",
-       132.31
-      ],
-      [
-       "17:55",
-       132.41
-      ],
-      [
-       "18:10",
-       132.65
-      ],
-      [
-       "18:25",
-       132.72
-      ],
-      [
-       "18:40",
-       132.94
-      ],
-      [
-       "18:55",
-       133.14
-      ],
-      [
-       "19:10",
-       133.05
-      ],
-      [
-       "19:25",
-       132.91
-      ],
-      [
-       "19:45",
-       132.9
-      ],
-      [
-       "20:05",
-       132.952
-      ],
-      [
-       "20:20",
-       132.95
-      ],
-      [
-       "20:55",
-       133.02
-      ],
-      [
-       "21:20",
-       133.03
-      ],
-      [
-       "21:45",
-       133.03
-      ],
-      [
-       "22:35",
-       133.3
-      ],
-      [
        "22:45",
        133.3999
       ]
@@ -10531,74 +9853,6 @@
      },
      "heute": [
       [
-       "16:45",
-       126.98
-      ],
-      [
-       "17:00",
-       127.1396
-      ],
-      [
-       "17:15",
-       126.96
-      ],
-      [
-       "17:30",
-       127.01
-      ],
-      [
-       "17:45",
-       126.84
-      ],
-      [
-       "18:00",
-       126.685
-      ],
-      [
-       "18:15",
-       126.7875
-      ],
-      [
-       "18:30",
-       127.02
-      ],
-      [
-       "18:45",
-       127.02
-      ],
-      [
-       "19:00",
-       127.24
-      ],
-      [
-       "19:25",
-       127.0594
-      ],
-      [
-       "19:45",
-       127.355
-      ],
-      [
-       "20:15",
-       127.24
-      ],
-      [
-       "20:40",
-       127.29
-      ],
-      [
-       "21:20",
-       127.47
-      ],
-      [
-       "21:40",
-       127.61
-      ],
-      [
-       "22:00",
-       127.85
-      ],
-      [
        "22:55",
        127.7
       ]
@@ -11138,74 +10392,6 @@
       "start": 1796049000000
      },
      "heute": [
-      [
-       "16:55",
-       580.32
-      ],
-      [
-       "17:10",
-       579.9274
-      ],
-      [
-       "17:25",
-       580.45
-      ],
-      [
-       "17:40",
-       580.99
-      ],
-      [
-       "17:55",
-       581.8
-      ],
-      [
-       "18:10",
-       581.2
-      ],
-      [
-       "18:25",
-       582.55
-      ],
-      [
-       "18:40",
-       582.76
-      ],
-      [
-       "19:10",
-       581.9
-      ],
-      [
-       "19:25",
-       582.25
-      ],
-      [
-       "19:40",
-       580.79
-      ],
-      [
-       "20:35",
-       581.87
-      ],
-      [
-       "20:50",
-       581.54
-      ],
-      [
-       "21:20",
-       581.52
-      ],
-      [
-       "21:35",
-       582.85
-      ],
-      [
-       "22:10",
-       582.39
-      ],
-      [
-       "22:30",
-       582.79
-      ],
       [
        "22:55",
        582.9
@@ -11764,52 +10950,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:45",
-       328.5199
-      ],
-      [
-       "17:00",
-       327.9725
-      ],
-      [
-       "17:15",
-       327.36
-      ],
-      [
-       "17:30",
-       327.005
-      ],
-      [
-       "17:45",
-       327.47
-      ],
-      [
-       "18:00",
-       327.78
-      ],
-      [
-       "18:15",
-       327.455
-      ],
-      [
-       "18:30",
-       327.74
-      ],
-      [
-       "19:00",
-       328.18
-      ],
-      [
-       "20:30",
-       330
-      ],
-      [
-       "21:20",
-       332.5
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 9
@@ -12483,28 +11624,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       88.44
-      ],
-      [
-       "17:00",
-       88.58
-      ],
-      [
-       "17:15",
-       88.46
-      ],
-      [
-       "17:30",
-       88.58
-      ],
-      [
-       "17:38",
-       88.58
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 10
@@ -13041,52 +12161,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:50",
-       72.83
-      ],
-      [
-       "17:05",
-       72.835
-      ],
-      [
-       "17:20",
-       72.8301
-      ],
-      [
-       "17:35",
-       72.8405
-      ],
-      [
-       "17:50",
-       72.855
-      ],
-      [
-       "18:05",
-       72.85
-      ],
-      [
-       "18:20",
-       72.83
-      ],
-      [
-       "18:35",
-       72.8301
-      ],
-      [
-       "18:50",
-       72.8325
-      ],
-      [
-       "19:10",
-       72.83
-      ],
-      [
-       "21:55",
-       72.82
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 1
@@ -13361,24 +12436,7 @@
       "jetzt": false,
       "start": 1796055300000
      },
-     "heute": [
-      [
-       "16:45",
-       78.9
-      ],
-      [
-       "17:15",
-       79
-      ],
-      [
-       "17:30",
-       78.75
-      ],
-      [
-       "17:35",
-       78.75
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.3,
     "rechenRang": 2
@@ -13913,52 +12971,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:45",
-       120.59
-      ],
-      [
-       "17:00",
-       120.37
-      ],
-      [
-       "17:15",
-       120.27
-      ],
-      [
-       "17:30",
-       120.26
-      ],
-      [
-       "17:45",
-       120.2988
-      ],
-      [
-       "18:00",
-       120.53
-      ],
-      [
-       "18:15",
-       120.44
-      ],
-      [
-       "18:30",
-       120.6263
-      ],
-      [
-       "18:45",
-       120.44
-      ],
-      [
-       "19:00",
-       120.06
-      ],
-      [
-       "20:50",
-       120.06
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.2,
     "rechenRang": 3
@@ -14613,28 +13626,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       23.13
-      ],
-      [
-       "17:00",
-       23.16
-      ],
-      [
-       "17:15",
-       23.13
-      ],
-      [
-       "17:30",
-       23.21
-      ],
-      [
-       "17:36",
-       23.21
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 4
@@ -15170,74 +14162,6 @@
       "start": 1796049000000
      },
      "heute": [
-      [
-       "16:55",
-       580.32
-      ],
-      [
-       "17:10",
-       579.9274
-      ],
-      [
-       "17:25",
-       580.45
-      ],
-      [
-       "17:40",
-       580.99
-      ],
-      [
-       "17:55",
-       581.8
-      ],
-      [
-       "18:10",
-       581.2
-      ],
-      [
-       "18:25",
-       582.55
-      ],
-      [
-       "18:40",
-       582.76
-      ],
-      [
-       "19:10",
-       581.9
-      ],
-      [
-       "19:25",
-       582.25
-      ],
-      [
-       "19:40",
-       580.79
-      ],
-      [
-       "20:35",
-       581.87
-      ],
-      [
-       "20:50",
-       581.54
-      ],
-      [
-       "21:20",
-       581.52
-      ],
-      [
-       "21:35",
-       582.85
-      ],
-      [
-       "22:10",
-       582.39
-      ],
-      [
-       "22:30",
-       582.79
-      ],
       [
        "22:55",
        582.9
@@ -15777,52 +14701,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:45",
-       418.18
-      ],
-      [
-       "17:00",
-       418.46
-      ],
-      [
-       "17:15",
-       417.91
-      ],
-      [
-       "17:30",
-       417.77
-      ],
-      [
-       "17:45",
-       419
-      ],
-      [
-       "18:00",
-       418.34
-      ],
-      [
-       "18:15",
-       418.55
-      ],
-      [
-       "18:30",
-       420.1
-      ],
-      [
-       "18:45",
-       420.28
-      ],
-      [
-       "19:00",
-       421.01
-      ],
-      [
-       "19:05",
-       420.42
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1.1,
     "rechenRang": 6
@@ -16477,28 +15356,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       45.15
-      ],
-      [
-       "17:00",
-       45.135
-      ],
-      [
-       "17:15",
-       45.14
-      ],
-      [
-       "17:30",
-       45.13
-      ],
-      [
-       "17:39",
-       45.13
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.4,
     "rechenRang": 7
@@ -17053,78 +15911,6 @@
       "start": 1796049000000
      },
      "heute": [
-      [
-       "16:55",
-       131.96
-      ],
-      [
-       "17:10",
-       132.06
-      ],
-      [
-       "17:25",
-       132.06
-      ],
-      [
-       "17:40",
-       132.31
-      ],
-      [
-       "17:55",
-       132.41
-      ],
-      [
-       "18:10",
-       132.65
-      ],
-      [
-       "18:25",
-       132.72
-      ],
-      [
-       "18:40",
-       132.94
-      ],
-      [
-       "18:55",
-       133.14
-      ],
-      [
-       "19:10",
-       133.05
-      ],
-      [
-       "19:25",
-       132.91
-      ],
-      [
-       "19:45",
-       132.9
-      ],
-      [
-       "20:05",
-       132.952
-      ],
-      [
-       "20:20",
-       132.95
-      ],
-      [
-       "20:55",
-       133.02
-      ],
-      [
-       "21:20",
-       133.03
-      ],
-      [
-       "21:45",
-       133.03
-      ],
-      [
-       "22:35",
-       133.3
-      ],
       [
        "22:45",
        133.3999
@@ -17784,28 +16570,7 @@
       "jetzt": false,
       "start": 1796025600000
      },
-     "heute": [
-      [
-       "16:45",
-       27.52
-      ],
-      [
-       "17:00",
-       27.53
-      ],
-      [
-       "17:15",
-       27.5
-      ],
-      [
-       "17:30",
-       27.46
-      ],
-      [
-       "17:37",
-       27.46
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.3,
     "rechenRang": 9
@@ -18340,60 +17105,7 @@
       "jetzt": false,
       "start": 1796049000000
      },
-     "heute": [
-      [
-       "16:50",
-       1096.475
-      ],
-      [
-       "17:05",
-       1095.15
-      ],
-      [
-       "17:20",
-       1094.3
-      ],
-      [
-       "17:35",
-       1093.55
-      ],
-      [
-       "17:50",
-       1095.575
-      ],
-      [
-       "18:05",
-       1096.97
-      ],
-      [
-       "18:20",
-       1098.051
-      ],
-      [
-       "18:35",
-       1099.435
-      ],
-      [
-       "18:50",
-       1099.14
-      ],
-      [
-       "19:05",
-       1097
-      ],
-      [
-       "20:15",
-       1097.89
-      ],
-      [
-       "20:35",
-       1099
-      ],
-      [
-       "21:55",
-       1098.6
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1.4,
     "rechenRang": 10
@@ -18597,6 +17309,13 @@
      "z": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next."
     },
     {
+     "t": "Congressman Discloses First Public Stock Trades, and It’s All Sales",
+     "u": "https://finnhub.io/api/news?id=cd37ca799a47fd8f2522603257edd35d42c46f7af3ba76b75f2a59b4d0154731",
+     "q": "Benzinga",
+     "d": "2026-11-27",
+     "z": "A congressman recently disclosed their first stock trades since taking office in January 2025. Here&#39;s the trades."
+    },
+    {
      "t": "Disney Is Up 10% in 2026 and Just Hit a 52-Week High: Take Profits, or Buy More?",
      "u": "https://finnhub.io/api/news?id=2aec7f2489bd2ef9965867ce55bd7785357a1df9e2fcd6b7773209788a9f4527",
      "q": "Yahoo",
@@ -18604,18 +17323,11 @@
      "z": "Key TakeawaysDisney stock is up 10% in 2026 and set a new 52-week high on Nov. 25."
     },
     {
-     "t": "Watch CNBC’s full interview with FCC Chairman Brendan Carr",
-     "u": "https://finnhub.io/api/news?id=10e68aa97ded2bfe746f3b6427fbd92341d1f62240f3ad1be65e0e48990d9a9e",
-     "q": "CNBC",
+     "t": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
+     "u": "https://finnhub.io/api/news?id=84671d80aa3c67eaff7663f614c9abf7aaa0cc1028846ba57e6d9be965653582",
+     "q": "Benzinga",
      "d": "2026-11-27",
-     "z": "FCC Chairman Brendan Carr joins ‘Squawk on the Street’ to discuss approval of SpaceX’s orbital data center satellites, a ruling on ABC license review, and more."
-    },
-    {
-     "t": "FCC Chairman Brendan Carr: Judge got facts and law wrong in ABC license review case",
-     "u": "https://finnhub.io/api/news?id=d17e11231b5cec1d56f71110d47780437e99cef605dde90e245eb2c1e5f52579",
-     "q": "CNBC",
-     "d": "2026-11-27",
-     "z": "FCC Chairman Brendan Carr joins ‘Squawk on the Street’ to discuss approval of SpaceX’s orbital data center satellites, a ruling on ABC license review, and more."
+     "z": "Ten of 11 sectors are higher in Friday’s regular session, with growth sectors holding the top three positions. The leaders are clustered rather than separated, with the top three within a narrow range of one another."
     }
    ],
    "quartalszahlen": null
@@ -18717,6 +17429,13 @@
      "z": "Mega Fortune shares rose 15.7% on Friday, Nov. 27, as the broader market rallied, with no company-specific news explaining the move."
     },
     {
+     "t": "Mastercard Short Interest Rises Near August Peak",
+     "u": "https://finnhub.io/api/news?id=d197aaafcaba82f70e9045330896d2af926be4109d8b1c8c0c27fda51a422e63",
+     "q": "Benzinga",
+     "d": "2026-11-27",
+     "z": "Mastercard Inc. (NYSE:MA) saw short sellers add to their positions as of the latest settlement date.Short interest rose 6.37% to 7.56 million shares as of the Nov. 13 settlement date, from 7.11 million at the Oct. 30"
+    },
+    {
      "t": "The S&P 500's 2025 Thanksgiving Leftovers One Year Later",
      "u": "https://finnhub.io/api/news?id=7581fc9f80237733f03bf24d0d278bd3cc9b750ce58d9a521c23359ec71f61a9",
      "q": "SeekingAlpha",
@@ -18729,13 +17448,6 @@
      "q": "Benzinga",
      "d": "2026-11-26",
      "z": "Ronald Clarke, Corpay’s CEO and chairman of the board, sold 193,464 shares of Corpay Inc (NYSE:CPAY) for $85.29 million on Nov. 24, 2026. The sale reduced his holdings by 8.22%, leaving him with 2,160,866 shares.Corpay"
-    },
-    {
-     "t": "Michael Burry Is ‘Temporarily' Bullish: What His Latest Bets Reveal About the Market",
-     "u": "https://finnhub.io/api/news?id=67f6cd8c99cd38e15bb58db9d5764f5e223d3726999f0ae6f996bdf8177e2e7a",
-     "q": "Benzinga",
-     "d": "2026-11-25",
-     "z": "Michael Burry is temporarily bullish after the selloff, but keeps Palantir and MetLife puts and plans to short Nvidia near $200."
     }
    ],
    "quartalszahlen": null
@@ -18776,11 +17488,25 @@
   "COST": {
    "meldungen": [
     {
+     "t": "Costco: Full Cart, Stretched Multiple; Strong Sell",
+     "u": "https://finnhub.io/api/news?id=005427416c54a34ab6f2a0623be7c16c5ddad3ba14e9cdecd4bb0ead3455d4d9",
+     "q": "SeekingAlpha",
+     "d": "2026-11-28",
+     "z": "Costco Wholesale Corporation is rated a strong sell, as its exceptional retail business cannot justify 47 times earnings."
+    },
+    {
      "t": "Costco Wholesale (NASDAQ:COST): A Quality Investing Case Study",
      "u": "https://finnhub.io/api/news?id=de9858dadf68c4576f183d9bd983939f42272af0480611515a4cbc7f03c902ca",
      "q": "ChartMill",
      "d": "2026-11-28",
      "z": "Costco fits the Caviar Cruise quality screen with strong ROIC, low debt and durable growth, though its expensive valuation is a key risk."
+    },
+    {
+     "t": "Costco's $30 Special Dividend Is Nice But Shares Are Priced For Perfection",
+     "u": "https://finnhub.io/api/news?id=9b5006b946d370af9b169541f1160280ae808448e75baae2d6ba79b35b3301cc",
+     "q": "SeekingAlpha",
+     "d": "2026-11-28",
+     "z": "Costco delivered strong Q4 results, but gasoline and currency inflated headline comps; membership growth slowed to 3.8%. I rate COST stock as Hold."
     },
     {
      "t": "Black Friday Push Could Be A Big Moment For Costco Stock (COST)",
@@ -18795,26 +17521,33 @@
      "q": "Yahoo",
      "d": "2026-11-27",
      "z": "The latest trading day saw Costco (COST) settling at $1, representing a +1.01% change from its previous close."
-    },
-    {
-     "t": "Costco: I'd Rather Spend $1,000 On Black Friday Than Buy Its Stock",
-     "u": "https://finnhub.io/api/news?id=d3682ec94adce090d0e1245ef139e2e0814086c96e7c5d92bea035820c08001e",
-     "q": "SeekingAlpha",
-     "d": "2026-11-27",
-     "z": "Analyst sees Costco Wholesale Corp. as overpriced at 47x earnings, with a 6.5% estimated return offering little risk upside versus Treasuries and the S&P 500."
-    },
-    {
-     "t": "American Eagle Gears Up for Q3 Earnings: What Should Investors Expect?",
-     "u": "https://finnhub.io/api/news?id=3e2786f446650333c510e20127d251168bf8882f2e6c6fbabbee955e90434e24",
-     "q": "Yahoo",
-     "d": "2026-11-27",
-     "z": "AEO's fiscal Q3 earnings are likely to reflect strong Aerie momentum, brand revitalization and digital marketing gains, while tariffs and rising costs weigh on profits."
     }
    ],
    "quartalszahlen": "2026-12-10"
   },
   "WMT": {
    "meldungen": [
+    {
+     "t": "Satya Nadella: “If Amazon Doesn’t, Shop Will.” Shopify Just Gained 15% in a Week. Time to Buy?",
+     "u": "https://finnhub.io/api/news?id=193205b782c247309c4251a8e411ffc2cd0c648969e4fef5267c565363854a0b",
+     "q": "Yahoo",
+     "d": "2026-11-28",
+     "z": "Key TakeawaysShopify shares gained 15% in the past week as tech rebounded with Nvidia and DZ Bank upgraded Shopify to Buy. Microsoft CEO Satya Nadella says if Amazon won’t accept shoppers’ AI agents, someone else will, and Shopify is set up"
+    },
+    {
+     "t": "If You'd Invested $10,000 in Walmart Stock 20 Years Ago, Here's How Much You'd Have Today",
+     "u": "https://finnhub.io/api/news?id=db22bd66ed594c28ad3f6cb559719b14f8a3e6bd85fdbae97f09c725c437fbe8",
+     "q": "Yahoo",
+     "d": "2026-11-28",
+     "z": "Hint: It's been an excellent investment."
+    },
+    {
+     "t": "Jeff Bezos predicted Amazon would go bankrupt one day. Only one Fortune 500 No. 1 ever has",
+     "u": "https://finnhub.io/api/news?id=e5877b8adc1df4274c61ac8b7ce355aab627e289f60c012c8cab30968738c69e",
+     "q": "Yahoo",
+     "d": "2026-11-28",
+     "z": "Bezos once told employees Amazon would go bankrupt. Now 32, it's No. 1 on the 2026 Fortune 500 and spending about $220 billion this year, mostly on AI and AWS."
+    },
     {
      "t": "Learn Why The Bull Case For Walmart (WMT) Could Change Following Earnings Beat",
      "u": "https://finnhub.io/api/news?id=f91882a455e6319acf78ef5753364b589c4d5729846f203c7f2898173fd48822",
@@ -18828,27 +17561,6 @@
      "q": "Yahoo",
      "d": "2026-11-28",
      "z": "Investing.com -- U.S. online spending on Black Friday is expected to exceed $13 billion, according to Adobe Analytics, as shoppers pursue holiday discounts amid persistent inflation and elevated gasoline prices."
-    },
-    {
-     "t": "Walmart bets shoppers won't notice its holiday price increases",
-     "u": "https://finnhub.io/api/news?id=5548f8437507621a17dc3938925a6d0baaeccd6eda503cb8cfc7d3c0420732ed",
-     "q": "Yahoo",
-     "d": "2026-11-28",
-     "z": "The retail giant made a big change heading into Black Friday, and one expert warns it can only get away with it for so long."
-    },
-    {
-     "t": "Walmart vs. Target: One Has Triple the Dividend, and It's the Better Buy",
-     "u": "https://finnhub.io/api/news?id=d472918bab36ecfbcb5c43b22bae6d6503d24e33d381f9f50682d0d4f3d668b8",
-     "q": "Yahoo",
-     "d": "2026-11-28",
-     "z": "Target yields 2.7%, more than triple Walmart's 0.75%, and trades near 19x forward earnings versus Walmart's 44x. Walmart wins on growth, but Target is the better deal for dividend investors."
-    },
-    {
-     "t": "e.l.f. Beauty vs. Wendy's: Which Consumer Goods Stock Is a Better Buy for 2027?",
-     "u": "https://finnhub.io/api/news?id=bb4b7daefd63f55bf79488baee83733001f1b4ae997395134325639d73c231c4",
-     "q": "Yahoo",
-     "d": "2026-11-27",
-     "z": "e.l.f. is growing fast and expanding overseas, though growth is expected to cool and it carries debt. Wendy's is a household name with a turnaround plan, but its U.S. sales are falling."
     }
    ],
    "quartalszahlen": null
@@ -19010,6 +17722,13 @@
   },
   "MAR": {
    "meldungen": [
+    {
+     "t": "Marriott International (NASDAQ:MAR): A Quality Stock With Strong ROIC and Cash Flow but Stretched Valuation",
+     "u": "https://finnhub.io/api/news?id=4179f928eb82d5ddb96960c55d949bda76340e2ec37e50c54d046639daff011e",
+     "q": "ChartMill",
+     "d": "2026-11-28",
+     "z": "Marriott offers quality traits—high ROIC and cash conversion—but soft revenue growth and rich valuation keep it a watchlist name for quality investors."
+    },
     {
      "t": "Two points-booking mistakes I made with EVA Air and World of Hyatt — and the lesson",
      "u": "https://finnhub.io/api/news?id=a42a57db8ba950dfda4bbe9d14d086395143a75cf2a341ab78c1c42405faad07",
@@ -19276,6 +17995,39 @@
      "u": "https://app.bigdata.com/documents/2BC147996049E3E6F826550DB36474AC?cnum=1&cnum=2",
      "q": "Yahoo Finance",
      "d": "2026-11-25"
+    }
+   ]
+  },
+  "AIZ": {
+   "einschaetzung": "Ruhiger Aufwärtstrend, für eine Woche aber eher knapp",
+   "warum": "Assurant ist neu in der Sieben-Tage-Auswahl und ersetzt Sanofi, das nicht mehr unter den Kandidaten ist. Die Aktie liegt rund 12 % über dem Stand vor vier Wochen und etwa 15 % über dem vor drei Monaten, notiert am 10-Tage-Hoch und hat in fünf Tagen knapp 4 % gewonnen; der RSI von 74 liegt aber knapp unter der Überhitzungsschwelle. Der Versicherer hat zuletzt die Dividende erhöht und wird in aktuellen Analystenübersichten überwiegend positiv gesehen. Der Wert gilt als eher defensiv und schwankt wenig.",
+   "ausblick": "Der Trend ist intakt, doch die übliche Sieben-Tage-Bewegung von 3,4 % liegt unter der nötigen Steigerung von 4,12 %. Ein Erreichen der Hürde ist damit nur bei einem überdurchschnittlich guten Verlauf realistisch, wahrscheinlicher ist eine langsamere Fortsetzung oder eine Verschnaufpause nach dem Anstieg.",
+   "szenarien": {
+    "gut": "Die freundliche Marktstimmung hält an und defensive Qualitätswerte mit steigender Dividende bleiben gefragt.",
+    "schlecht": "Gewinnmitnahmen nach dem Lauf nahe RSI 75 oder eine Umschichtung zurück in Technologiewerte."
+   },
+   "treiber": [
+    "Erhöhte Dividende",
+    "Positive Analystenstimmung",
+    "Stabiler Aufwärtstrend"
+   ],
+   "risiken": [
+    "Übliche Bewegung unter der Hürde",
+    "Kurz vor Überhitzung (RSI 74)"
+   ],
+   "termine": [],
+   "quellen": [
+    {
+     "t": "3 Stocks to Watch That Announced Dividend Hikes Amid Market Turmoil",
+     "u": "https://finnhub.io/api/news?id=fdc1f9d7239ae9b47160e21597bc315538edd0d13e84cde2802c2c4c8ad5e164",
+     "q": "Yahoo Finance",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Assurant Stock: Analyst Estimates & Ratings",
+     "u": "https://finnhub.io/api/news?id=f03291e744b54dffedcdc2eb4f12a5c3a125c5575f095e19262ac89718dc17e3",
+     "q": "Yahoo Finance",
+     "d": "2026-11-27"
     }
    ]
   },
