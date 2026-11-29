@@ -1,10 +1,28 @@
 {
- "id": "b-2026-11-29-morgens",
+ "id": "b-2026-11-29-mittags",
  "datum": "2026-11-29",
- "slot": "morgens",
- "erstellt": "2026-11-29T06:17:50Z",
- "markt": "Am Sonntag ruhen die Börsen; die Wall Street hat die verkürzte Woche mit kräftigen Gewinnen beendet, der November bleibt für den S&P 500 aber ein schwacher Monat. In der neuen Woche stehen Cyber Monday, die US-Arbeitsmarktdaten am 4. Dezember und die Ruhephase vor der Fed-Sitzung am 8. und 9. Dezember an, bei der die Märkte überwiegend mit einer Zinserhöhung rechnen. In Europa richtet sich der Blick zunächst auf den Ausgang der heutigen Parlamentswahl in Spanien.",
+ "slot": "mittags",
+ "erstellt": "2026-11-29T12:16:29.000Z",
+ "markt": "Am Sonntag ruhen die Börsen, seit dem Morgen gab es zu den ausgewählten Werten keine neuen kursrelevanten Meldungen; die Wall Street hatte die verkürzte Woche fester beendet. Die neue Woche bringt den Cyber Monday, die US-Industriestimmung am 1. Dezember und den Arbeitsmarktbericht am 4. Dezember; laut CME FedWatch rechnen Händler weiter fest mit Zinserhöhungen, die Wetten darauf haben sich in den letzten zwei Wochen aber etwas abgekühlt. In Europa richtet sich der Blick auf den Ausgang der heutigen Parlamentswahl in Spanien, der vor allem spanische Werte wie Iberdrola bewegen kann.",
  "marktQuellen": [
+  {
+   "t": "Weekend News Briefing: Fed rate hike expectations cool, US stocks to start overnight trading",
+   "u": "https://app.bigdata.com/documents/DEBF54DA19CECD8141066942EF727570?cnum=8",
+   "q": "Eastmoney",
+   "d": "2026-11-29"
+  },
+  {
+   "t": "Stock Index Futures Weekly Outlook: US data calendar and FOMC",
+   "u": "https://app.bigdata.com/documents/81A4CF95D6F0AB0B0FF61FD0A2B746A4?cnum=5&cnum=8",
+   "q": "Yahoo! Finance Japan",
+   "d": "2026-11-29"
+  },
+  {
+   "t": "Elecciones generales en España 29-N 2026: resultados, escaños y diputados",
+   "u": "https://www.elespanol.com/elecciones/generales/",
+   "q": "El Español",
+   "d": "2026-11-29"
+  },
   {
    "t": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
    "u": "https://app.bigdata.com/documents/B9E937A6F20EFF2F3873D1A8E16284E8?cnum=1",
@@ -16,18 +34,6 @@
    "u": "https://app.bigdata.com/documents/05AB10B4FBFFB16A1DB07E2F094180E1?cnum=2",
    "q": "Malaysia Edge / Bloomberg",
    "d": "2026-11-29"
-  },
-  {
-   "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
-   "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
-   "q": "Bloomberg Línea",
-   "d": "2026-11-28"
-  },
-  {
-   "t": "WEEK AHEAD: US nonfarm payrolls growth to slow; Euro inflation to ease",
-   "u": "https://app.bigdata.com/documents/6634725E22BAC6920322898CA14D0F66?cnum=4",
-   "q": "Alliance News",
-   "d": "2026-11-27"
   }
  ],
  "listen": {
