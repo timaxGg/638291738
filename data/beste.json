@@ -1,10 +1,22 @@
 {
- "id": "b-2026-11-29-mittags",
+ "id": "b-2026-11-29-abends",
  "datum": "2026-11-29",
- "slot": "mittags",
- "erstellt": "2026-11-29T12:16:29.000Z",
- "markt": "Am Sonntag ruhen die Börsen, seit dem Morgen gab es zu den ausgewählten Werten keine neuen kursrelevanten Meldungen; die Wall Street hatte die verkürzte Woche fester beendet. Die neue Woche bringt den Cyber Monday, die US-Industriestimmung am 1. Dezember und den Arbeitsmarktbericht am 4. Dezember; laut CME FedWatch rechnen Händler weiter fest mit Zinserhöhungen, die Wetten darauf haben sich in den letzten zwei Wochen aber etwas abgekühlt. In Europa richtet sich der Blick auf den Ausgang der heutigen Parlamentswahl in Spanien, der vor allem spanische Werte wie Iberdrola bewegen kann.",
+ "slot": "abends",
+ "erstellt": "2026-11-29T18:16:32.453Z",
+ "markt": "Am Sonntagabend ruhen die Börsen; seit Mittag gab es zu den ausgewählten Werten keine neuen kursrelevanten Firmenmeldungen, bestätigt wurde nur der schwache Kinostart von Disneys Hexed am Thanksgiving-Wochenende. In Spanien schließen am Abend die Wahllokale der vorgezogenen Parlamentswahl, das Ergebnis ist noch offen und kann zum Wochenstart vor allem spanische Werte wie Iberdrola bewegen. Danach rücken Cyber Monday, die US-Industriestimmung am 1. Dezember und der Arbeitsmarktbericht am 4. Dezember in den Blick.",
  "marktQuellen": [
+  {
+   "t": "Spain Votes in Snap Election That Could Bring PP and Vox to Power",
+   "u": "https://particle.news/story/spain-votes-in-snap-election-that-could-bring-pp-and-vox-to-power",
+   "q": "Particle",
+   "d": "2026-11-29"
+  },
+  {
+   "t": "Box Office: 'Sunrise on Reaping' No. 1 Over Thanksgiving, 'Hexed' Bombs",
+   "u": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
+   "q": "Deadline",
+   "d": "2026-11-29"
+  },
   {
    "t": "Weekend News Briefing: Fed rate hike expectations cool, US stocks to start overnight trading",
    "u": "https://app.bigdata.com/documents/DEBF54DA19CECD8141066942EF727570?cnum=8",
@@ -219,6 +231,12 @@
       "d": "2026-11-28"
      },
      {
+      "t": "'The Hunger Games' dominates Thanksgiving box office while Disney's 'Hexed' starts slow",
+      "u": "https://www.clickondetroit.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/",
+      "q": "AP / ClickOnDetroit",
+      "d": "2026-11-29"
+     },
+     {
       "t": "Disney Stock Just Closed at Its Highest Level Since April 2022",
       "u": "https://app.bigdata.com/documents/A1BBCB56F78682A19AA266AC338AAB45?cnum=1",
       "q": "AOL.com",
@@ -383,6 +401,12 @@
       "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
       "q": "Yahoo Finance",
       "d": "2026-11-28"
+     },
+     {
+      "t": "'The Hunger Games' dominates Thanksgiving box office while Disney's 'Hexed' starts slow",
+      "u": "https://www.clickondetroit.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/",
+      "q": "AP / ClickOnDetroit",
+      "d": "2026-11-29"
      },
      {
       "t": "Disney Stock Just Closed at Its Highest Level Since April 2022",
