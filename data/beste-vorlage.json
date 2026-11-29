@@ -1,8 +1,8 @@
 {
- "id": "b-2026-11-29-morgens",
+ "id": "b-2026-11-29-mittags",
  "datum": "2026-11-29",
- "slot": "morgens",
- "erstellt": "2026-11-29T05:40:39.806Z",
+ "slot": "mittags",
+ "erstellt": "2026-11-29T11:40:44.439Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -17345,6 +17345,13 @@
   "APP": {
    "meldungen": [
     {
+     "t": "Stanley Druckenmiller More Than Quintupled His Unity Software Stake to $162 Million. The Stock Has Climbed 23% Since Sept. 30",
+     "u": "https://finnhub.io/api/news?id=12a6f933b16b0b68ed0a9136dc37e31166dd687151e7894243bc3eb8c054025e",
+     "q": "Yahoo",
+     "d": "2026-11-29",
+     "z": "Key TakeawaysDuquesne Family Office held 3. 96 million Unity Software shares on Sept."
+    },
+    {
      "t": "AppLovin vs. Magnite: Which Technology Stock Is a Better Buy for 2027?",
      "u": "https://finnhub.io/api/news?id=7c28502531c24e46c34f3a61bf24a094fbd91e5fe10600c813f2109691f673a1",
      "q": "Yahoo",
@@ -17371,13 +17378,6 @@
      "q": "Yahoo",
      "d": "2026-11-26",
      "z": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, nine bought Axon Enterprise and six sold, Ken Fisher’s Fisher Investments among them."
-    },
-    {
-     "t": "AppLovin’s (APP) E-Commerce Bet Is Paying Off—And Ad Prices Prove It",
-     "u": "https://finnhub.io/api/news?id=2005060495310b95f0dd0a5b0bdaa27218ec599ea77582d026cdb14d0259294a",
-     "q": "Yahoo",
-     "d": "2026-11-26",
-     "z": "Hayden Capital, an investment management firm, released its third-quarter 2026 investment letter. The letter can be downloaded here. In the third quarter, the portfolio fell 0.4%, bringing its year-to-date loss to 23.6%, versus gains of 2.3"
     }
    ],
    "quartalszahlen": null
@@ -17458,6 +17458,13 @@
   "COST": {
    "meldungen": [
     {
+     "t": "Wall Street Week Ahead",
+     "u": "https://finnhub.io/api/news?id=d91df327f23f12f841de3db801decb5f8d7abefd534bcaaf1b052dcab6ae112f",
+     "q": "SeekingAlpha",
+     "d": "2026-11-29",
+     "z": "Investors watch Cyber Monday sales, Nvidia CEO Jensen Huangâs Washington appearances and a November jobs report economists expect to show 95K-100K new jobs."
+    },
+    {
      "t": "Costco's generous return policy has a major catch",
      "u": "https://finnhub.io/api/news?id=4d3c2d0906ff9387da66123b336d55cc3bc44bee96dc8260bb1ac245de509a37",
      "q": "Yahoo",
@@ -17484,19 +17491,33 @@
      "q": "SeekingAlpha",
      "d": "2026-11-28",
      "z": "Costco Wholesale Corporation is rated a strong sell, as its exceptional retail business cannot justify 47 times earnings."
-    },
-    {
-     "t": "Costco Wholesale (NASDAQ:COST): A Quality Investing Case Study",
-     "u": "https://finnhub.io/api/news?id=de9858dadf68c4576f183d9bd983939f42272af0480611515a4cbc7f03c902ca",
-     "q": "ChartMill",
-     "d": "2026-11-28",
-     "z": "Costco fits the Caviar Cruise quality screen with strong ROIC, low debt and durable growth, though its expensive valuation is a key risk."
     }
    ],
    "quartalszahlen": "2026-12-10"
   },
   "WMT": {
    "meldungen": [
+    {
+     "t": "My Top 2 Dividend Stocks to Hold Through Any Market Downturn",
+     "u": "https://finnhub.io/api/news?id=8c1666b14b9dab7927da4fbe5efddb5e6fb08310698ede80c62779a594725446",
+     "q": "Yahoo",
+     "d": "2026-11-29",
+     "z": "These two Dividend Kings are built to last."
+    },
+    {
+     "t": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
+     "u": "https://finnhub.io/api/news?id=a82c0894b710577b8a8bb69ded6ad70ee6a1b8e8ca3fdf59571536847e4879db",
+     "q": "Yahoo",
+     "d": "2026-11-29",
+     "z": "Investing.com -- U.S. online spending climbed 11% year-on-year to a record $13.1 billion on Black Friday, surpassing expectations as discounts attracted inflation-weary consumers."
+    },
+    {
+     "t": "Wall Street Week Ahead",
+     "u": "https://finnhub.io/api/news?id=d91df327f23f12f841de3db801decb5f8d7abefd534bcaaf1b052dcab6ae112f",
+     "q": "SeekingAlpha",
+     "d": "2026-11-29",
+     "z": "Investors watch Cyber Monday sales, Nvidia CEO Jensen Huangâs Washington appearances and a November jobs report economists expect to show 95K-100K new jobs."
+    },
     {
      "t": "Black Friday shoppers send retailers a troubling 82% warning",
      "u": "https://finnhub.io/api/news?id=e3162a440a428662cfae5562e3f4e6d678a0f99f45f779cc9f59d119fac01503",
@@ -17510,27 +17531,6 @@
      "q": "Yahoo",
      "d": "2026-11-28",
      "z": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential."
-    },
-    {
-     "t": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
-     "u": "https://finnhub.io/api/news?id=b46400b71b047b8545e55a487f7be428a4e34a8e6acbc5cd27236ca2eebec02f",
-     "q": "Yahoo",
-     "d": "2026-11-28",
-     "z": "Walmart just logged its best month in over 25 years, yet the numbers beneath the rally tell a more complicated story. Thin cash flow, a swelling debt load, and a surprise earnings drop raise a pointed question for anyone holding the stock."
-    },
-    {
-     "t": "Does Retailer Deals Change The Bull Case For Meta (META)?",
-     "u": "https://finnhub.io/api/news?id=f9970cb43cb8988a80cf76bf9ae7ae626d846b948dc265ec49cfe455c6769d23",
-     "q": "Yahoo",
-     "d": "2026-11-28",
-     "z": "JD Sports Fashion plc recently announced a partnership with Meta Platforms to plug its Muse AI shopping agent into JD’s UK ecommerce, letting users discover, compare and buy products directly through Muse’s personalised assistants. The roll"
-    },
-    {
-     "t": "Satya Nadella: “If Amazon Doesn’t, Shop Will.” Shopify Just Gained 15% in a Week. Time to Buy?",
-     "u": "https://finnhub.io/api/news?id=193205b782c247309c4251a8e411ffc2cd0c648969e4fef5267c565363854a0b",
-     "q": "Yahoo",
-     "d": "2026-11-28",
-     "z": "Key TakeawaysShopify shares gained 15% in the past week as tech rebounded with Nvidia and DZ Bank upgraded Shopify to Buy. Microsoft CEO Satya Nadella says if Amazon won’t accept shoppers’ AI agents, someone else will, and Shopify is set up"
     }
    ],
    "quartalszahlen": null
@@ -17748,6 +17748,528 @@
     }
    ],
    "quartalszahlen": null
+  }
+ },
+ "_bisherHeute": {
+  "HEI.DE": {
+   "einschaetzung": "Trend intakt, Analysten uneinig",
+   "warum": "Heidelberg Materials liegt rund 24 % über dem Stand vor vier Wochen, hat in fünf Tagen fast 8 % zugelegt und steht am 10-Tage-Hoch; der RSI von 74 liegt knapp unter der Überhitzungsgrenze. JPMorgan führt die Aktie als Top-Pick unter den Baustoffherstellern, Kursziel 230 Euro, und erwartet für 2027 wieder steigende Preise. AlphaValue/Baader hat dagegen die Gewinnschätzungen wegen höherer Abschreibungen und Finanzierungskosten gesenkt. Über das Wochenende gab es keine kursrelevante Firmenmeldung.",
+   "ausblick": "Der starke Wochenschluss in Frankfurt stützt zyklische Werte, nach 7 % in fünf Tagen und RSI 73 ist aber auch eine Pause plausibel. Die übliche Drei-Tage-Bewegung von 3,5 % liegt über der Hürde von 1,92 %, das Ziel ist erreichbar, aber nicht wahrscheinlicher als ein Rücksetzer.",
+   "szenarien": {
+    "gut": "Die Erholung am Gesamtmarkt hält an und Bau- sowie Rohstoffwerte bleiben gefragt.",
+    "schlecht": "Gewinnmitnahmen nach dem Lauf oder ein Rückschlag am Gesamtmarkt."
+   },
+   "treiber": [
+    "Top-Pick bei JPMorgan",
+    "Erholung von DAX und zyklischen Werten"
+   ],
+   "risiken": [
+    "Gesenkte Gewinnschätzungen bei AlphaValue",
+    "Kurz vor Überhitzung (RSI 73)"
+   ],
+   "termine": [
+    "30.11.2026: Monatswechsel",
+    "04.12.2026: US-Arbeitsmarktbericht"
+   ],
+   "quellen": [
+    {
+     "t": "Heidelberg Materials JPMorgan Raises Target to 230 Euros",
+     "u": "https://app.bigdata.com/documents/EA13818696954E3BE109669CA365037B?cnum=1",
+     "q": "Adalytica.com",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "Heidelberg Materials Aktie Prognose: JPMorgan hebt das Kursziel auf 230 Euro",
+     "u": "https://aktiencheck.de/artikel/heidelberg-materials-aktie-prognose-jpmorgan-hebt-das-kursziel-auf-230-euro-und",
+     "q": "aktiencheck.de",
+     "d": "2026-11-24"
+    },
+    {
+     "t": "AlphaValue/Baader Europe Cuts EPS Forecasts for Heidelberg Materials on Cost, Financing Pressures",
+     "u": "https://app.bigdata.com/documents/BA63D0CDAA4BD24874F3D56ECEE4BEC1?cnum=1",
+     "q": "MT Newswires",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Heidelberg Materials-Aktie: Q3-Ergebnis steigt, Ausblick bestätigt",
+     "u": "https://www.ad-hoc-news.de/boerse/news/corporate-news/heidelberg-materials-aktie-q3-ergebnis-steigt-ausblick-bestaetigt/70464739",
+     "q": "ad-hoc-news.de",
+     "d": "2026-11-05"
+    }
+   ]
+  },
+  "CLX": {
+   "einschaetzung": "Schwung stark, aber heiß gelaufen",
+   "warum": "Clorox liegt rund 25 % über dem Stand vor vier Wochen und 18 % über dem vor drei Monaten, steht am 10-Tage-Hoch und hat mit RSI 71 die Überhitzungsgrenze erreicht. Getragen wird der Lauf von der Suche nach defensiven Konsumwerten in einem schwachen November. Deutsche Bank sieht ab der zweiten Hälfte des Geschäftsjahres 2027 Chancen auf eine Gewinnerholung durch Sparprogramme. Kritisch: Laut Tikr deckt der freie Mittelzufluss die Dividende zuletzt nicht, und im Januar kommt ein neuer Chef.",
+   "ausblick": "Weil der Kurs gut 7 % über seinem 20-Tage-Schnitt liegt, ist eine Seitwärtsphase mit Ausschlägen am wahrscheinlichsten. Am Freitag zog Geld eher in Technologie- und zyklische Werte, was defensive Gewinner bremsen kann. Die 1,92 % sind bei einer üblichen Bewegung von 3,7 % möglich, aber unsicher.",
+   "szenarien": {
+    "gut": "Anleger bleiben bei defensiven Konsumwerten und der Kurs bricht über das jüngste Hoch aus.",
+    "schlecht": "Geld fließt weiter zurück in Technologiewerte und löst Gewinnmitnahmen bei den defensiven Gewinnern aus."
+   },
+   "treiber": [
+    "Umschichtung in defensive Konsumgüter",
+    "Bewertung unter dem Konkurrenten P&G"
+   ],
+   "risiken": [
+    "RSI 71, Kurs weit über dem 20-Tage-Schnitt",
+    "Rotation zurück in Technologiewerte",
+    "Dividende nicht vom freien Mittelzufluss gedeckt"
+   ],
+   "termine": [
+    "30.11.2026: Cyber Monday in den USA"
+   ],
+   "quellen": [
+    {
+     "t": "A $600,000 Portfolio in Clorox, Kimberly-Clark and Prudential Pays $27,543 a Year in Dividends. Here's What Happens if One Cuts",
+     "u": "https://app.bigdata.com/documents/646A3CB1A7C2E1D9A154EE7BA04E6AB5?cnum=1&cnum=4",
+     "q": "Tikr",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
+     "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
+     "q": "Bloomberg Línea",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "3 More Stocks to Buy After Earnings",
+     "u": "https://app.bigdata.com/documents/5A8B57C00381FF9F97C16C4E9DCE1F7F?cnum=2",
+     "q": "Bigdata.com",
+     "d": "2026-11-24"
+    },
+    {
+     "t": "Procter & Gamble Hits 52-Week High: Should You Buy Now or Wait?",
+     "u": "https://app.bigdata.com/documents/7B43BE765A07FF2035A691C27FFA1B63?cnum=1&cnum=6",
+     "q": "Nasdaq / Zacks",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Clorox (CLX) Stock Looks Fairly Valued After A 28% Slide",
+     "u": "https://app.bigdata.com/documents/5B562D50647494F9C1E7C5A6176AF6A0?cnum=1&cnum=3",
+     "q": "Simply Wall St",
+     "d": "2026-11-23"
+    }
+   ]
+  },
+  "CHTR": {
+   "einschaetzung": "Starker Schwung, sehr schwankungsanfällig",
+   "warum": "Charter hat in vier Wochen rund 41 % und in fünf Tagen gut 15 % zugelegt, liegt über drei Monate aber noch leicht im Minus (RSI 71). Auslöser ist der Plan, nach der Cox-Übernahme rund 2 Mrd. US-Dollar jährlich zu sparen; Deutsche Bank lobt die bessere Umwandlung in freien Mittelzufluss, JPMorgan hält die Aktie für günstig. Andere Häuser wie Wolfe Research und Bernstein sehen ihre Kursziele deutlich tiefer. Charter gehörte laut Bloomberg zu den stärksten S&P-500-Werten im November.",
+   "ausblick": "Nach einem so steilen Lauf sind weitere Anschlusskäufe ebenso möglich wie heftige Gewinnmitnahmen. Die nötigen 1,92 % sind von der Schwankung her leicht erreichbar, ein Rückschlag in ähnlicher Größe aber genauso; ehrlich betrachtet ist das ein Münzwurf mit Rückenwind.",
+   "szenarien": {
+    "gut": "Die Stimmung für Kabelwerte bleibt gut und Anleger setzen weiter auf Sparprogramm und Branchenkonsolidierung.",
+    "schlecht": "Gewinnmitnahmen nach dem Sprung oder neue Zweifel an den Breitband-Kundenzahlen."
+   },
+   "treiber": [
+    "Sparprogramm von rund 2 Mrd. US-Dollar",
+    "Übernahmefantasie im Kabelsektor"
+   ],
+   "risiken": [
+    "Kurs deutlich über mehreren Analysten-Kurszielen",
+    "Kundenverluste im Breitbandgeschäft",
+    "Sehr steiler Anstieg"
+   ],
+   "termine": [],
+   "quellen": [
+    {
+     "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
+     "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
+     "q": "Bloomberg Línea",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "Charter Communications (CHTR) Jumps After Cox Deal, Is It Still Cheap?",
+     "u": "https://app.bigdata.com/documents/6C42B1E6D9260607F1B815729596B378?cnum=2&cnum=1",
+     "q": "Yahoo Finance",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Charter Communications (CHTR) Stock Fair Value Moves Lower As Analysts Split On Broadband Outlook",
+     "u": "https://app.bigdata.com/documents/0A0FEF65411A550F2C110AA8F9310D17?cnum=3&cnum=2",
+     "q": "Yahoo Finance / Simply Wall St",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback - VZ, ANT, ADBE, TSLA In Focus",
+     "u": "https://app.bigdata.com/documents/3D08153EA20F56738C51C091AF49A2AB?cnum=1",
+     "q": "Yahoo Finance / Stocktwits",
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "DIS": {
+   "einschaetzung": "Ausbruch mit Rückenwind, aber teuer",
+   "warum": "Disney notiert auf dem höchsten Stand seit 2022, rund 15 % über dem Stand vor vier Wochen und 18 % über dem vor drei Monaten, RSI 71. Treiber sind starke Quartalszahlen, eine erhöhte Dividende, mehr Rückkäufe und die gerichtliche Entlastung im Streit mit der FCC. Neu am Wochenende: Der teure Animationsfilm Hexed bleibt am Thanksgiving-Wochenende deutlich hinter den Erwartungen zurück. Für den Konzern ist das eher eine Randnotiz, kann aber die Stimmung nach dem starken Lauf dämpfen.",
+   "ausblick": "Der Ausbruch auf ein Mehrjahreshoch kann weitere Käufer anziehen, mit RSI 71 und Kurs 7 % über dem 20-Tage-Schnitt ist aber auch eine Verschnaufpause plausibel. Die übliche Drei-Tage-Bewegung von 2,6 % liegt nur knapp über der Hürde von 1,92 %, das Ziel ist daher eher knapp erreichbar.",
+   "szenarien": {
+    "gut": "Der Ausbruch hält und weitere Analysten heben ihre Ziele an.",
+    "schlecht": "Gewinnmitnahmen nach dem starken Monat."
+   },
+   "treiber": [
+    "Mehrjahreshoch",
+    "FCC-Entlastung, höhere Dividende"
+   ],
+   "risiken": [
+    "Wenig Abstand zu Analystenzielen",
+    "Hürde nur knapp unter der üblichen Bewegung",
+    "Schwacher Kinostart von Hexed"
+   ],
+   "termine": [
+    "Dezember 2026: geplante Integration von Hulu in Disney+"
+   ],
+   "quellen": [
+    {
+     "t": "Disney's $200 Million \"Hexed\" Is Missing Its Thanksgiving Box Office Targets",
+     "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
+     "q": "Yahoo Finance",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "Disney Stock Just Closed at Its Highest Level Since April 2022",
+     "u": "https://app.bigdata.com/documents/A1BBCB56F78682A19AA266AC338AAB45?cnum=1",
+     "q": "AOL.com",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "DIS Stock Breaks Above $125 For First Time Since 2022",
+     "u": "https://app.bigdata.com/documents/03BB8B127DB3DBDDB2000E2BDEEE4898?cnum=1",
+     "q": "Yahoo Finance / Stocktwits",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Walt Disney (DIS) Could Be 4% Undervalued On Its FCC Court Win",
+     "u": "https://app.bigdata.com/documents/CFF455E352876373E368D96249687DAF?cnum=1",
+     "q": "Simply Wall St",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "Why Should Walt Disney Stock Holders Watch One Rising Number?",
+     "u": "https://app.bigdata.com/documents/4CCCE43202E276516AFBBD1C6088F6C1?cnum=3",
+     "q": "Yahoo Finance",
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  "APP": {
+   "einschaetzung": "Hohe Chance, hohes Risiko",
+   "warum": "AppLovin liegt rund 57 % über dem Stand vor vier Wochen, hat am Freitag gut 5 % gewonnen und steht knapp 4 % unter dem 10-Tage-Hoch (RSI 62). Laut Bloomberg war AppLovin der stärkste S&P-500-Wert im November, getragen von starken Zahlen und Berichten über Interesse an Criteo; einen bestätigten Deal gibt es weiter nicht. Jefferies zählt die Aktie nach dem Tech-Rückschlag zu seinen Favoriten (Kursziel 500 US-Dollar bei einem Schlusskurs von 399,21 US-Dollar). Die übliche Drei-Tage-Bewegung von 9,1 % liegt weit über der Hürde, die Richtung ist aber offen.",
+   "ausblick": "Hält die Erholung der Technologiewerte an, ist ein Anstieg über die Hürde gut möglich. Jede neue Meldung zu Criteo kann den Kurs aber stark in beide Richtungen bewegen, die Unsicherheit ist sehr hoch.",
+   "szenarien": {
+    "gut": "Die Tech-Erholung hält an und Anleger werten eine mögliche Criteo-Übernahme als Wachstumschance.",
+    "schlecht": "Ein teurer Zukauf wird bestätigt oder Technologiewerte geraten erneut unter Druck."
+   },
+   "treiber": [
+    "Erholung der Technologiewerte",
+    "Starkes Wachstum im letzten Quartal"
+   ],
+   "risiken": [
+    "Ungewisse Criteo-Übernahme",
+    "Sehr hohe Schwankung"
+   ],
+   "termine": [],
+   "quellen": [
+    {
+     "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
+     "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
+     "q": "Bloomberg Línea",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
+     "u": "https://app.bigdata.com/documents/B28B09D34D7418457F81CDE8FCC5A8AF?cnum=1",
+     "q": "CNBC Pro",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "AppLovin Jumped 32% in a Brutal Month-Then Dropped 15% This Week",
+     "u": "https://app.bigdata.com/documents/941DE9AC43E360B8D0D72765D2C6400B?cnum=1",
+     "q": "Yahoo Finance (Investing.com)",
+     "d": "2026-11-25"
+    },
+    {
+     "t": "AppLovin Falls as AI-Sector Weakness and Deal Speculation Pressure Shares",
+     "u": "https://app.bigdata.com/documents/9DB7DF68CCAE840C335EB381D79BA18C?cnum=1",
+     "q": "Quiver Quantitative",
+     "d": "2026-11-25"
+    },
+    {
+     "t": "AppLovin (APP) Could Be 25% Undervalued As Criteo Deal Talks Stir Debate",
+     "u": "https://app.bigdata.com/documents/2BC147996049E3E6F826550DB36474AC?cnum=1&cnum=2",
+     "q": "Yahoo Finance",
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  "WMT": {
+   "einschaetzung": "Solide, Weihnachtsgeschäft im Blick",
+   "warum": "Walmart liegt rund 10 % über dem Stand vor vier Wochen und 25 % über dem vor drei Monaten, RSI 72, mit gut 5 % Plus in fünf Tagen. Nach den Quartalszahlen hat das Management die Prognose angehoben. Die ersten Tage des Weihnachtsgeschäfts liefen laut Berichten besser als befürchtet, Einkaufszentren meldeten mehr Besucher als im Vorjahr, und Adobe erwartet für Cyber Monday 6,2 % mehr Onlineumsatz. Die Bewertung ist allerdings hoch.",
+   "ausblick": "Cyber Monday und weitere Daten zum Weihnachtsgeschäft liefern im Zeitraum Schlagzeilen, die den Kurs stützen können. Für 4,12 % in sieben Tagen braucht es aber etwas mehr als die übliche Bewegung von 3,8 %, das Ziel ist daher eher knapp.",
+   "szenarien": {
+    "gut": "Starke Zahlen vom Cyber-Monday-Wochenende bestätigen ein gutes Weihnachtsgeschäft.",
+    "schlecht": "Die hohe Bewertung führt bei neutralen Nachrichten zu Gewinnmitnahmen."
+   },
+   "treiber": [
+    "Weihnachtsgeschäft mit starken Onlinezahlen",
+    "Angehobene Prognose"
+   ],
+   "risiken": [
+    "Hohe Bewertung",
+    "Übliche Bewegung unter der Hürde"
+   ],
+   "termine": [
+    "30.11.2026: Cyber Monday in den USA",
+    "04.12.2026: US-Arbeitsmarktbericht"
+   ],
+   "quellen": [
+    {
+     "t": "Black Friday shoppers ring up early Christmas present for retailers despite economic worries",
+     "u": "https://app.bigdata.com/documents/E16F7D286CF3C6A4B5307F7F06543CD2?cnum=2",
+     "q": "FOX 10 Phoenix",
+     "d": "2026-11-29"
+    },
+    {
+     "t": "3 Dividend Stocks That Could Benefit From the Black Friday Shopping Rush",
+     "u": "https://app.bigdata.com/documents/461B19C224C1D0DEEDD04523869958A4?cnum=4&cnum=3",
+     "q": "AOL.com",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Retail Stocks to Watch as the Battle for $1 Trillion in Holiday Sales Intensifies",
+     "u": "https://app.bigdata.com/documents/ADDE52F18786D4CE327A82057AC655B4?cnum=2",
+     "q": "Business Insider",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "Walmart shares slip after a third-quarter beat and a higher full-year outlook",
+     "u": "https://startupfortune.com/walmart-shares-slip-after-a-third-quarter-beat-and-a-higher-full-year-outlook/",
+     "q": "Startup Fortune",
+     "d": "2026-11-19"
+    },
+    {
+     "t": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
+     "u": "https://app.bigdata.com/documents/654FD7E010E988B7594EFFDF9EE48161?cnum=2",
+     "q": "Yahoo Finance",
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "VLTO": {
+   "einschaetzung": "Gute Geschäftslage, Bewertung hoch",
+   "warum": "Veralto steigt seit Monaten stabil: rund 24 % in drei Monaten und 15 % in vier Wochen, Trend aufwärts, RSI 71, fast am 10-Tage-Hoch. Das dritte Quartal brachte mehr Umsatz, eine höhere Marge und einen angehobenen Jahresausblick. Von 16 Analysten raten laut Barchart zehn zum starken Kauf, das mittlere Kursziel von 124,69 US-Dollar liegt aber nur wenig über dem Kurs. Kritiker halten den Bewertungsaufschlag für schwer zu rechtfertigen.",
+   "ausblick": "Der Trend dürfte sich eher in kleinen Schritten fortsetzen. Die übliche Sieben-Tage-Bewegung von 3,7 % liegt unter der Hürde von 4,12 %, das Ziel ist ohne neuen Auslöser eher unwahrscheinlich; gewählt wurde der Wert wegen des stabilen Trends und weil andere Kandidaten schwächere Gründe haben.",
+   "szenarien": {
+    "gut": "Weitere Kurszielanhebungen und ein stabiler Gesamtmarkt.",
+    "schlecht": "Eine Bewertungskorrektur oder Zinssorgen vor der Fed-Sitzung."
+   },
+   "treiber": [
+    "Starke Margen und angehobene Prognose",
+    "Überwiegend positive Analysten"
+   ],
+   "risiken": [
+    "Kurs nahe am mittleren Kursziel",
+    "Übliche Bewegung unter der Hürde"
+   ],
+   "termine": [
+    "04.12.2026: US-Arbeitsmarktbericht",
+    "08.–09.12.2026: Zinssitzung der US-Notenbank"
+   ],
+   "quellen": [
+    {
+     "t": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
+     "u": "https://app.bigdata.com/documents/B9E937A6F20EFF2F3873D1A8E16284E8?cnum=1",
+     "q": "Livemint",
+     "d": "2026-11-28"
+    },
+    {
+     "t": "Veralto Stock: Analyst Estimates & Ratings",
+     "u": "https://app.bigdata.com/documents/2B0FF321B5072674DFDA9D4674E72031?cnum=1&cnum=2",
+     "q": "Yahoo Finance / Barchart",
+     "d": "2026-11-24"
+    },
+    {
+     "t": "Veralto: Solid Growth, But The Premium Is Hard To Justify",
+     "u": "https://finnhub.io/api/news?id=285d9f52059601abf6113d020ec43ee1f43b3b14f5f2f63a990bcd80adc1a6a7",
+     "q": "Seeking Alpha",
+     "d": "2026-11-21"
+    },
+    {
+     "t": "ETFs Are Net Sellers of Veralto (VLTO) on Nov. 23",
+     "u": "https://finnhub.io/api/news?id=1638feefb95d09bf854190d6e25e198fde444f680175bcc1c6f9c46fde439f1f",
+     "q": "Yahoo",
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  "AIZ": {
+   "einschaetzung": "Ruhiger Aufwärtstrend, für eine Woche aber eher knapp",
+   "warum": "Assurant liegt rund 12 % über dem Stand vor vier Wochen und etwa 15 % über dem vor drei Monaten, notiert am 10-Tage-Hoch mit einem neuen 52-Wochen-Hoch und hat in fünf Tagen knapp 4 % gewonnen; der RSI von 74 liegt knapp unter der Überhitzungsschwelle. Der Versicherer hat zuletzt die Dividende erhöht und wird in Analystenübersichten überwiegend positiv gesehen. Das erkannte Muster 52-Wochen-Hoch zeigt im Rückblick keinen klaren Vorteil. Seit Freitag gibt es keine neue Firmenmeldung.",
+   "ausblick": "Der Trend ist intakt, doch die übliche Sieben-Tage-Bewegung von 3,4 % liegt unter der nötigen Steigerung von 4,12 %. Ein Erreichen der Hürde ist damit nur bei einem überdurchschnittlich guten Verlauf realistisch, wahrscheinlicher ist eine langsamere Fortsetzung oder eine Verschnaufpause nach dem Anstieg.",
+   "szenarien": {
+    "gut": "Die freundliche Marktstimmung hält an und defensive Qualitätswerte mit steigender Dividende bleiben gefragt.",
+    "schlecht": "Gewinnmitnahmen nach dem Lauf nahe RSI 75 oder eine Umschichtung zurück in Technologiewerte."
+   },
+   "treiber": [
+    "Erhöhte Dividende",
+    "Positive Analystenstimmung",
+    "Stabiler Aufwärtstrend"
+   ],
+   "risiken": [
+    "Übliche Bewegung unter der Hürde",
+    "Kurz vor Überhitzung (RSI 74)"
+   ],
+   "termine": [],
+   "quellen": [
+    {
+     "t": "3 Stocks to Watch That Announced Dividend Hikes Amid Market Turmoil",
+     "u": "https://finnhub.io/api/news?id=fdc1f9d7239ae9b47160e21597bc315538edd0d13e84cde2802c2c4c8ad5e164",
+     "q": "Yahoo Finance",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Assurant Stock: Analyst Estimates & Ratings",
+     "u": "https://finnhub.io/api/news?id=f03291e744b54dffedcdc2eb4f12a5c3a125c5575f095e19262ac89718dc17e3",
+     "q": "Yahoo Finance",
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "MAR": {
+   "einschaetzung": "Gute Geschäftslage, kurzfristig Verschnaufpause",
+   "warum": "Marriott liegt rund 26 % über dem Stand vor drei Monaten, hat in fünf Tagen knapp 2 % zugelegt, RSI 60, gut 1 % unter dem 10-Tage-Hoch. Nach starken Zahlen zum dritten Quartal mit angehobener Gewinnprognose haben Bernstein (Ziel 479 US-Dollar) und Morgan Stanley (Ziel 431 US-Dollar) ihre Kursziele erhöht. Bernstein verweist auf robuste Nachfrage in den USA bei knappem Hotelneubau. Gegenwind kann die erwartete Zinserhöhung der US-Notenbank im Dezember sein.",
+   "ausblick": "Der Rücksetzer kann eine Konsolidierung im intakten Trend sein, die Analysten-Unterstützung spricht eher für eine Erholung. Die nötigen 17,4 % liegen aber weit über der üblichen 30-Tage-Bewegung von 7,5 %.",
+   "szenarien": {
+    "gut": "Die Reisenachfrage bleibt stark und weitere Analysten heben ihre Ziele an.",
+    "schlecht": "Konjunktursorgen oder hohe Zinsen belasten Reisewerte."
+   },
+   "treiber": [
+    "Angehobene Prognose",
+    "Kurszielerhöhungen"
+   ],
+   "risiken": [
+    "Leichter Abwärtsdruck zuletzt",
+    "Zinssensible Branche"
+   ],
+   "termine": [
+    "08.–09.12.2026: Zinssitzung der US-Notenbank"
+   ],
+   "quellen": [
+    {
+     "t": "Steady US job growth set to keep Fed's focus on inflation",
+     "u": "https://app.bigdata.com/documents/05AB10B4FBFFB16A1DB07E2F094180E1?cnum=2",
+     "q": "Malaysia Edge / Bloomberg",
+     "d": "2026-11-29"
+    },
+    {
+     "t": "Morgan Stanley Maintains Overweight on Marriott International, Raises Price Target to $431",
+     "u": "https://app.bigdata.com/documents/9FD8E8DE8F4918EF31ABB154364A6B1B?cnum=1",
+     "q": "Benzinga",
+     "d": "2026-11-20"
+    },
+    {
+     "t": "Marriott price target raised to $479 from $445 at Bernstein",
+     "u": "https://app.bigdata.com/documents/75AD4D62203E21AF2E405F451013D75D?cnum=1",
+     "q": "The Fly",
+     "d": "2026-11-16"
+    },
+    {
+     "t": "Marriott (MAR) Stock Fair Value Rises After Q3 Beat And Higher Guidance",
+     "u": "https://app.bigdata.com/documents/80C0DE2FC486C622F0400F927DA15C34?cnum=1",
+     "q": "Yahoo Finance / Simply Wall St",
+     "d": "2026-11-19"
+    }
+   ]
+  },
+  "IBE.MC": {
+   "einschaetzung": "Stabiler Versorger, Wahl am Sonntag",
+   "warum": "Iberdrola liegt rund 17 % über dem Stand vor drei Monaten, Trend aufwärts, am 10-Tage-Hoch, RSI 64. Die Deutsche Bank hat ihr Kursziel auf 24,50 Euro angehoben. Heute wählt Spanien ein neues Parlament; Umfragen sehen die konservative PP vorn, wohl angewiesen auf Vox, und Barclays erwartet von einer solchen Regierung kurzfristig Rückenwind durch eine wirtschaftsfreundlichere Politik. Der IBEX ging mit gut 1,7 % Plus am Freitag in die Wahl. Als Versorger bleibt die Aktie zinsempfindlich.",
+   "ausblick": "Der Wahlausgang dürfte die erste Woche prägen; ein Ergebnis wie in den Umfragen könnte Rückenwind bringen. Die übliche 30-Tage-Bewegung von 5,1 % liegt aber weit unter der Hürde von 17,4 %.",
+   "szenarien": {
+    "gut": "Ein klares Wahlergebnis mit einer Politik, die Netze und Kernkraft stützt.",
+    "schlecht": "Ein unklares Wahlergebnis oder steigende Anleihezinsen."
+   },
+   "treiber": [
+    "Spanische Wahl mit möglichem Rückenwind",
+    "Analysten-Kurszielanhebung"
+   ],
+   "risiken": [
+    "Zinsempfindlichkeit",
+    "Politische Unsicherheit"
+   ],
+   "termine": [
+    "29.11.2026: Parlamentswahl in Spanien, Ergebnis am Abend",
+    "08.–09.12.2026: Zinssitzung der US-Notenbank"
+   ],
+   "quellen": [
+    {
+     "t": "The Spanish stock market rises 1.72% and nears 19,400 points before the elections",
+     "u": "https://app.bigdata.com/documents/FF78687CA03334E773D708BCC9A64E56?cnum=1",
+     "q": "Infobae",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "WEEK AHEAD: US nonfarm payrolls growth to slow; Euro inflation to ease",
+     "u": "https://app.bigdata.com/documents/6634725E22BAC6920322898CA14D0F66?cnum=4",
+     "q": "Alliance News",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "Spain Sunday Election: impact of the probable right-wing coalition victory on stock and bond markets",
+     "u": "https://app.bigdata.com/documents/5561B454F7C9B7587C3C7E77B3E49349?cnum=4",
+     "q": "Zhitongcaijing",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Deutsche Bank Research raises Iberdrola price target to 24.50 euros",
+     "u": "https://app.bigdata.com/documents/85313E72F837E842DD2ABEDDE7AF2737?cnum=1",
+     "q": "Bigdata.com",
+     "d": "2026-11-23"
+    },
+    {
+     "t": "European Utility Stocks For Winter Watchlists As Gas Prices Climb",
+     "u": "https://app.bigdata.com/documents/BDD8FFDA744E31B806A0B2BFAD7A477C?cnum=1",
+     "q": "Yahoo Finance",
+     "d": "2026-11-23"
+    }
+   ]
+  },
+  "BRK-B": {
+   "einschaetzung": "Defensiver Anker, langsam",
+   "warum": "Berkshire Hathaway hat im November ein Rekordhoch erreicht und liegt rund 15 % über dem Stand vor drei Monaten. Zuletzt lief der Kurs ruhig, gut 2 % unter dem 10-Tage-Hoch, die Rechnung wertet das als günstigen Einstiegspunkt im Aufwärtstrend. Der Konzern hat seine Aktienrückkäufe beschleunigt, das operative Ergebnis sank im dritten Quartal aber. Die übliche 30-Tage-Bewegung von 5,2 % liegt weit unter der Hürde.",
+   "ausblick": "Wahrscheinlich ist eine ruhige Entwicklung mit leichtem Aufwärtstrend; die Aktie dient eher als Stabilisator. Die nötigen 17,4 % sind praktisch nicht realistisch.",
+   "szenarien": {
+    "gut": "Weitere Rückkäufe und anhaltende Suche nach sicheren Werten.",
+    "schlecht": "Eine starke Rotation zurück in Technologiewerte lässt die Aktie zurückfallen."
+   },
+   "treiber": [
+    "Aktienrückkäufe",
+    "Defensiver Charakter"
+   ],
+   "risiken": [
+    "Sinkendes operatives Ergebnis",
+    "Sehr träge"
+   ],
+   "termine": [
+    "08.–09.12.2026: Zinssitzung der US-Notenbank"
+   ],
+   "quellen": [
+    {
+     "t": "Steady US job growth set to keep Fed's focus on inflation",
+     "u": "https://app.bigdata.com/documents/05AB10B4FBFFB16A1DB07E2F094180E1?cnum=2",
+     "q": "Malaysia Edge / Bloomberg",
+     "d": "2026-11-29"
+    },
+    {
+     "t": "Berkshire breaks out to record high with fourth-quarter rally",
+     "u": "https://www.cnbc.com/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html",
+     "q": "CNBC",
+     "d": "2026-11-14"
+    },
+    {
+     "t": "Berkshire Hathaway accelerates stock buybacks, operating profit falls",
+     "u": "https://gvwire.com/2026/11/07/berkshire-hathaway-accelerates-stock-buybacks-operating-profit-falls/",
+     "q": "GV Wire",
+     "d": "2026-11-07"
+    }
+   ]
   }
  },
  "format": {
