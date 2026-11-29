@@ -1,8 +1,8 @@
 {
- "id": "b-2026-11-29-mittags",
+ "id": "b-2026-11-29-abends",
  "datum": "2026-11-29",
- "slot": "mittags",
- "erstellt": "2026-11-29T11:40:44.439Z",
+ "slot": "abends",
+ "erstellt": "2026-11-29T17:40:46.206Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -17152,6 +17152,13 @@
   "CLX": {
    "meldungen": [
     {
+     "t": "A $600,000 Portfolio in Clorox, Kimberly-Clark and Prudential Pays $27,543 a Year in Dividends. Here’s What Happens if One Cuts",
+     "u": "https://finnhub.io/api/news?id=9383d171f45f7d0ce2419ab68b0654153be13bd82022fdf6a54ad40627ce3435",
+     "q": "Yahoo",
+     "d": "2026-11-28",
+     "z": "Key TakeawaysA hypothetical $600,000 portfolio split evenly across Clorox, Kimberly-Clark and Prudential Financial pays about $27,500 a year in dividends at today’s prices, or about $2,300 a month. Prudential’s dividend is the best covered "
+    },
+    {
      "t": "DVY Vs. SPHD: Dividend Growth Beats A Higher Yield",
      "u": "https://finnhub.io/api/news?id=db599f2a00d61b4623e040b4b9c0acf6474a00768ad2c3535612f22532f42f1e",
      "q": "SeekingAlpha",
@@ -17178,19 +17185,19 @@
      "q": "Benzinga",
      "d": "2026-11-25",
      "z": ""
-    },
-    {
-     "t": "These 3 Stocks Have Raised Their Dividends Annually for at Least 49 Years. Should you Buy Them?",
-     "u": "https://finnhub.io/api/news?id=a1d2c8367cb50fb05bbb72ef3ca3d16a9db1bb2596448659c790815b7e7cb8a0",
-     "q": "Yahoo",
-     "d": "2026-11-24",
-     "z": "One of their annual raise streaks stands at 64."
     }
    ],
    "quartalszahlen": null
   },
   "VLTO": {
    "meldungen": [
+    {
+     "t": "Veralto (VLTO) Stock Trades Below Fair Value On Cash Flow Estimates",
+     "u": "https://finnhub.io/api/news?id=508a6bf2e8602a4a4296679cc278de64a82f75084e8e8e1ba231f631276f3a73",
+     "q": "Yahoo",
+     "d": "2026-11-29",
+     "z": "Veralto has logged a solid share price run in recent years, and the key issue now is whether that performance lines up with the cash it is expected to generate. With the stock recently closing at US$120.06, investors are asking if the curre"
+    },
     {
      "t": "ETFs Are Net Sellers of Veralto (VLTO) on Nov. 23",
      "u": "https://finnhub.io/api/news?id=1638feefb95d09bf854190d6e25e198fde444f680175bcc1c6f9c46fde439f1f",
@@ -17265,6 +17272,13 @@
   "DIS": {
    "meldungen": [
     {
+     "t": "Disney Just Raised Its Dividend 33%. Here’s How Many Shares It Now Takes to Cover Your Disney+ Subscription.",
+     "u": "https://finnhub.io/api/news?id=07c4af5aae8919cfe70c61bdc889975c644418e2e3a96a79f5ac12909006c691",
+     "q": "Yahoo",
+     "d": "2026-11-29",
+     "z": "Disney raised both the price of Disney+ and its dividend this fall. Here is how much stock it takes to let one pay for the other."
+    },
+    {
      "t": "In 1951, Walt Disney Hired ‘the Real-Life Mary Poppins’ as His Housekeeper and Gave Her Disney Stock Every Christmas. She Never Sold a Share and Left More Than $9 Million",
      "u": "https://finnhub.io/api/news?id=279835059746bfddd218f76bd396a24f7f8ad177e991fd47f74e772855b03462",
      "q": "Yahoo",
@@ -17291,13 +17305,6 @@
      "q": "SeekingAlpha",
      "d": "2026-11-27",
      "z": "Analyst sees BCVâs convertible exposure as a potential diversifier with a 10.01% yield, though stock and bond correlations preclude negative beta."
-    },
-    {
-     "t": "Should One Cash Number Scare Walt Disney Holders?",
-     "u": "https://finnhub.io/api/news?id=65a31bf4febad5d530c1136ba7d0dc4e16989c9a67ca4b3e27bf8a8d52e6a048",
-     "q": "Yahoo",
-     "d": "2026-11-27",
-     "z": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next."
     }
    ],
    "quartalszahlen": null
@@ -17458,6 +17465,13 @@
   "COST": {
    "meldungen": [
     {
+     "t": "Costco Stock Could Deliver Another Strong Year for Shareholders",
+     "u": "https://finnhub.io/api/news?id=e43b7e1f26a975d04702e085e0e701ae4d8340172b3b0a23a1c667001ef98e89",
+     "q": "Yahoo",
+     "d": "2026-11-29",
+     "z": "Costco has already outrun Wall Street's price target, and the valuation leaves little room for error. So what would the warehouse giant need to pull off next year to push shares even higher, and what could derail it?"
+    },
+    {
      "t": "Wall Street Week Ahead",
      "u": "https://finnhub.io/api/news?id=d91df327f23f12f841de3db801decb5f8d7abefd534bcaaf1b052dcab6ae112f",
      "q": "SeekingAlpha",
@@ -17484,19 +17498,19 @@
      "q": "Yahoo",
      "d": "2026-11-28",
      "z": "Walmart just logged its best month in over 25 years, yet the numbers beneath the rally tell a more complicated story. Thin cash flow, a swelling debt load, and a surprise earnings drop raise a pointed question for anyone holding the stock."
-    },
-    {
-     "t": "Costco: Full Cart, Stretched Multiple; Strong Sell",
-     "u": "https://finnhub.io/api/news?id=005427416c54a34ab6f2a0623be7c16c5ddad3ba14e9cdecd4bb0ead3455d4d9",
-     "q": "SeekingAlpha",
-     "d": "2026-11-28",
-     "z": "Costco Wholesale Corporation is rated a strong sell, as its exceptional retail business cannot justify 47 times earnings."
     }
    ],
    "quartalszahlen": "2026-12-10"
   },
   "WMT": {
    "meldungen": [
+    {
+     "t": "Walmart Is a Great Business. Is It a Great Stock for 2027?",
+     "u": "https://finnhub.io/api/news?id=bf07126f3a1760d7be8f08165b7452a8426c6eae0c156b394164ad67a481c995",
+     "q": "Yahoo",
+     "d": "2026-11-29",
+     "z": "Walmart is firing on all cylinders, but here's why the business may outrun the stock next year."
+    },
     {
      "t": "My Top 2 Dividend Stocks to Hold Through Any Market Downturn",
      "u": "https://finnhub.io/api/news?id=8c1666b14b9dab7927da4fbe5efddb5e6fb08310698ede80c62779a594725446",
@@ -17519,18 +17533,11 @@
      "z": "Investors watch Cyber Monday sales, Nvidia CEO Jensen Huangâs Washington appearances and a November jobs report economists expect to show 95K-100K new jobs."
     },
     {
-     "t": "Black Friday shoppers send retailers a troubling 82% warning",
-     "u": "https://finnhub.io/api/news?id=e3162a440a428662cfae5562e3f4e6d678a0f99f45f779cc9f59d119fac01503",
-     "q": "Yahoo",
+     "t": "Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop",
+     "u": "https://finnhub.io/api/news?id=0dcea9f4b848eb3e4cde65e5d22aed5141b179fe5a3cffd67b808b608d55b178",
+     "q": "Benzinga",
      "d": "2026-11-28",
-     "z": "Millions of Americans are preparing to shop this Thanksgiving weekend."
-    },
-    {
-     "t": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-     "u": "https://finnhub.io/api/news?id=70a54d4990e1c2851e04c5e8e0e24c6724d1d48e585b784e0702bbcfa96c9213",
-     "q": "Yahoo",
-     "d": "2026-11-28",
-     "z": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential."
+     "z": "ChatGPT and Gemini are changing how Americans discover products, compare prices and hunt for Black Friday deals."
     }
    ],
    "quartalszahlen": null
@@ -17541,6 +17548,13 @@
   },
   "AIZ": {
    "meldungen": [
+    {
+     "t": "Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially",
+     "u": "https://finnhub.io/api/news?id=fb2208cf6907bde31604ec34f255f70fffd06077bbeb19af64feb75840c21ed0",
+     "q": "SeekingAlpha",
+     "d": "2026-11-29",
+     "z": "The analyst sees options selling as a potential 12%-15% annual income strategy that requires discipline, risk management, and due diligence."
+    },
     {
      "t": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
      "u": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc",
@@ -17568,13 +17582,6 @@
      "q": "Yahoo",
      "d": "2026-11-27",
      "z": "Here is how EPR Properties (EPR) and Assurant (AIZ) have performed compared to their sector so far this year."
-    },
-    {
-     "t": "3 Stocks to Watch That Announced Dividend Hikes Amid Market Turmoil",
-     "u": "https://finnhub.io/api/news?id=fdc1f9d7239ae9b47160e21597bc315538edd0d13e84cde2802c2c4c8ad5e164",
-     "q": "Yahoo",
-     "d": "2026-11-26",
-     "z": "Three dividend stocks--AIZ, HPE and BSY--announced dividend hikes amid market volatility, offering investors income opportunities and a potential buffer against market uncertainty."
     }
    ],
    "quartalszahlen": null
@@ -17614,6 +17621,13 @@
   },
   "TECH": {
    "meldungen": [
+    {
+     "t": "Tracking Ruane, Cunniff, & Goldfarb's Sequoia Fund Portfolio - Q3 2026 Update",
+     "u": "https://finnhub.io/api/news?id=62e3ede555c192958d7139abfa273cbb8f686485945c838214d043611fa7fa6b",
+     "q": "SeekingAlpha",
+     "d": "2026-11-29",
+     "z": "Ruane, Cunniff & Goldfarbâs Q3 2026 13F portfolio fell to $6.14B from $6.43B as holdings dropped from 54 to 47; Alphabet stayed largest at 12%."
+    },
     {
      "t": "What Makes Bio-Techne (TECH) a Good Bet Following Its Buyout?",
      "u": "https://finnhub.io/api/news?id=61afad531ab4139be954f75d8f283dbbdcc5c3617e03c54486a6289066e194c6",
