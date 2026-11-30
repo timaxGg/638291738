@@ -1,38 +1,38 @@
 {
- "id": "b-2026-11-30-morgens",
+ "id": "b-2026-11-30-mittags",
  "datum": "2026-11-30",
- "slot": "morgens",
- "erstellt": "2026-11-30T07:18:20+01:00",
- "markt": "Die Woche beginnt freundlich: Asiens Börsen legen zu, US- und DAX-Futures stehen rund ein halbes Prozent im Plus, nachdem der S&P 500 seine beste Woche seit April 2025 hinter sich hat, auch wenn der November insgesamt schwach war. In Spanien hat das rechte Lager aus PP und Vox bei der Parlamentswahl laut vorläufigem Ergebnis eine Mehrheit errungen, Ministerpräsident Sánchez räumte die Niederlage ein; die Madrider Börse reagiert heute erstmals. Belastend bleiben der Konflikt um die Straße von Hormus, die Debatte um Nvidia und der US-Arbeitsmarktbericht am Freitag, der laut Reuters über eine weitere Zinserhöhung mitentscheiden kann.",
+ "slot": "mittags",
+ "erstellt": "2026-11-30T13:17:38+01:00",
+ "markt": "Europas Börsen liegen zur Mittagszeit leicht im Plus, der Stoxx 600 gewinnt rund 0,3 %; Technologie-, Öl- und Rohstoffwerte führen, Einzelhandel und Nahrungsmittel hinken hinterher. In Madrid stützt der Wahlsieg des rechten Lagers vor allem Banken, die US-Futures zeigen vor Börsenstart nach oben, angeführt von Chipwerten. Im Blick bleiben die Auftritte von Nvidia-Chef Huang im Kongress, Inflationsdaten aus Deutschland und der Eurozone sowie der US-Arbeitsmarktbericht am Freitag; laut CME FedWatch rechnen Anleger fast sicher mit einer Zinserhöhung der Fed im Dezember.",
  "marktQuellen": [
   {
-   "t": "Asia shares extend rally, Nvidia remains a risk",
-   "u": "https://app.bigdata.com/documents/5709F75C3770405C812F13F377000DB8?cnum=1",
-   "q": "Channel NewsAsia / Reuters",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Asian stocks, Nasdaq futures rise as AI rebounds",
-   "u": "https://app.bigdata.com/documents/F5084749EAD99D35DE0A1DDB35D1ECFC?cnum=1",
-   "q": "Business Times (Singapore)",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Spain's Right-wing Bloc Secures Majority; Prime Minister Pedro Sánchez Concedes Defeat",
-   "u": "https://app.bigdata.com/documents/C5C483AB22D7DA90931A5A69B6E7E6B7?cnum=1",
+   "t": "Stocks Lift On European Bourses Midday After Spanish Elections",
+   "u": "https://app.bigdata.com/documents/5561E9DE990EE1B36924C76AB0D44276?cnum=1",
    "q": "MT Newswires",
    "d": "2026-11-30"
   },
   {
-   "t": "Stock Market Open Report November 30, 2026",
-   "u": "https://app.bigdata.com/documents/E424ABC8337E7811C5BDC22FFDE03FDF?cnum=6",
-   "q": "HDFC Sky",
+   "t": "Mixed trading on European stock exchanges, Stoxx 600 index up 0,2 percent",
+   "u": "https://app.bigdata.com/documents/D6100D0153680DA83587D1C1D37C021B?cnum=1",
+   "q": "Finwire",
    "d": "2026-11-30"
   },
   {
-   "t": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom",
-   "u": "https://app.bigdata.com/documents/53690C4E30AE561CA1DE04535212BC23?cnum=1",
-   "q": "Yahoo! Finance",
+   "t": "European Midday Briefing: Shares Rise as Investors Regain Confidence",
+   "u": "https://app.bigdata.com/documents/7BEF8C4D2304491C18FAB875E4DB6058?cnum=1",
+   "q": "Morningstar / Dow Jones",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up",
+   "u": "https://app.bigdata.com/documents/5E072E58E551FC991A886831643D10DE?cnum=1",
+   "q": "MT Newswires",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground",
+   "u": "https://app.bigdata.com/documents/E3F895144AF98F44803D0D5407864A48?cnum=1",
+   "q": "Benzinga",
    "d": "2026-11-30"
   }
  ],
@@ -42,7 +42,7 @@
     "s": "HEI.DE",
     "einschaetzung": "Trend intakt, Analysten uneinig",
     "warum": "Heidelberg Materials liegt rund 24 % über dem Stand vor vier Wochen, hat in fünf Tagen fast 8 % zugelegt und steht am 10-Tage-Hoch; der RSI von 74 liegt knapp unter der Überhitzungsgrenze. JPMorgan führt die Aktie als Top-Pick unter den Baustoffherstellern, Kursziel 230 Euro, und erwartet für 2027 wieder steigende Preise. AlphaValue/Baader hat dagegen die Gewinnschätzungen wegen höherer Abschreibungen und Finanzierungskosten gesenkt. Über das Wochenende kamen nur Meldungen ohne Kursgewicht, etwa zu einem Pilotprojekt mit CO2-negativem Beton in Großbritannien.",
-    "ausblick": "Die DAX-Futures zeigen zum Wochenstart nach oben, das stützt zyklische Werte; nach fast 8 % in fünf Tagen und RSI 74 ist aber auch eine Pause plausibel. Die übliche Drei-Tage-Bewegung von 3,5 % liegt über der Hürde von 1,92 %, das Ziel ist erreichbar, aber nicht wahrscheinlicher als ein Rücksetzer.",
+    "ausblick": "Der DAX liegt mittags leicht im Plus und Rohstoff- sowie Industriewerte sind in Europa gefragt, das stützt zyklische Werte; nach fast 8 % in fünf Tagen und RSI 74 ist aber auch eine Pause plausibel. Die übliche Drei-Tage-Bewegung von 3,5 % liegt über der Hürde von 1,92 %, das Ziel ist erreichbar, aber nicht wahrscheinlicher als ein Rücksetzer.",
     "szenarien": {
      "gut": "Die Erholung am Gesamtmarkt hält an und Bau- sowie Rohstoffwerte bleiben gefragt.",
      "schlecht": "Gewinnmitnahmen nach dem Lauf oder ein Rückschlag am Gesamtmarkt."
@@ -162,7 +162,7 @@
    {
     "s": "CHTR",
     "einschaetzung": "Starker Schwung, sehr schwankungsanfällig",
-    "warum": "Charter hat in vier Wochen rund 41 % und in fünf Tagen gut 15 % zugelegt, liegt über drei Monate aber noch leicht im Minus (RSI 71). Auslöser ist der Plan, nach der Cox-Übernahme rund 2 Mrd. US-Dollar jährlich zu sparen; Deutsche Bank lobt die bessere Umwandlung in freien Mittelzufluss, JPMorgan hält die Aktie für günstig. Andere Häuser wie Wolfe Research und Bernstein sehen ihre Kursziele deutlich tiefer. Charter gehörte laut Bloomberg und einer Wochenbilanz von ABCMoney zu den stärksten S&P-500-Werten im November.",
+    "warum": "Charter hat in vier Wochen rund 41 % und in fünf Tagen gut 15 % zugelegt, liegt über drei Monate aber noch leicht im Minus (RSI 71). Auslöser ist der Plan, nach der Cox-Übernahme rund 2 Mrd. US-Dollar jährlich zu sparen; Deutsche Bank lobt die bessere Umwandlung in freien Mittelzufluss, JPMorgan hält die Aktie für günstig. Andere Häuser wie Wolfe Research und Bernstein sehen ihre Kursziele deutlich tiefer. Charter gehörte laut Bloomberg und einer Wochenbilanz von ABCMoney zu den stärksten S&P-500-Werten im November. Laut FactSet liegt das Durchschnittsurteil der Analysten bei „Halten“ mit einem mittleren Kursziel von 162,82 US-Dollar, also nur wenig über dem aktuellen Kurs.",
     "ausblick": "Nach einem so steilen Lauf sind weitere Anschlusskäufe ebenso möglich wie heftige Gewinnmitnahmen. Die nötigen 1,92 % sind von der Schwankung her leicht erreichbar, ein Rückschlag in ähnlicher Größe aber genauso; ehrlich betrachtet ist das ein Münzwurf mit Rückenwind.",
     "szenarien": {
      "gut": "Die Stimmung für Kabelwerte bleibt gut und Anleger setzen weiter auf Sparprogramm und Branchenkonsolidierung.",
@@ -180,6 +180,12 @@
     "termine": [],
     "zuversicht": "niedrig",
     "quellen": [
+     {
+      "t": "Arete Adjusts Price Target on Charter Communications",
+      "u": "https://app.bigdata.com/documents/279DA389CF877C278CAC19BA586C0EFB?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-11-30"
+     },
      {
       "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
       "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
@@ -337,7 +343,7 @@
     "s": "CLX",
     "einschaetzung": "Schwung stark, aber heiß gelaufen",
     "warum": "Clorox liegt rund 25 % über dem Stand vor vier Wochen und 18 % über dem vor drei Monaten, steht am 10-Tage-Hoch und hat mit RSI 71 die Überhitzungsgrenze erreicht. Getragen wird der Lauf von der Suche nach defensiven Konsumwerten in einem schwachen November. Deutsche Bank sieht ab der zweiten Hälfte des Geschäftsjahres 2027 Chancen auf eine Gewinnerholung durch Sparprogramme. Kritisch: Laut Tikr deckt der freie Mittelzufluss die Dividende zuletzt nicht, und im Januar kommt ein neuer Chef.",
-    "ausblick": "Weil der Kurs gut 7 % über seinem 20-Tage-Schnitt liegt, ist eine Seitwärtsphase mit Ausschlägen am wahrscheinlichsten. Zum Wochenstart steigen vor allem die Nasdaq-Futures, die Erholung der Technologiewerte kann Geld aus defensiven Gewinnern abziehen. Die 1,92 % sind bei einer üblichen Bewegung von 3,7 % möglich, aber unsicher.",
+    "ausblick": "Weil der Kurs gut 7 % über seinem 20-Tage-Schnitt liegt, ist eine Seitwärtsphase mit Ausschlägen am wahrscheinlichsten. Die Erholung der Technologiewerte kann Geld aus defensiven Gewinnern wie Clorox abziehen. Die nötigen 4,12 % in sieben Tagen liegen unter der üblichen Bewegung von 5,7 %, sind also möglich, aber keineswegs sicher.",
     "szenarien": {
      "gut": "Anleger bleiben bei defensiven Konsumwerten und der Kurs bricht über das jüngste Hoch aus.",
      "schlecht": "Geld fließt weiter zurück in Technologiewerte und löst Gewinnmitnahmen bei den defensiven Gewinnern aus."
@@ -398,7 +404,7 @@
     "s": "DIS",
     "einschaetzung": "Ausbruch mit Rückenwind, aber teuer",
     "warum": "Disney notiert auf dem höchsten Stand seit 2022, rund 15 % über dem Stand vor vier Wochen und 18 % über dem vor drei Monaten, RSI 71. Treiber sind starke Quartalszahlen, eine erhöhte Dividende, mehr Rückkäufe und die gerichtliche Entlastung im Streit mit der FCC. Neu am Wochenende: Der teure Animationsfilm Hexed bleibt am Thanksgiving-Wochenende deutlich hinter den Erwartungen zurück. Für den Konzern ist das eher eine Randnotiz, kann aber die Stimmung nach dem starken Lauf dämpfen.",
-    "ausblick": "Der Ausbruch auf ein Mehrjahreshoch kann weitere Käufer anziehen, mit RSI 71 und Kurs 7 % über dem 20-Tage-Schnitt ist aber auch eine Verschnaufpause plausibel. Die übliche Drei-Tage-Bewegung von 2,6 % liegt nur knapp über der Hürde von 1,92 %, das Ziel ist daher eher knapp erreichbar.",
+    "ausblick": "Der Ausbruch auf ein Mehrjahreshoch kann weitere Käufer anziehen, mit RSI 71 und Kurs 7 % über dem 20-Tage-Schnitt ist aber auch eine Verschnaufpause plausibel. Die übliche Sieben-Tage-Bewegung von 4,0 % liegt knapp unter der Hürde von 4,12 %, das Ziel ist daher nur bei überdurchschnittlichem Verlauf erreichbar.",
     "szenarien": {
      "gut": "Der Ausbruch hält und weitere Analysten heben ihre Ziele an.",
      "schlecht": "Gewinnmitnahmen nach dem starken Monat."
@@ -470,7 +476,8 @@
     ],
     "risiken": [
      "Hohe Bewertung",
-     "Übliche Bewegung unter der Hürde"
+     "Übliche Bewegung unter der Hürde",
+     "Einzelhandel in Europa heute schwächste Branche"
     ],
     "termine": [
      "30.11.2026: Cyber Monday in den USA",
@@ -512,6 +519,12 @@
       "t": "Walmart has some of the best Cyber Monday deals on the internet",
       "u": "https://app.bigdata.com/documents/AC4A7D436281F4EA5CC847CA106D7CDC?cnum=1",
       "q": "New York Post",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Walmart Cyber Monday deals that are actually worth it",
+      "u": "https://app.bigdata.com/documents/132992F9DA52759286867B629460826F?cnum=2",
+      "q": "WBAL Channel",
       "d": "2026-11-30"
      }
     ]
@@ -606,7 +619,7 @@
     "s": "VLTO",
     "einschaetzung": "Gute Geschäftslage, Bewertung hoch",
     "warum": "Veralto steigt seit Monaten stabil: rund 24 % in drei Monaten und 15 % in vier Wochen, Trend aufwärts, RSI 71, fast am 10-Tage-Hoch. Das dritte Quartal brachte mehr Umsatz, eine höhere Marge und einen angehobenen Jahresausblick. Von 16 Analysten raten laut Barchart zehn zum starken Kauf, das mittlere Kursziel von 124,69 US-Dollar liegt aber nur wenig über dem Kurs. Kritiker halten den Bewertungsaufschlag für schwer zu rechtfertigen.",
-    "ausblick": "Der Trend dürfte sich eher in kleinen Schritten fortsetzen. Die übliche Sieben-Tage-Bewegung von 3,7 % liegt unter der Hürde von 4,12 %, das Ziel ist ohne neuen Auslöser eher unwahrscheinlich; gewählt wurde der Wert wegen des stabilen Trends und weil andere Kandidaten schwächere Gründe haben.",
+    "ausblick": "Der Trend dürfte sich eher in kleinen Schritten fortsetzen, ohne bekannten Firmentermin im Zeitraum. Die übliche 30-Tage-Bewegung von 7,6 % liegt weit unter der Hürde von 17,44 %, ein solcher Anstieg ist nicht realistisch; gewählt wurde der Wert wegen des stabilen Trends und weil andere Kandidaten schwächere Gründe haben.",
     "szenarien": {
      "gut": "Weitere Kurszielanhebungen und ein stabiler Gesamtmarkt.",
      "schlecht": "Eine Bewertungskorrektur oder Zinssorgen vor der Fed-Sitzung."
@@ -655,7 +668,7 @@
     "s": "WMT",
     "einschaetzung": "Solide, Weihnachtsgeschäft im Blick",
     "warum": "Walmart liegt rund 10 % über dem Stand vor vier Wochen und 25 % über dem vor drei Monaten, RSI 72, mit gut 5 % Plus in fünf Tagen. Nach den Quartalszahlen hat das Management die Prognose angehoben. Laut Adobe stiegen die US-Onlineausgaben am Black Friday um 11 % auf einen Rekord von 13,1 Mrd. US-Dollar, für den heutigen Cyber Monday werden 15,1 Mrd. erwartet; Walmart wirbt mit großen Rabatten. Mit 3,8 % Inflation im Oktober sagt mehr Umsatz aber nicht automatisch mehr Kaufkraft, und die Bewertung ist hoch.",
-    "ausblick": "Cyber Monday und weitere Daten zum Weihnachtsgeschäft liefern im Zeitraum Schlagzeilen, die den Kurs stützen können. Für 4,12 % in sieben Tagen braucht es aber etwas mehr als die übliche Bewegung von 3,8 %, das Ziel ist daher eher knapp.",
+    "ausblick": "Daten zum Weihnachtsgeschäft dürften im Zeitraum Schlagzeilen liefern, die den Kurs stützen können; Walmarts Cyber-Monday-Aktion läuft bis zum 2. Dezember. Die nötigen 17,44 % in 30 Tagen liegen aber weit über der üblichen Bewegung von 7,8 %, realistisch ist eher eine ruhigere Fortsetzung des Trends.",
     "szenarien": {
      "gut": "Starke Zahlen vom Cyber-Monday-Wochenende bestätigen ein gutes Weihnachtsgeschäft.",
      "schlecht": "Die hohe Bewertung führt bei neutralen Nachrichten zu Gewinnmitnahmen."
@@ -666,7 +679,8 @@
     ],
     "risiken": [
      "Hohe Bewertung",
-     "Übliche Bewegung unter der Hürde"
+     "Übliche Bewegung unter der Hürde",
+     "Einzelhandel in Europa heute schwächste Branche"
     ],
     "termine": [
      "30.11.2026: Cyber Monday in den USA",
@@ -708,6 +722,12 @@
       "t": "Walmart has some of the best Cyber Monday deals on the internet",
       "u": "https://app.bigdata.com/documents/AC4A7D436281F4EA5CC847CA106D7CDC?cnum=1",
       "q": "New York Post",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Walmart Cyber Monday deals that are actually worth it",
+      "u": "https://app.bigdata.com/documents/132992F9DA52759286867B629460826F?cnum=2",
+      "q": "WBAL Channel",
       "d": "2026-11-30"
      }
     ]
@@ -763,14 +783,14 @@
    {
     "s": "IBE.MC",
     "einschaetzung": "Stabiler Versorger, Wahl entschieden",
-    "warum": "Iberdrola liegt rund 17 % über dem Stand vor drei Monaten, Trend aufwärts, am 10-Tage-Hoch, RSI 64. Die Deutsche Bank hat ihr Kursziel auf 24,50 Euro angehoben. Bei der Parlamentswahl kamen PP und Vox laut vorläufigem Ergebnis zusammen auf 184 der 350 Sitze, mehr als die nötigen 176; Barclays hatte von einer solchen Regierung kurzfristig Rückenwind durch eine wirtschaftsfreundlichere Politik erwartet. Wie Vox die künftige Energie- und Steuerpolitik prägt, ist aber offen, und als Versorger bleibt die Aktie zinsempfindlich.",
+    "warum": "Iberdrola liegt rund 17 % über dem Stand vor drei Monaten, Trend aufwärts, am 10-Tage-Hoch, RSI 64. Die Deutsche Bank hat ihr Kursziel auf 24,50 Euro angehoben. Nach der Wahl kommen PP, Vox und UPN laut RBC zusammen auf 188 der 350 Sitze; RBC sieht darin heute ausdrücklich einen Vorteil für spanische Versorger wie Iberdrola, weil beide Parteien längere Laufzeiten für Kernkraftwerke, schnelleren Netzausbau und den Wegfall der 7-%-Stromsteuer wollen. Zudem hat Iberdrola mit bp die größte laufende Anlage für grünen Wasserstoff in Spanien in Betrieb genommen, was eher Image als Ergebnis bewegt. Als Versorger bleibt die Aktie aber zinsempfindlich, und wie stark Vox die Energiepolitik prägt, ist offen.",
     "ausblick": "Die erste Reaktion der Madrider Börse heute dürfte den Ton setzen; ein klares Ergebnis nimmt Unsicherheit heraus. Die übliche 30-Tage-Bewegung von 5,1 % liegt aber weit unter der Hürde von 17,4 %, ein solcher Anstieg ist nicht realistisch.",
     "szenarien": {
      "gut": "Die neue Mehrheit bildet zügig eine Regierung mit einer Politik, die Netze und Kernkraft stützt.",
      "schlecht": "Zähe Koalitionsgespräche mit Vox oder steigende Anleihezinsen."
     },
     "treiber": [
-     "Klare Mehrheit nach der Wahl",
+     "Klare Mehrheit nach der Wahl, RBC sieht Rückenwind für Versorger",
      "Analysten-Kurszielanhebung"
     ],
     "risiken": [
@@ -784,6 +804,18 @@
     ],
     "zuversicht": "niedrig",
     "quellen": [
+     {
+      "t": "RBC Sees Spanish Utilities Benefiting from People's Party, Vox Election Win",
+      "u": "https://app.bigdata.com/documents/842A42027AA7E7D7EFD69718E46BFE95?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Iberdrola and bp start operating the largest green hydrogen plant in Spain",
+      "u": "https://app.bigdata.com/documents/45D376EE9667A926251D20D2435D4136?cnum=1",
+      "q": "Iberdrola (PubT)",
+      "d": "2026-11-30"
+     },
      {
       "t": "Spain's right-wing parties win parliamentary majority as vote counting nears completion",
       "u": "https://app.bigdata.com/documents/FF1C71093A14D7276CA09031752ABCCF?cnum=3&cnum=1",
