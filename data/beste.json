@@ -1,26 +1,26 @@
 {
- "id": "b-2026-12-01-mittags",
+ "id": "b-2026-12-01-abends",
  "datum": "2026-12-01",
- "slot": "mittags",
- "erstellt": "2026-12-01T12:18:01.740Z",
- "markt": "Europas Börsen bauen am Mittag ihre Gewinne aus: Der DAX liegt knapp 1 % im Plus, der Stoxx 600 rund 0,5 %, getragen von Banken- und Ölwerten, während Technologiewerte nach der Erholung pausieren. Die Inflation der Eurozone fiel im November mit 3,7 % niedriger aus als erwartet, und der Einkaufsmanagerindex der Industrie erreichte den höchsten Stand seit 54 Monaten; eine Zinserhöhung der EZB am 17. Dezember gilt dennoch als wahrscheinlich. Der Ölpreis steigt wegen neuer Angriffe in der Straße von Hormus, am Nachmittag folgen US-Daten und die Anhörung von Nvidia-Chef Huang im Kongress.",
+ "slot": "abends",
+ "erstellt": "2026-12-01T18:17:45.000Z",
+ "markt": "Europas Börsen schlossen am Dienstag fester: Stoxx 600, DAX und CAC 40 gewannen jeweils rund 0,8 %, getragen von Rohstoff-, Energie- und Bankwerten, während Technologiewerte leicht nachgaben. Die Inflation der Eurozone sank im November stärker als erwartet auf 3,7 %, eine Zinserhöhung der EZB am 17. Dezember gilt trotzdem als wahrscheinlich. In den USA setzten KI- und Technologiewerte ihre Erholung nach dem schwachen November fort, Bitcoin und Kryptowerte erholten sich; im Blick bleiben die Aussagen von Nvidia-Chef Huang vor dem Kongress und der Arbeitsmarktbericht am Freitag.",
  "marktQuellen": [
   {
-   "t": "Bank and Oil Shares Lead European Bourses Higher",
-   "u": "https://app.bigdata.com/documents/A6026130F1B4B35569D9CA3544C13D9B?cnum=1",
-   "q": "MT Newswires",
+   "t": "Europe close: Stocks rise as banks, basic resources advance",
+   "u": "https://app.bigdata.com/documents/5D60E7FEA4D231ADD6C98FF78DCDE486?cnum=1",
+   "q": "ShareCast",
    "d": "2026-12-01"
   },
   {
-   "t": "Europe gains momentum to open December",
-   "u": "https://app.bigdata.com/documents/1D013A7BBA05E8EA9E4163181F6CA427?cnum=1",
-   "q": "Easy Bourse / Zonebourse",
+   "t": "Europe closes in the green, bond yields tighten",
+   "u": "https://app.bigdata.com/documents/9789539950DE7F81823C5C47B90428BB?cnum=1",
+   "q": "Boursorama",
    "d": "2026-12-01"
   },
   {
-   "t": "European Midday Briefing: Shares Gain Amid Broad Market Optimism",
-   "u": "https://app.bigdata.com/documents/A8346797F4F2B4982EFC0A257314E3FA?cnum=1",
-   "q": "Morningstar / Dow Jones",
+   "t": "US STOCKS-Wall St kicks off December on upbeat note as AI stocks continue to recover",
+   "u": "https://app.bigdata.com/documents/6D5C2E0D000DDB54B8F068108E5DB660?cnum=1",
+   "q": "Reuters via Fidelity",
    "d": "2026-12-01"
   }
  ],
@@ -29,14 +29,14 @@
    {
     "s": "APP",
     "einschaetzung": "Schwung stark, aber sehr schwankungsanfällig.",
-    "warum": "AppLovin hat in fünf Tagen gut 18 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 9 % liegt weit über der Hürde von knapp 2 %, ein weiterer Anstieg ist also rechnerisch gut möglich, aber genauso ein heftiger Rücksetzer. Wahrscheinlich hängt die Richtung an der Tonlage auf der UBS-Konferenz und an der Stimmung bei KI- und Technologiewerten. Nach fast 80 % in vier Wochen ist Gewinnmitnahme jederzeit denkbar.",
+    "warum": "AppLovin hat in fünf Tagen knapp 15 % und in vier Wochen fast 88 % zugelegt, steht am 10-Tage-Hoch, RSI 68, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Neu seit heute Mittag: Susquehanna hat die Bewertung mit 'Positive' und einem Kursziel von 550 US-Dollar aufgenommen, die Aktie lag im Handel rund 5 % im Plus. Laut Tikr notiert sie trotz der Erholung noch deutlich unter dem Rekordhoch vom Dezember 2025.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 9 % liegt weit über der Hürde von knapp 2 %, ein ausreichender Anstieg ist also rechnerisch gut möglich, ein heftiger Rücksetzer aber genauso. Der Schwung durch neue Analystenstimmen spricht kurzfristig eher für die Käufer, nach fast 90 % in vier Wochen ist Gewinnmitnahme aber jederzeit denkbar. Viel hängt an der Stimmung bei Technologiewerten rund um den US-Arbeitsmarktbericht am Freitag.",
     "szenarien": {
      "gut": "Positive Aussagen zum Werbegeschäft außerhalb von Spielen auf der UBS-Konferenz und eine anhaltende Erholung der Technologiewerte.",
      "schlecht": "Gewinnmitnahmen nach dem steilen Lauf oder ein neuer Rückschlag bei Technologiewerten wegen Zinssorgen."
     },
     "treiber": [
-     "Auftritt auf der UBS-Konferenz heute",
+     "Neue Kaufempfehlung von Susquehanna (Ziel 550 US-Dollar)",
      "Wedbush-Top-Pick für 2027",
      "Erholung der KI- und Technologiewerte"
     ],
@@ -46,16 +46,21 @@
      "Erwartete Zinserhöhung der Fed"
     ],
     "termine": [
-     "01.12.2026: Kamingespräch auf der UBS Global Technology and AI Conference",
-     "04.12.2026: US-Arbeitsmarktbericht"
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "mittel",
     "quellen": [
      {
-      "t": "AppLovin to Participate at the UBS Global Technology and AI Conference",
-      "u": "https://app.bigdata.com/documents/0C72BD7906A1FDB4E56E4B566B514F02?cnum=1",
-      "q": "AppLovin (PubT)",
-      "d": "2026-11-30"
+      "t": "AppLovin: Susquehanna startet Bewertung mit 'Positive' und Kursziel 550 US-Dollar",
+      "u": "https://app.bigdata.com/documents/F7843A3BFE2B25E80554554CE0122C8A?cnum=1&cnum=2",
+      "q": "Edaily",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "AppLovin Is Still Down 45% From Its December High",
+      "u": "https://app.bigdata.com/documents/FA8281F9A586B20AADE6081AA2ABBBB3?cnum=1",
+      "q": "Tikr",
+      "d": "2026-12-01"
      },
      {
       "t": "AppLovin, Take-Two, Imax Named Top Media, Entertainment Stocks for 2027 by Wedbush",
@@ -68,12 +73,51 @@
       "u": "https://app.bigdata.com/documents/BA303ABC04840E1D87C93725B47B95FB?cnum=1",
       "q": "TradingKey.com",
       "d": "2026-11-30"
+     }
+    ],
+    "zuversicht": "mittel"
+   },
+   {
+    "s": "RIOT",
+    "einschaetzung": "Kräftiger Schwung, aber stark an Bitcoin und Texas-Politik gebunden.",
+    "warum": "Riot Platforms hat in fünf Tagen 17 % und in vier Wochen fast 70 % zugelegt, steht am 10-Tage-Hoch, RSI 64, Trend aufwärts, liegt über drei Monate aber noch im Minus. Heute stieg die Aktie rund 6 %, weil sich Bitcoin wieder Richtung 61.000 US-Dollar erholte. Anders als reine Miner setzt Riot zunehmend auf Rechenzentren und hat langfristige Mietverträge für KI-Kapazität in Texas abgeschlossen, zudem drängt der aktivistische Investor Starboard auf diesen Kurs. Dagegen stehen schwache Zuflüsse in Bitcoin-ETFs und politischer Gegenwind für neue Rechenzentren in Texas.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von fast 10 % liegt weit über der Hürde von knapp 2 %, ein ausreichender Anstieg ist rechnerisch gut möglich. Die Richtung hängt aber vor allem am Bitcoin-Kurs, und dessen Erholung gilt wegen der Rekordabflüsse aus Bitcoin-ETFs im November als wackelig. Ein Fortsetzen des Laufs und ein scharfer Rückschlag sind in drei Tagen ähnlich wahrscheinlich.",
+    "szenarien": {
+     "gut": "Bitcoin hält sich über 60.000 US-Dollar und es kommen weitere Nachrichten zur Finanzierung der Rechenzentren.",
+     "schlecht": "Bitcoin fällt zurück oder neue Signale für einen Genehmigungsstopp für Rechenzentren in Texas."
+    },
+    "treiber": [
+     "Erholung des Bitcoin-Kurses",
+     "Langfristige KI-Mietverträge für Rechenzentren",
+     "Druck des Aktivisten Starboard"
+    ],
+    "risiken": [
+     "Hohe Abhängigkeit vom schwankenden Bitcoin",
+     "Mögliches Moratorium für neue Rechenzentren in Texas",
+     "Rekordabflüsse aus Bitcoin-ETFs"
+    ],
+    "termine": [
+     "04.12.2026: US-Arbeitsmarktbericht"
+    ],
+    "zuversicht": "niedrig",
+    "quellen": [
+     {
+      "t": "CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners",
+      "u": "https://app.bigdata.com/documents/8FF37CEB88BC04F0FB4F15E8E6E3DA25?cnum=1&cnum=2",
+      "q": "Tikr",
+      "d": "2026-12-01"
      },
      {
-      "t": "Pay attention to Jefferies' top 5 picks amid the US market 'Black Friday rally'",
-      "u": "https://app.bigdata.com/documents/FE66CAC5163B7540CBC2AE3E8CDA09A2?cnum=2",
-      "q": "Wow Tv",
-      "d": "2026-11-29"
+      "t": "Crypto-linked stocks bounce as Bitcoin tops $60,000, but ETF outflows signal fragility",
+      "u": "https://app.bigdata.com/documents/54008EEBD5E37DD0945A0840098671D8?cnum=1",
+      "q": "Yahoo! Finance / Investing.com",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "Riot Platforms (RIOT) Draws Activist Interest, Is It 49% Undervalued?",
+      "u": "https://app.bigdata.com/documents/92E164C1B24EDA11F6B21BC35E13E1B5?cnum=1",
+      "q": "Simply Wall St",
+      "d": "2026-11-27"
      }
     ]
    },
@@ -99,7 +143,6 @@
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht"
     ],
-    "zuversicht": "mittel",
     "quellen": [
      {
       "t": "Take-Two price target raised to $300 from $280 at Oppenheimer",
@@ -125,57 +168,8 @@
       "q": "MT Newswires",
       "d": "2026-11-30"
      }
-    ]
-   },
-   {
-    "s": "IDXX",
-    "einschaetzung": "Trend intakt, Chancen überwiegen leicht.",
-    "warum": "Idexx liegt knapp 29 % über dem Stand vor vier Wochen und 34 % über dem vor drei Monaten, hat in fünf Tagen knapp 5 % gewonnen, RSI 64 und nur gut 1 % unter dem 10-Tage-Hoch. Auslöser war ein drittes Quartal über den Erwartungen mit angehobener Prognose; Jefferies hob das Kursziel auf 770 US-Dollar. UBS bleibt neutral und sieht nach dem Sprung wenig Bewertungsspielraum. Seit gestern gibt es keine neuen Firmenmeldungen, nur die Aufnahme in einen gleichgewichteten Nasdaq-100-ETF.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 5 % liegt deutlich über der Hürde von knapp 2 %. Der Trend ist ruhig und stetig, ohne dass der RSI überhitzt ist, das spricht eher für eine Fortsetzung. Ohne frischen Auslöser bleibt der Verlauf aber stark von der Gesamtbörse abhängig.",
-    "szenarien": {
-     "gut": "Der stetige Aufwärtstrend nach den Zahlen hält an und Gesundheitswerte bleiben gefragt.",
-     "schlecht": "Bewertungsbedenken führen zu Gewinnmitnahmen oder Daten zu sinkenden Tierarztbesuchen belasten."
-    },
-    "treiber": [
-     "Angehobene Prognose nach dem dritten Quartal",
-     "Kursziel-Anhebungen",
-     "Ruhiger, stetiger Trend"
     ],
-    "risiken": [
-     "Hohe Bewertung nach dem Sprung",
-     "Sinkende Tierarztbesuche",
-     "Kein frischer Auslöser"
-    ],
-    "termine": [
-     "04.12.2026: US-Arbeitsmarktbericht"
-    ],
-    "zuversicht": "mittel",
-    "quellen": [
-     {
-      "t": "Idexx Laboratories price target raised to $770 from $705 at Jefferies",
-      "u": "https://app.bigdata.com/documents/4291A140E4EB7B88B86B70F83570133F?cnum=1",
-      "q": "The Fly",
-      "d": "2026-11-03"
-     },
-     {
-      "t": "IDEXX Laboratories Delivered Strong Results Despite Lackluster Vet Visit Backdrop, UBS Says",
-      "u": "https://app.bigdata.com/documents/E9C5B013F475FA3B8C223EE4AF13B549?cnum=2",
-      "q": "MT Newswires",
-      "d": "2026-11-03"
-     },
-     {
-      "t": "IDEXX Laboratories, Perion Network, TAT Technologies And Other Big Stocks Moving Higher On Monday",
-      "u": "https://app.bigdata.com/documents/6496D8B81D219C86F259AA85CF6A2F0B?cnum=1",
-      "q": "Benzinga",
-      "d": "2026-11-02"
-     },
-     {
-      "t": "IDEXX: 3 Key Takeaways for Long-Term Investors",
-      "u": "https://app.bigdata.com/documents/A8A94259B0369FDFB90E4A0B69FD2F0B?cnum=2",
-      "q": "The Globe And Mail",
-      "d": "2026-11-30"
-     }
-    ]
+    "zuversicht": "mittel"
    },
    {
     "s": "HEI.DE",
@@ -199,7 +193,6 @@
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht"
     ],
-    "zuversicht": "mittel",
     "quellen": [
      {
       "t": "Heidelberg Materials JPMorgan Raises Target to 230 Euros",
@@ -219,26 +212,26 @@
       "q": "MT Newswires",
       "d": "2026-12-01"
      }
-    ]
+    ],
+    "zuversicht": "mittel"
    },
    {
-    "s": "DIS",
-    "einschaetzung": "Trend intakt, aber kurzfristig heiß gelaufen.",
-    "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Neu seit heute früh: Daiwa hat das Kursziel von 133 auf 145 US-Dollar angehoben, und Disneyland hat sein Veranstaltungsprogramm für 2027 vorgestellt. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von 2,6 % liegt nur knapp über der Hürde von 1,9 %, ein weiterer Anstieg in dieser Größe ist möglich, aber kein Selbstläufer. Nach dem steilen Anstieg ist eine Verschnaufpause ähnlich wahrscheinlich wie eine Fortsetzung. Neue Firmenmeldungen sind vor dem Filmstart kaum zu erwarten.",
+    "s": "U",
+    "einschaetzung": "Starkes Geschäft, aber Übernahmegerücht deckelt womöglich den Kurs.",
+    "warum": "Unity hat in fünf Tagen gut 10 %, in vier Wochen knapp 35 % und in drei Monaten rund 26 % zugelegt, steht am 10-Tage-Hoch, RSI 63, Trend aufwärts. Grundlage ist das erste Quartal mit Gewinn nach US-Bilanzregeln seit dem Börsengang und ein stark wachsendes KI-Werbegeschäft (Vector), für das vierte Quartal stellt das Management deutlich mehr Umsatz in Aussicht. Zusätzlich treiben Berichte über Gespräche mit Silver Lake und dem saudischen Staatsfonds über eine Übernahme die Fantasie. Der dort genannte Preis von rund 55 US-Dollar je Aktie liegt allerdings nur knapp über dem aktuellen Kurs, und das Unternehmen hat die Berichte weder bestätigt noch dementiert.",
     "szenarien": {
-     "gut": "Weitere Käufe aus dem Ausbruch über das Hoch seit 2022 und positive Vorverkaufsmeldungen zum Avengers-Film.",
-     "schlecht": "Gewinnmitnahmen nach dem RSI über 70 oder eine schwächere Gesamtbörse."
+     "gut": "Ein konkretes Übernahmeangebot deutlich über dem bisher genannten Preis oder weiter steigende Erwartungen an das Werbegeschäft.",
+     "schlecht": "Die Übernahmegespräche zerschlagen sich oder Technologiewerte geraten erneut unter Druck."
     },
     "treiber": [
-     "Kurszielanhebung durch Daiwa",
-     "Höhere Dividende und Rückkäufe",
-     "Vorfreude auf den Avengers-Start"
+     "Erstes profitables Quartal und starker Ausblick",
+     "Übernahmespekulation",
+     "Schwung bei Werbe-Technologiewerten"
     ],
     "risiken": [
-     "RSI 73, kurzfristig überkauft",
-     "Übliche Bewegung nur knapp über der Hürde",
-     "Starker Wettbewerb im Streaming"
+     "Gerüchteter Übernahmepreis nahe am aktuellen Kurs",
+     "Gespräche unbestätigt, Enttäuschung möglich",
+     "Hohe Schwankung"
     ],
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht"
@@ -246,44 +239,39 @@
     "zuversicht": "niedrig",
     "quellen": [
      {
-      "t": "Daiwa Securities Adjusts Price Target on Walt Disney to $145 From $133",
-      "u": "https://app.bigdata.com/documents/8EB459C25F3098B8371E09D7C707956A?cnum=1",
-      "q": "MT Newswires",
-      "d": "2026-12-01"
-     },
-     {
-      "t": "2 Dates for Disney Investors to Circle in December",
-      "u": "https://app.bigdata.com/documents/C48A9B4E2312A8F0C31616093FA0D9CF?cnum=1",
+      "t": "Will Unity Software Be Acquired? If So, Is It a Buy?",
+      "u": "https://app.bigdata.com/documents/173C93DC30F851ABECBE1E7AC175971E?cnum=1&cnum=4&cnum=3&cnum=2",
       "q": "The Globe And Mail / Motley Fool",
-      "d": "2026-11-30"
+      "d": "2026-11-29"
      },
      {
-      "t": "Dividend Increase Might Change The Case For Investing In Disney (DIS)",
-      "u": "https://app.bigdata.com/documents/72A06386930054E03F3D00592D9FDCBF?cnum=3",
-      "q": "Simply Wall St",
+      "t": "11/30/2026 ValuEngine Weekly Market Commentary",
+      "u": "https://app.bigdata.com/documents/CF171B248C2E19B74F6D21042A3F1CFD?cnum=1",
+      "q": "The Globe And Mail / ValuEngine",
       "d": "2026-12-01"
      },
      {
-      "t": "Disney: Executive Vice President Brent Woodford exercises options and reduces holdings",
-      "u": "https://app.bigdata.com/documents/A4A4163A92C6363FF90B398A0A16E7D2?cnum=1",
-      "q": "Eastmoney",
+      "t": "AppLovin Is Still Down 45% From Its December High (Hinweis auf Unitys Werbewachstum)",
+      "u": "https://app.bigdata.com/documents/FA8281F9A586B20AADE6081AA2ABBBB3?cnum=1",
+      "q": "Tikr",
       "d": "2026-12-01"
      }
-    ]
+    ],
+    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 6 % liegt deutlich über der Hürde von knapp 2 %, ein ausreichender Anstieg ist also möglich. Weil der gerüchtete Übernahmepreis kaum noch Luft lässt, braucht es für weitere Gewinne eher neue Nachrichten oder allgemeinen Rückenwind bei Technologiewerten. Ohne Neuigkeiten ist eher eine Seitwärtsbewegung zu erwarten."
    }
   ],
   "7": [
    {
     "s": "APP",
-    "einschaetzung": "Chancen vorhanden, Risiko hoch.",
-    "warum": "AppLovin hat in fünf Tagen gut 18 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
-    "ausblick": "Mit einer üblichen Sieben-Tage-Bewegung von knapp 14 % ist die Hürde von gut 4 % erreichbar, doch die Spanne nach unten ist ebenso groß. Auf Sicht von sieben Tagen fallen der Arbeitsmarktbericht am Freitag und die Fed-Sitzung kommende Woche hinein, beides kann Technologiewerte stark bewegen. Am wahrscheinlichsten ist ein unruhiger Seitwärts- bis Aufwärtsverlauf, abhängig von der Marktstimmung.",
+    "einschaetzung": "Schwung stark, aber sehr schwankungsanfällig.",
+    "warum": "AppLovin hat in fünf Tagen knapp 15 % und in vier Wochen fast 88 % zugelegt, steht am 10-Tage-Hoch, RSI 68, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Neu seit heute Mittag: Susquehanna hat die Bewertung mit 'Positive' und einem Kursziel von 550 US-Dollar aufgenommen, die Aktie lag im Handel rund 5 % im Plus. Laut Tikr notiert sie trotz der Erholung noch deutlich unter dem Rekordhoch vom Dezember 2025.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 14 % liegt deutlich über der Hürde von gut 4 %, die nötige Steigerung ist damit realistisch, aber keineswegs sicher. Über eine Woche wiegen Zinssorgen vor der Fed-Sitzung am 9. Dezember und mögliche Gewinnmitnahmen schwerer als über drei Tage. Am wahrscheinlichsten ist ein weiter stark schwankender Verlauf mit leichtem Vorteil für die Käufer, solange die Analystenstimmen positiv bleiben.",
     "szenarien": {
-     "gut": "Die Technologie-Erholung hält an und die Fed-Erwartungen verschärfen sich nicht weiter.",
-     "schlecht": "Ein starker Arbeitsmarktbericht schürt Sorgen vor mehreren Zinserhöhungen und trifft hoch bewertete Wachstumswerte."
+     "gut": "Positive Aussagen zum Werbegeschäft außerhalb von Spielen auf der UBS-Konferenz und eine anhaltende Erholung der Technologiewerte.",
+     "schlecht": "Gewinnmitnahmen nach dem steilen Lauf oder ein neuer Rückschlag bei Technologiewerten wegen Zinssorgen."
     },
     "treiber": [
-     "Auftritt auf der UBS-Konferenz heute",
+     "Neue Kaufempfehlung von Susquehanna (Ziel 550 US-Dollar)",
      "Wedbush-Top-Pick für 2027",
      "Erholung der KI- und Technologiewerte"
     ],
@@ -293,17 +281,21 @@
      "Erwartete Zinserhöhung der Fed"
     ],
     "termine": [
-     "01.12.2026: Kamingespräch auf der UBS Global Technology and AI Conference",
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "mittel",
     "quellen": [
      {
-      "t": "AppLovin to Participate at the UBS Global Technology and AI Conference",
-      "u": "https://app.bigdata.com/documents/0C72BD7906A1FDB4E56E4B566B514F02?cnum=1",
-      "q": "AppLovin (PubT)",
-      "d": "2026-11-30"
+      "t": "AppLovin: Susquehanna startet Bewertung mit 'Positive' und Kursziel 550 US-Dollar",
+      "u": "https://app.bigdata.com/documents/F7843A3BFE2B25E80554554CE0122C8A?cnum=1&cnum=2",
+      "q": "Edaily",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "AppLovin Is Still Down 45% From Its December High",
+      "u": "https://app.bigdata.com/documents/FA8281F9A586B20AADE6081AA2ABBBB3?cnum=1",
+      "q": "Tikr",
+      "d": "2026-12-01"
      },
      {
       "t": "AppLovin, Take-Two, Imax Named Top Media, Entertainment Stocks for 2027 by Wedbush",
@@ -316,65 +308,9 @@
       "u": "https://app.bigdata.com/documents/BA303ABC04840E1D87C93725B47B95FB?cnum=1",
       "q": "TradingKey.com",
       "d": "2026-11-30"
-     },
-     {
-      "t": "Pay attention to Jefferies' top 5 picks amid the US market 'Black Friday rally'",
-      "u": "https://app.bigdata.com/documents/FE66CAC5163B7540CBC2AE3E8CDA09A2?cnum=2",
-      "q": "Wow Tv",
-      "d": "2026-11-29"
      }
-    ]
-   },
-   {
-    "s": "IDXX",
-    "einschaetzung": "Chancen überwiegen leicht.",
-    "warum": "Idexx liegt knapp 29 % über dem Stand vor vier Wochen und 34 % über dem vor drei Monaten, hat in fünf Tagen knapp 5 % gewonnen, RSI 64 und nur gut 1 % unter dem 10-Tage-Hoch. Auslöser war ein drittes Quartal über den Erwartungen mit angehobener Prognose; Jefferies hob das Kursziel auf 770 US-Dollar. UBS bleibt neutral und sieht nach dem Sprung wenig Bewertungsspielraum. Seit gestern gibt es keine neuen Firmenmeldungen, nur die Aufnahme in einen gleichgewichteten Nasdaq-100-ETF.",
-    "ausblick": "Die übliche Sieben-Tage-Bewegung von gut 8 % liegt klar über der Hürde von gut 4 %. Da der RSI noch Luft lässt und der Trend stetig ist, ist eine Fortsetzung plausibel, wenn die Gesamtbörse mitspielt. Die Fed-Sitzung kommende Woche ist das größte Marktrisiko im Zeitraum.",
-    "szenarien": {
-     "gut": "Der stetige Aufwärtstrend nach den Zahlen hält an und Gesundheitswerte bleiben gefragt.",
-     "schlecht": "Bewertungsbedenken führen zu Gewinnmitnahmen oder Daten zu sinkenden Tierarztbesuchen belasten."
-    },
-    "treiber": [
-     "Angehobene Prognose nach dem dritten Quartal",
-     "Kursziel-Anhebungen",
-     "Ruhiger, stetiger Trend"
     ],
-    "risiken": [
-     "Hohe Bewertung nach dem Sprung",
-     "Sinkende Tierarztbesuche",
-     "Kein frischer Auslöser"
-    ],
-    "termine": [
-     "04.12.2026: US-Arbeitsmarktbericht",
-     "09.12.2026: Zinsentscheid der US-Notenbank"
-    ],
-    "zuversicht": "mittel",
-    "quellen": [
-     {
-      "t": "Idexx Laboratories price target raised to $770 from $705 at Jefferies",
-      "u": "https://app.bigdata.com/documents/4291A140E4EB7B88B86B70F83570133F?cnum=1",
-      "q": "The Fly",
-      "d": "2026-11-03"
-     },
-     {
-      "t": "IDEXX Laboratories Delivered Strong Results Despite Lackluster Vet Visit Backdrop, UBS Says",
-      "u": "https://app.bigdata.com/documents/E9C5B013F475FA3B8C223EE4AF13B549?cnum=2",
-      "q": "MT Newswires",
-      "d": "2026-11-03"
-     },
-     {
-      "t": "IDEXX Laboratories, Perion Network, TAT Technologies And Other Big Stocks Moving Higher On Monday",
-      "u": "https://app.bigdata.com/documents/6496D8B81D219C86F259AA85CF6A2F0B?cnum=1",
-      "q": "Benzinga",
-      "d": "2026-11-02"
-     },
-     {
-      "t": "IDEXX: 3 Key Takeaways for Long-Term Investors",
-      "u": "https://app.bigdata.com/documents/A8A94259B0369FDFB90E4A0B69FD2F0B?cnum=2",
-      "q": "The Globe And Mail",
-      "d": "2026-11-30"
-     }
-    ]
+    "zuversicht": "mittel"
    },
    {
     "s": "SAN.PA",
@@ -399,7 +335,6 @@
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "Sanofi upgraded to Buy from Neutral at Citi",
@@ -425,7 +360,52 @@
       "q": "Yahoo Finanzen",
       "d": "2026-11-26"
      }
-    ]
+    ],
+    "zuversicht": "niedrig"
+   },
+   {
+    "s": "U",
+    "einschaetzung": "Starkes Geschäft, aber Übernahmegerücht deckelt womöglich den Kurs.",
+    "warum": "Unity hat in fünf Tagen gut 10 %, in vier Wochen knapp 35 % und in drei Monaten rund 26 % zugelegt, steht am 10-Tage-Hoch, RSI 63, Trend aufwärts. Grundlage ist das erste Quartal mit Gewinn nach US-Bilanzregeln seit dem Börsengang und ein stark wachsendes KI-Werbegeschäft (Vector), für das vierte Quartal stellt das Management deutlich mehr Umsatz in Aussicht. Zusätzlich treiben Berichte über Gespräche mit Silver Lake und dem saudischen Staatsfonds über eine Übernahme die Fantasie. Der dort genannte Preis von rund 55 US-Dollar je Aktie liegt allerdings nur knapp über dem aktuellen Kurs, und das Unternehmen hat die Berichte weder bestätigt noch dementiert.",
+    "szenarien": {
+     "gut": "Ein konkretes Übernahmeangebot deutlich über dem bisher genannten Preis oder weiter steigende Erwartungen an das Werbegeschäft.",
+     "schlecht": "Die Übernahmegespräche zerschlagen sich oder Technologiewerte geraten erneut unter Druck."
+    },
+    "treiber": [
+     "Erstes profitables Quartal und starker Ausblick",
+     "Übernahmespekulation",
+     "Schwung bei Werbe-Technologiewerten"
+    ],
+    "risiken": [
+     "Gerüchteter Übernahmepreis nahe am aktuellen Kurs",
+     "Gespräche unbestätigt, Enttäuschung möglich",
+     "Hohe Schwankung"
+    ],
+    "termine": [
+     "04.12.2026: US-Arbeitsmarktbericht"
+    ],
+    "zuversicht": "niedrig",
+    "quellen": [
+     {
+      "t": "Will Unity Software Be Acquired? If So, Is It a Buy?",
+      "u": "https://app.bigdata.com/documents/173C93DC30F851ABECBE1E7AC175971E?cnum=1&cnum=4&cnum=3&cnum=2",
+      "q": "The Globe And Mail / Motley Fool",
+      "d": "2026-11-29"
+     },
+     {
+      "t": "11/30/2026 ValuEngine Weekly Market Commentary",
+      "u": "https://app.bigdata.com/documents/CF171B248C2E19B74F6D21042A3F1CFD?cnum=1",
+      "q": "The Globe And Mail / ValuEngine",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "AppLovin Is Still Down 45% From Its December High (Hinweis auf Unitys Werbewachstum)",
+      "u": "https://app.bigdata.com/documents/FA8281F9A586B20AADE6081AA2ABBBB3?cnum=1",
+      "q": "Tikr",
+      "d": "2026-12-01"
+     }
+    ],
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 10 % liegt deutlich über der Hürde von gut 4 %, rechnerisch ist die nötige Steigerung realistisch. Über eine Woche wächst aber auch die Chance auf Klarheit zu den Übernahmegesprächen, die in beide Richtungen wirken kann. Insgesamt ist der Ausgang offen, daher nur niedrige Zuversicht."
    },
    {
     "s": "EW",
@@ -451,7 +431,6 @@
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "Edwards Lifesciences price target raised to $120 from $115 at Piper Sandler",
@@ -471,16 +450,17 @@
       "q": "Zacks",
       "d": "2026-11-24"
      }
-    ]
+    ],
+    "zuversicht": "niedrig"
    },
    {
     "s": "DIS",
-    "einschaetzung": "Chancen und Risiken etwa ausgeglichen.",
+    "einschaetzung": "Trend intakt, aber kurzfristig heiß gelaufen.",
     "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Neu seit heute früh: Daiwa hat das Kursziel von 133 auf 145 US-Dollar angehoben, und Disneyland hat sein Veranstaltungsprogramm für 2027 vorgestellt. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember.",
-    "ausblick": "Die übliche Sieben-Tage-Bewegung von 4 % liegt knapp unter der Hürde von gut 4 %, ein ausreichender Anstieg bräuchte also eine Fortsetzung des aktuellen Schwungs. Der Avengers-Start liegt erst nach dem Zeitraum, kann aber die Erwartungen vorher stützen. Am wahrscheinlichsten ist eine Seitwärtsphase auf hohem Niveau.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 4 % liegt knapp unter der Hürde von gut 4 %, die nötige Steigerung ist also nur mit zusätzlichem Rückenwind realistisch. Nach dem steilen Anstieg und RSI 75 ist eine Verschnaufpause ähnlich wahrscheinlich wie eine Fortsetzung. Den nächsten größeren Anstoß dürfte erst der Kinostart von 'Avengers: Doomsday' am 18. Dezember liefern, also nach dem Zeitraum.",
     "szenarien": {
-     "gut": "Starke Vorverkaufszahlen für Avengers und eine freundliche Gesamtbörse treiben den Kurs weiter.",
-     "schlecht": "Die Fed-Sitzung belastet zinsempfindliche Konsumwerte und der überkaufte Kurs gibt nach."
+     "gut": "Weitere Käufe aus dem Ausbruch über das Hoch seit 2022 und positive Vorverkaufsmeldungen zum Avengers-Film.",
+     "schlecht": "Gewinnmitnahmen nach dem RSI über 70 oder eine schwächere Gesamtbörse."
     },
     "treiber": [
      "Kurszielanhebung durch Daiwa",
@@ -493,10 +473,8 @@
      "Starker Wettbewerb im Streaming"
     ],
     "termine": [
-     "04.12.2026: US-Arbeitsmarktbericht",
-     "09.12.2026: Zinsentscheid der US-Notenbank"
+     "04.12.2026: US-Arbeitsmarktbericht"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "Daiwa Securities Adjusts Price Target on Walt Disney to $145 From $133",
@@ -522,7 +500,8 @@
       "q": "Eastmoney",
       "d": "2026-12-01"
      }
-    ]
+    ],
+    "zuversicht": "niedrig"
    }
   ],
   "30": [
@@ -549,7 +528,6 @@
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "Steady US job growth set to keep Fed's focus on inflation",
@@ -575,7 +553,8 @@
       "q": "Yahoo Finance / Simply Wall St",
       "d": "2026-11-19"
      }
-    ]
+    ],
+    "zuversicht": "mittel"
    },
    {
     "s": "IBE.MC",
@@ -601,7 +580,6 @@
      "09.12.2026: Zinsentscheid der US-Notenbank",
      "17.12.2026: Zinsentscheid der EZB (Erhöhung erwartet)"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "Iberdrola's Scottish Power submits £10.4 billion grid upgrade plan",
@@ -627,7 +605,8 @@
       "q": "Morningstar / Dow Jones",
       "d": "2026-12-01"
      }
-    ]
+    ],
+    "zuversicht": "mittel"
    },
    {
     "s": "MSI",
@@ -652,7 +631,6 @@
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "Is Wall Street Bullish or Bearish on Motorola Solutions Stock?",
@@ -678,7 +656,8 @@
       "q": "The Fly",
       "d": "2026-11-05"
      }
-    ]
+    ],
+    "zuversicht": "mittel"
    },
    {
     "s": "VLTO",
@@ -703,7 +682,6 @@
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
@@ -729,7 +707,8 @@
       "q": "Yahoo",
       "d": "2026-11-25"
      }
-    ]
+    ],
+    "zuversicht": "mittel"
    },
    {
     "s": "HNR1.DE",
@@ -755,7 +734,6 @@
      "17.12.2026: Zinsentscheid der EZB",
      "01.01.2027: Vertragserneuerungsrunde (Ergebnisse folgen später)"
     ],
-    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "EQS-News: Hannover Rück erwartet für 2027 einen Konzerngewinn von mindestens 2,9 Mrd. EUR",
@@ -775,7 +753,8 @@
       "q": "Yahoo Finanzen",
       "d": "2026-11-27"
      }
-    ]
+    ],
+    "zuversicht": "mittel"
    }
   ]
  },
@@ -783,12 +762,12 @@
   {
    "s": "CLX",
    "h": 3,
-   "grund": "RSI 72 nach steilem Lauf, und das mittlere Analystenziel liegt deutlich unter dem Kurs."
+   "grund": "Heute 2 % im Minus, nach steilem Lauf liegen die mittleren Analystenziele unter dem Kurs."
   },
   {
-   "s": "U",
+   "s": "EW",
    "h": 3,
-   "grund": "Starker Lauf vor allem auf Übernahmespekulation, das Doppelboden-Muster ist ein unsicheres Signal."
+   "grund": "Übliche Drei-Tage-Bewegung von 2,8 % nur knapp über der Hürde, der Investorentag kann in beide Richtungen wirken."
   },
   {
    "s": "CHTR",
@@ -796,19 +775,14 @@
    "grund": "Drei Monate im Minus und Abkühlungsmuster nach Übertreibung, der Sprung wirkt ausgereizt."
   },
   {
-   "s": "EW",
+   "s": "FNTN.DE",
    "h": 3,
-   "grund": "Investorentag mit offenem Ausgang, für drei Tage fehlt ein klarer Schwung."
+   "grund": "Übliche Bewegung von 2,4 % kaum über der Hürde und kein frischer Auslöser."
   },
   {
-   "s": "STE",
+   "s": "SAN.PA",
    "h": 3,
-   "grund": "Kaum Bewegung in fünf Tagen und kein frischer Auslöser."
-  },
-  {
-   "s": "CLX",
-   "h": 7,
-   "grund": "Überkauft, Analystenziele unter dem Kurs und freier Mittelzufluss deckte die Dividende zuletzt nicht."
+   "grund": "RSI 81 deutlich überhitzt, die DZ Bank sieht den fairen Wert fast erreicht."
   },
   {
    "s": "IBE.MC",
@@ -816,19 +790,24 @@
    "grund": "Übliche Bewegung von 2,5 % weit unter der Hürde von gut 4 %."
   },
   {
+   "s": "CLX",
+   "h": 7,
+   "grund": "Überkauft nach dem Lauf, Analystenziele unter dem Kurs und heute Kursrückgang."
+  },
+  {
+   "s": "MSI",
+   "h": 7,
+   "grund": "Übliche Bewegung von 3 % klar unter der Hürde, RSI 77."
+  },
+  {
    "s": "HEN3.DE",
    "h": 7,
    "grund": "Übliche Bewegung von 3,2 % deutlich unter der Hürde, trotz neuem 52-Wochen-Hoch zu träge."
   },
   {
-   "s": "MAR",
+   "s": "PHIA.AS",
    "h": 7,
-   "grund": "Übliche Bewegung von 3,6 % unter der Hürde und kein Termin im Zeitraum."
-  },
-  {
-   "s": "VLTO",
-   "h": 7,
-   "grund": "Übliche Bewegung von 3,7 % unter der Hürde, keine neuen Meldungen."
+   "grund": "Übliche Bewegung von 3,7 % unter der Hürde und kein aktueller Auslöser."
   },
   {
    "s": "TECH",
@@ -848,12 +827,12 @@
   {
    "s": "MTD",
    "h": 30,
-   "grund": "In vier Wochen kaum bewegt und ohne neuen Auslöser."
+   "grund": "In vier Wochen kaum bewegt, fünf Tage im Minus und ohne neuen Auslöser."
   },
   {
-   "s": "MUV2.DE",
+   "s": "DIS",
    "h": 30,
-   "grund": "RBC und JPMorgan sehen die Aktie nur neutral, der Ausblick am 10. Dezember ist ein Risiko in beide Richtungen."
+   "grund": "RSI 75 nach steilem Lauf, für 30 Tage wirken die gewählten Werte mit ruhigerem Trend stabiler."
   }
  ]
 }
