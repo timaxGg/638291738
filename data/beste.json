@@ -1,210 +1,211 @@
 {
- "id": "b-2026-11-30-abends",
- "datum": "2026-11-30",
- "slot": "abends",
- "erstellt": "2026-11-30T18:17:46Z",
- "markt": "An der Wall Street setzt sich die Erholung fort: Der S&P 500 liegt am Nachmittag rund 0,5 % im Plus, der Nasdaq 100 etwa 1 %, getragen von Chip- und KI-Werten und einem überraschend starken Chicagoer Einkaufsmanagerindex. Europa hat die frühen Gewinne dagegen abgegeben, der Stoxx 600 schloss unverändert und der DAX 0,3 % tiefer; gefragt waren Reise-, Einzelhandels- und Konsumwerte. Im Blick stehen Huangs Anhörung im Kongress, der US-Arbeitsmarktbericht am Freitag und die Fed-Sitzung am 8./9. Dezember, für die Anleger laut CME FedWatch überwiegend eine Zinserhöhung erwarten.",
+ "id": "b-2026-12-01-morgens",
+ "datum": "2026-12-01",
+ "slot": "morgens",
+ "erstellt": "2026-12-01T07:18:12+01:00",
+ "markt": "Nach dem schwachen November startet der Dezember freundlich: Wall Street schloss gestern mit Gewinnen (Nasdaq rund +1,5 %), Asien zog mit Chipwerten nach, und für DAX und Stoxx wird ein höherer Start erwartet. Im Blick stehen heute die Einkaufsmanagerindizes und die Inflation der Eurozone sowie das Treffen von Nvidia-Chef Huang mit US-Abgeordneten. Bremsend wirken die hohe US-Rendite von knapp 5 % und die am Markt fest eingepreiste Zinserhöhung der Fed am 9. Dezember; am Freitag folgt der US-Arbeitsmarktbericht.",
  "marktQuellen": [
   {
-   "t": "Stocks Push Higher as Market Sentiment Improves",
-   "u": "https://app.bigdata.com/documents/2AF6F570E3FD6938E5376EE6E26EF5F6?cnum=1",
-   "q": "Nasdaq / Barchart",
-   "d": "2026-11-30"
+   "t": "Morning Bid: Santa rally coming to town?",
+   "u": "https://app.bigdata.com/documents/09007BD0B584B2EBB31B29B1795D0EF0?cnum=1",
+   "q": "Reuters / Yahoo News",
+   "d": "2026-12-01"
   },
   {
-   "t": "Stocks Climb as AI Trade Extends Rebound",
-   "u": "https://app.bigdata.com/documents/458B37096176C0F3002DEA6D5E0E4878?cnum=1",
-   "q": "Nasdaq / Barchart",
-   "d": "2026-11-30"
+   "t": "GLOBAL BRIEFING: Japanese unemployment steady at 2.4% in October",
+   "u": "https://app.bigdata.com/documents/0D1B817AF489AD36B96DE2A9D170FA4B?cnum=1",
+   "q": "Alliance News",
+   "d": "2026-12-01"
   },
   {
-   "t": "Europe close: Stocks end mixed as earlier gains evaporate; German data in focus",
-   "u": "https://app.bigdata.com/documents/21D2A4191BE7A064CCEE826BAF4C6AA7?cnum=1",
-   "q": "ShareCast",
-   "d": "2026-11-30"
+   "t": "EMEA Morning Briefing: Stock Futures Rise as AI Rebound Continues",
+   "u": "https://app.bigdata.com/documents/D595058D00DD0BD1FA185EF27FE95A0D?cnum=1",
+   "q": "Morningstar / Dow Jones",
+   "d": "2026-12-01"
   },
   {
-   "t": "European shares log modest November loss on AI concerns; Spanish elections in focus",
-   "u": "https://app.bigdata.com/documents/E0F54D136F0A1425EB696B01507A795D?cnum=1",
-   "q": "Reuters / Macon Telegraph",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Stock Futures Rise as Traders Await Fresh Labor Market Data",
-   "u": "https://app.bigdata.com/documents/BDBEAFA033F40F0620437111B88CF4B5?cnum=1",
-   "q": "MT Newswires",
-   "d": "2026-11-30"
+   "t": "EUR/USD Price Forecast: Strengthens to near 1.0900",
+   "u": "https://app.bigdata.com/documents/3DE3106A09CC4CF5C381AA0B304B9090?cnum=1",
+   "q": "FXStreet",
+   "d": "2026-12-01"
   }
  ],
  "listen": {
   "3": [
    {
     "s": "APP",
-    "einschaetzung": "Hohe Chance, hohes Risiko",
-    "warum": "AppLovin hat in fünf Tagen gut 19 % und heute weitere rund 4 % zugelegt, liegt rund 82 % über dem Stand vor vier Wochen und steht am 10-Tage-Hoch (RSI 65). Laut Bloomberg war AppLovin der stärkste S&P-500-Wert im November, getragen vom starken dritten Quartal mit 55 % Umsatzplus und einer angehobenen Prognose. Jefferies zählt die Aktie zu seinen fünf Favoriten nach dem Tech-Rückschlag (Kursziel 500 US-Dollar). Neue Firmenmeldungen gab es seit heute früh nicht, der heutige Anstieg kommt mit der breiten Erholung der KI- und Technologiewerte.",
-    "ausblick": "Die Erholung der Technologiewerte trägt den Kurs; solange sie anhält, ist ein Anstieg über die Hürde von 1,92 % bei einer üblichen Drei-Tage-Bewegung von 9,1 % gut möglich. Nach rund 19 % in fünf Tagen ist ein heftiger Rücksetzer aber genauso denkbar, zumal Huangs Auftritt im Kongress die KI-Stimmung wieder kippen kann.",
+    "einschaetzung": "Schwung stark, aber sehr schwankungsanfällig.",
+    "warum": "AppLovin hat in fünf Tagen gut 17 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 9 % liegt weit über der Hürde von knapp 2 %, ein weiterer Anstieg ist also rechnerisch gut möglich, aber genauso ein heftiger Rücksetzer. Wahrscheinlich hängt die Richtung an der Tonlage auf der UBS-Konferenz und an der Stimmung bei KI- und Technologiewerten. Nach fast 80 % in vier Wochen ist Gewinnmitnahme jederzeit denkbar.",
     "szenarien": {
-     "gut": "Die Tech-Erholung hält an und Anleger setzen weiter auf das starke Wachstum.",
-     "schlecht": "Gewinnmitnahmen nach dem Lauf oder neue Zweifel an KI-Werten nach Huangs Anhörung."
+     "gut": "Positive Aussagen zum Werbegeschäft außerhalb von Spielen auf der UBS-Konferenz und eine anhaltende Erholung der Technologiewerte.",
+     "schlecht": "Gewinnmitnahmen nach dem steilen Lauf oder ein neuer Rückschlag bei Technologiewerten wegen Zinssorgen."
     },
     "treiber": [
-     "Erholung der KI- und Technologiewerte",
-     "Starkes Wachstum im dritten Quartal",
-     "Jefferies-Favorit"
+     "Auftritt auf der UBS-Konferenz heute",
+     "Wedbush-Top-Pick für 2027",
+     "Erholung der KI- und Technologiewerte"
     ],
     "risiken": [
-     "Sehr hohe Schwankung",
-     "Kurs nach steilem Lauf am Hoch",
-     "Ungewisse Criteo-Spekulation"
+     "Sehr hohe Schwankung, Rücksetzer von 10 % in wenigen Tagen möglich",
+     "Lauf von fast 80 % in vier Wochen",
+     "Erwartete Zinserhöhung der Fed"
     ],
     "termine": [
+     "01.12.2026: Kamingespräch auf der UBS Global Technology and AI Conference",
      "04.12.2026: US-Arbeitsmarktbericht"
     ],
+    "zuversicht": "mittel",
     "quellen": [
+     {
+      "t": "AppLovin to Participate at the UBS Global Technology and AI Conference",
+      "u": "https://app.bigdata.com/documents/0C72BD7906A1FDB4E56E4B566B514F02?cnum=1",
+      "q": "AppLovin (PubT)",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "AppLovin, Take-Two, Imax Named Top Media, Entertainment Stocks for 2027 by Wedbush",
+      "u": "https://app.bigdata.com/documents/E589EDBC0EE3DBBC19A5EBF9F78A9150?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Applovin Corp Stock (APP) Moved Up by 4.62% on Nov 30",
+      "u": "https://app.bigdata.com/documents/BA303ABC04840E1D87C93725B47B95FB?cnum=1",
+      "q": "TradingKey.com",
+      "d": "2026-11-30"
+     },
      {
       "t": "Pay attention to Jefferies' top 5 picks amid the US market 'Black Friday rally'",
       "u": "https://app.bigdata.com/documents/FE66CAC5163B7540CBC2AE3E8CDA09A2?cnum=2",
       "q": "Wow Tv",
       "d": "2026-11-29"
-     },
-     {
-      "t": "AppLovin (APP) Shares Jumped, What Is Behind The Latest Attention?",
-      "u": "https://app.bigdata.com/documents/9D9A3B3AC38506C3EAA65FECA8EB13C2?cnum=1",
-      "q": "Simply Wall St",
-      "d": "2026-11-29"
-     },
-     {
-      "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
-      "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
-      "q": "Bloomberg Línea",
-      "d": "2026-11-28"
-     },
-     {
-      "t": "Stocks Push Higher as Market Sentiment Improves",
-      "u": "https://app.bigdata.com/documents/2AF6F570E3FD6938E5376EE6E26EF5F6?cnum=1",
-      "q": "Nasdaq / Barchart",
-      "d": "2026-11-30"
      }
-    ],
-    "zuversicht": "mittel"
+    ]
    },
    {
-    "s": "CLX",
-    "einschaetzung": "Schwung stark, aber heiß gelaufen",
-    "warum": "Clorox liegt rund 26 % über dem Stand vor vier Wochen und knapp 18 % über dem vor drei Monaten, steht fast am 10-Tage-Hoch und hat mit RSI 70 die Überhitzungsgrenze erreicht. Getragen wird der Lauf von der Suche nach defensiven Konsumwerten in einem schwachen November. Neu seit heute früh: Laut einer Auswertung auf Yahoo/AOL liegt das mittlere Analysten-Kursziel mit 97,69 US-Dollar deutlich unter dem Kurs, und der freie Mittelzufluss deckte die Dividende zuletzt nicht; Tikr verweist allerdings darauf, dass ein Großteil davon eine Einmalzahlung für das Ende des Glad-Gemeinschaftsunternehmens war. Am 5. Januar übernimmt ein neuer Chef.",
-    "ausblick": "Der Kurs liegt weit über dem 20-Tage-Schnitt und über dem mittleren Analystenziel, eine Seitwärtsphase mit Ausschlägen ist am wahrscheinlichsten. Heute floss Geld eher zurück in Technologiewerte, das kann defensive Gewinner bremsen. Die 1,92 % sind bei einer üblichen Bewegung von 3,7 % möglich, aber unsicher.",
+    "s": "TTWO",
+    "einschaetzung": "Starker Rückenwind, aber gute Nachrichten weitgehend eingepreist.",
+    "warum": "Take-Two hat in fünf Tagen gut 13 % und in vier Wochen knapp 25 % zugelegt und steht am 10-Tage-Hoch, RSI 64. Der Start von GTA VI am 19. November war laut Take-Two mit rund 3,8 Mrd. US-Dollar Einzelhandelsumsatz am ersten Tag der größte Unterhaltungsstart aller Zeiten. Oppenheimer hob gestern das Kursziel auf 300 US-Dollar, Wedbush zählt die Aktie zu seinen Favoriten für 2027. Eine Analyse auf Investing.com warnt allerdings, dass die gute Nachricht weitgehend eingepreist sei.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von knapp 5 % liegt deutlich über der Hürde von knapp 2 %. Der Schwung aus Kurszielanhebungen dürfte kurzfristig nachwirken, doch nach dem steilen Lauf ist eine Atempause ebenso denkbar. Neue harte Zahlen zum Spiel gibt es erst mit dem nächsten Quartalsbericht.",
     "szenarien": {
-     "gut": "Anleger bleiben bei defensiven Konsumwerten und der Kurs bricht über das jüngste Hoch aus.",
-     "schlecht": "Geld fließt weiter zurück in Technologiewerte und löst Gewinnmitnahmen bei den defensiven Gewinnern aus."
+     "gut": "Weitere Analysten heben ihre Ziele an und neue Verkaufsdaten bestätigen den Rekordstart.",
+     "schlecht": "Anleger nehmen nach dem Lauf Gewinne mit oder Hinweise auf nachlassende Spielerzahlen tauchen auf."
     },
     "treiber": [
-     "Umschichtung in defensive Konsumgüter",
-     "Bewertung unter dem Konkurrenten P&G"
+     "Rekordstart von GTA VI",
+     "Kurszielanhebungen (Oppenheimer, Wedbush)",
+     "Erwartung starker Online-Einnahmen ab 2027"
     ],
     "risiken": [
-     "RSI 70, Kurs über dem mittleren Analystenziel",
-     "Rotation zurück in Technologiewerte",
-     "Dividende zuletzt nicht vom freien Mittelzufluss gedeckt"
-    ],
-    "termine": [],
-    "quellen": [
-     {
-      "t": "Wall Street Is Sleeping on These 4 Elite Dividend Stocks That Pay You Every Quarter",
-      "u": "https://app.bigdata.com/documents/49086546896D80075053B05BBFC4DF58?cnum=2",
-      "q": "Yahoo Finance",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "Clorox vs. Hercules Capital: Which Dividend Stock Pays You More in 10 Years?",
-      "u": "https://app.bigdata.com/documents/B0471B8CE64E7AA1E3F7D22B207D0F86?cnum=2",
-      "q": "Tikr",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
-      "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
-      "q": "Bloomberg Línea",
-      "d": "2026-11-28"
-     }
-    ],
-    "zuversicht": "niedrig"
-   },
-   {
-    "s": "DIS",
-    "einschaetzung": "Ausbruch mit Rückenwind, aber teuer",
-    "warum": "Disney notiert auf dem höchsten Stand seit 2022, gut 8 % über dem Stand vor fünf Tagen, 15 % über dem vor vier Wochen und 19 % über dem vor drei Monaten, RSI 71. Treiber sind starke Quartalszahlen, eine erhöhte Dividende, mehr Rückkäufe und die gerichtliche Entlastung im Streit mit der FCC. Gedämpft wird das Bild vom schwachen Kinostart des teuren Animationsfilms Hexed. Neu heute: Nielsen-Daten zeigen, dass YouTube in den USA mehr TV-Zeit erreicht als Disney, Prime Video, Peacock und Paramount zusammen, ein Hinweis auf den harten Wettbewerb im Streaming.",
-    "ausblick": "Der Ausbruch auf ein Mehrjahreshoch kann weitere Käufer anziehen, mit RSI 71 und Kurs 7 % über dem 20-Tage-Schnitt ist aber auch eine Verschnaufpause plausibel. Die übliche Drei-Tage-Bewegung von 2,6 % liegt nur knapp über der Hürde von 1,92 %, das Ziel ist daher eher knapp erreichbar.",
-    "szenarien": {
-     "gut": "Der Ausbruch hält und weitere Analysten heben ihre Ziele an.",
-     "schlecht": "Gewinnmitnahmen nach dem starken Monat."
-    },
-    "treiber": [
-     "Mehrjahreshoch",
-     "FCC-Entlastung, höhere Dividende"
-    ],
-    "risiken": [
-     "Wenig Abstand zu Analystenzielen",
-     "Hürde nur knapp unter der üblichen Bewegung",
-     "Schwacher Kinostart von Hexed"
-    ],
-    "termine": [
-     "Dezember 2026: geplante Integration von Hulu in Disney+"
-    ],
-    "quellen": [
-     {
-      "t": "Disney's $200 Million \"Hexed\" Is Missing Its Thanksgiving Box Office Targets",
-      "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
-      "q": "Yahoo Finance",
-      "d": "2026-11-28"
-     },
-     {
-      "t": "'The Hunger Games' dominates Thanksgiving box office while Disney's 'Hexed' starts slow",
-      "u": "https://www.clickondetroit.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/",
-      "q": "AP / ClickOnDetroit",
-      "d": "2026-11-29"
-     },
-     {
-      "t": "Disney Stock Just Closed at Its Highest Level Since April 2022",
-      "u": "https://app.bigdata.com/documents/A1BBCB56F78682A19AA266AC338AAB45?cnum=1",
-      "q": "AOL.com",
-      "d": "2026-11-26"
-     },
-     {
-      "t": "DIS Stock Breaks Above $125 For First Time Since 2022",
-      "u": "https://app.bigdata.com/documents/03BB8B127DB3DBDDB2000E2BDEEE4898?cnum=1",
-      "q": "Yahoo Finance / Stocktwits",
-      "d": "2026-11-26"
-     },
-     {
-      "t": "Alphabet Stock Rallies 6%: What's Driving the Gains?",
-      "u": "https://app.bigdata.com/documents/84FEDF30B01ECD948F6858E3E162E371?cnum=1",
-      "q": "Benzinga",
-      "d": "2026-11-30"
-     }
-    ],
-    "zuversicht": "mittel"
-   },
-   {
-    "s": "HEI.DE",
-    "einschaetzung": "Trend intakt, Analysten uneinig",
-    "warum": "Heidelberg Materials liegt rund 17 % über dem Stand vor vier Wochen und gut 11 % über dem vor drei Monaten, steht knapp unter dem 10-Tage-Hoch, RSI 70. JPMorgan führt die Aktie als Top-Pick unter den Baustoffherstellern, Kursziel 230 Euro, und erwartet für 2027 wieder steigende Preise. AlphaValue/Baader hat dagegen die Gewinnschätzungen wegen höherer Abschreibungen und Finanzierungskosten gesenkt. Neue Firmenmeldungen mit Kursgewicht gab es seit heute früh nicht; der DAX hat seine Gewinne bis zum Schluss abgegeben und 0,3 % tiefer geschlossen.",
-    "ausblick": "Der DAX hat die frühen Gewinne heute wieder abgegeben, die Unterstützung durch den Gesamtmarkt ist also brüchig. Die übliche Drei-Tage-Bewegung von 3,5 % liegt über der Hürde von 1,92 %, das Ziel ist erreichbar, aber nach dem Lauf nicht wahrscheinlicher als eine Pause.",
-    "szenarien": {
-     "gut": "Die Erholung am Gesamtmarkt hält an und Bau- sowie Rohstoffwerte bleiben gefragt.",
-     "schlecht": "Gewinnmitnahmen nach dem Lauf oder ein Rückschlag am Gesamtmarkt."
-    },
-    "treiber": [
-     "Top-Pick bei JPMorgan",
-     "Erholung von DAX und zyklischen Werten"
-    ],
-    "risiken": [
-     "Gesenkte Gewinnschätzungen bei AlphaValue",
-     "Überhitzungsgrenze erreicht (RSI 70)",
-     "DAX hat Tagesgewinne abgegeben"
+     "Gute Nachrichten weitgehend eingepreist",
+     "Steiler Anstieg in kurzer Zeit",
+     "Wichtige Online-Erlöse erst 2027"
     ],
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht"
     ],
+    "zuversicht": "mittel",
+    "quellen": [
+     {
+      "t": "Take-Two price target raised to $300 from $280 at Oppenheimer",
+      "u": "https://app.bigdata.com/documents/0A81676DD40FAD4EC2127FE8DD9DFEE2?cnum=1",
+      "q": "The Fly",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Take-Two Interactive and gaming stocks outlook amid GTA VI",
+      "u": "https://app.bigdata.com/documents/0444FD125C42070046DB8981DFACA8F8?cnum=1",
+      "q": "Yahoo Finance / Investing.com",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "GTA VI's Soundtrack Album Just Hit No. 1 on the Billboard 200",
+      "u": "https://app.bigdata.com/documents/B0BFB5B9B17A07BB824CE703D4C13917?cnum=2",
+      "q": "Yahoo Finance / Motley Fool",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "AppLovin, Take-Two, Imax Named Top Media, Entertainment Stocks for 2027 by Wedbush",
+      "u": "https://app.bigdata.com/documents/E589EDBC0EE3DBBC19A5EBF9F78A9150?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "s": "IDXX",
+    "einschaetzung": "Trend intakt, Chancen überwiegen leicht.",
+    "warum": "Idexx liegt knapp 29 % über dem Stand vor vier Wochen und 34 % über dem vor drei Monaten, hat in fünf Tagen knapp 5 % gewonnen, RSI 64 und nur gut 1 % unter dem 10-Tage-Hoch. Auslöser war ein drittes Quartal über den Erwartungen mit angehobener Prognose; Jefferies hob das Kursziel auf 770 US-Dollar. UBS bleibt neutral und sieht nach dem Sprung wenig Bewertungsspielraum. Seit gestern gibt es keine neuen Firmenmeldungen, nur die Aufnahme in einen gleichgewichteten Nasdaq-100-ETF.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 5 % liegt deutlich über der Hürde von knapp 2 %. Der Trend ist ruhig und stetig, ohne dass der RSI überhitzt ist, das spricht eher für eine Fortsetzung. Ohne frischen Auslöser bleibt der Verlauf aber stark von der Gesamtbörse abhängig.",
+    "szenarien": {
+     "gut": "Der stetige Aufwärtstrend nach den Zahlen hält an und Gesundheitswerte bleiben gefragt.",
+     "schlecht": "Bewertungsbedenken führen zu Gewinnmitnahmen oder Daten zu sinkenden Tierarztbesuchen belasten."
+    },
+    "treiber": [
+     "Angehobene Prognose nach dem dritten Quartal",
+     "Kursziel-Anhebungen",
+     "Ruhiger, stetiger Trend"
+    ],
+    "risiken": [
+     "Hohe Bewertung nach dem Sprung",
+     "Sinkende Tierarztbesuche",
+     "Kein frischer Auslöser"
+    ],
+    "termine": [
+     "04.12.2026: US-Arbeitsmarktbericht"
+    ],
+    "zuversicht": "mittel",
+    "quellen": [
+     {
+      "t": "Idexx Laboratories price target raised to $770 from $705 at Jefferies",
+      "u": "https://app.bigdata.com/documents/4291A140E4EB7B88B86B70F83570133F?cnum=1",
+      "q": "The Fly",
+      "d": "2026-11-03"
+     },
+     {
+      "t": "IDEXX Laboratories Delivered Strong Results Despite Lackluster Vet Visit Backdrop, UBS Says",
+      "u": "https://app.bigdata.com/documents/E9C5B013F475FA3B8C223EE4AF13B549?cnum=2",
+      "q": "MT Newswires",
+      "d": "2026-11-03"
+     },
+     {
+      "t": "IDEXX Laboratories, Perion Network, TAT Technologies And Other Big Stocks Moving Higher On Monday",
+      "u": "https://app.bigdata.com/documents/6496D8B81D219C86F259AA85CF6A2F0B?cnum=1",
+      "q": "Benzinga",
+      "d": "2026-11-02"
+     },
+     {
+      "t": "IDEXX: 3 Key Takeaways for Long-Term Investors",
+      "u": "https://app.bigdata.com/documents/A8A94259B0369FDFB90E4A0B69FD2F0B?cnum=2",
+      "q": "The Globe And Mail",
+      "d": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "s": "HEI.DE",
+    "einschaetzung": "Trend intakt, aber überkauft.",
+    "warum": "Heidelberg Materials liegt 22 % über dem Stand vor vier Wochen, hat in fünf Tagen knapp 6 % gewonnen und steht am 10-Tage-Hoch, RSI 74 nahe der Überhitzung. JPMorgan führt den Wert als Top-Pick der Baustoffbranche mit Kursziel 230 Euro und erwartet für 2027 steigende Preise. AlphaValue/Baader hat dagegen die Gewinnschätzungen gesenkt. Seit gestern gibt es nur Randmeldungen, etwa einen Test mit Pflanzenkohle-Zuschlag in Großbritannien; der DAX wird heute früh höher erwartet.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von 3,5 % übertrifft die Hürde von knapp 2 %, ein weiterer Anstieg ist damit rechnerisch erreichbar. Wegen des hohen RSI ist aber auch eine kurze Konsolidierung gut möglich. Rückenwind kann ein freundlicher Europastart geben.",
+    "szenarien": {
+     "gut": "Der DAX setzt die Erholung fort und Anleger greifen weiter zu zyklischen Werten mit Analystenrückenwind.",
+     "schlecht": "Schwache Einkaufsmanagerdaten aus der Eurozone oder Gewinnmitnahmen nach dem RSI über 70."
+    },
+    "treiber": [
+     "JPMorgan-Top-Pick mit Kursziel 230 Euro",
+     "Erwartete Preiserhöhungen 2027",
+     "Freundlicher Europastart"
+    ],
+    "risiken": [
+     "RSI 74, überkauft",
+     "Gesenkte Gewinnschätzungen bei AlphaValue/Baader",
+     "Konjunkturdaten aus Europa"
+    ],
+    "termine": [
+     "01.12.2026: Einkaufsmanagerindizes Industrie Eurozone und Deutschland"
+    ],
+    "zuversicht": "mittel",
     "quellen": [
      {
       "t": "Heidelberg Materials JPMorgan Raises Target to 230 Euros",
@@ -219,247 +220,145 @@
       "d": "2026-11-24"
      },
      {
-      "t": "AlphaValue/Baader Europe Cuts EPS Forecasts for Heidelberg Materials on Cost, Financing Pressures",
-      "u": "https://app.bigdata.com/documents/BA63D0CDAA4BD24874F3D56ECEE4BEC1?cnum=1",
-      "q": "MT Newswires",
-      "d": "2026-11-26"
-     },
-     {
-      "t": "Heidelberg Materials-Aktie: Q3-Ergebnis steigt, Ausblick bestätigt",
-      "u": "https://www.ad-hoc-news.de/boerse/news/corporate-news/heidelberg-materials-aktie-q3-ergebnis-steigt-ausblick-bestaetigt/70464739",
-      "q": "ad-hoc-news.de",
-      "d": "2026-11-05"
-     },
-     {
-      "t": "Europe close: Stocks end mixed as earlier gains evaporate; German data in focus",
-      "u": "https://app.bigdata.com/documents/21D2A4191BE7A064CCEE826BAF4C6AA7?cnum=1",
-      "q": "ShareCast",
+      "t": "Heidelberg Materials trials biochar aggregate in UK ready-mixed concrete first",
+      "u": "https://app.bigdata.com/documents/A0A6EF786B4A87EA6509BE4DD1C2C83A?cnum=1",
+      "q": "Cemnet",
       "d": "2026-11-30"
+     },
+     {
+      "t": "GLOBAL BRIEFING: Japanese unemployment steady at 2.4% in October",
+      "u": "https://app.bigdata.com/documents/0D1B817AF489AD36B96DE2A9D170FA4B?cnum=1",
+      "q": "Alliance News",
+      "d": "2026-12-01"
      }
-    ],
-    "zuversicht": "mittel"
+    ]
    },
    {
-    "s": "IDXX",
-    "einschaetzung": "Trend intakt, Bewertung anspruchsvoll",
-    "warum": "Idexx liegt rund 29 % über dem Stand vor vier Wochen und 34 % über dem vor drei Monaten, hat in fünf Tagen knapp 5 % zugelegt und steht nur gut 1 % unter dem 10-Tage-Hoch (RSI 64). Auslöser war Anfang November ein drittes Quartal über den Erwartungen mit angehobener Jahresprognose, die Aktie sprang an dem Tag um rund 20 %. Jefferies hob das Kursziel auf 770 US-Dollar (Kaufen), UBS auf 700 US-Dollar, bleibt aber neutral und sieht nach dem Sprung wenig weiteren Bewertungsspielraum. Gegenwind sind weiter sinkende Tierarztbesuche, die Idexx bisher über Preise und neue Tests ausgleicht.",
-    "ausblick": "Ohne Firmentermine im Zeitraum dürfte der Kurs vor allem dem Gesamtmarkt und dem laufenden Schwung folgen. Die übliche Drei-Tage-Bewegung von 5,3 % liegt klar über der Hürde von 1,92 %, das Ziel ist erreichbar; nach dem starken Monat sind Gewinnmitnahmen aber jederzeit möglich.",
+    "s": "DIS",
+    "einschaetzung": "Trend intakt, aber kurzfristig heiß gelaufen.",
+    "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember, für den es laut Motley Fool bereits hohe Vorverkäufe gibt. Ein Finanzvorstand hat zuletzt nach Optionsausübung Aktien verkauft, das ist eher Routine.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von 2,6 % liegt nur knapp über der Hürde von 1,9 %, ein weiterer Anstieg in dieser Größe ist möglich, aber kein Selbstläufer. Nach dem steilen Anstieg ist eine Verschnaufpause ähnlich wahrscheinlich wie eine Fortsetzung. Neue Firmenmeldungen sind vor dem Filmstart kaum zu erwarten.",
     "szenarien": {
-     "gut": "Der Aufwärtstrend hält und weitere Analysten heben ihre Ziele an.",
-     "schlecht": "Anleger nehmen nach dem starken Monat Gewinne mit oder schichten in Technologiewerte um."
+     "gut": "Weitere Käufe aus dem Ausbruch über das Hoch seit 2022 und positive Vorverkaufsmeldungen zum Avengers-Film.",
+     "schlecht": "Gewinnmitnahmen nach dem RSI über 70 oder eine schwächere Gesamtbörse."
     },
     "treiber": [
-     "Angehobene Jahresprognose",
-     "Kurszielanhebungen nach den Zahlen"
+     "Ausbruch auf Mehrjahreshoch",
+     "Höhere Dividende und Rückkäufe",
+     "Vorfreude auf den Avengers-Start"
     ],
     "risiken": [
-     "Hohe Bewertung, UBS sieht wenig Spielraum",
-     "Schwache Zahl der Tierarztbesuche"
+     "RSI 73, kurzfristig überkauft",
+     "Übliche Bewegung nur knapp über der Hürde",
+     "Starker Wettbewerb im Streaming"
     ],
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht"
     ],
-    "zuversicht": "mittel",
+    "zuversicht": "niedrig",
     "quellen": [
      {
-      "t": "Idexx Laboratories price target raised to $770 from $705 at Jefferies",
-      "u": "https://app.bigdata.com/documents/4291A140E4EB7B88B86B70F83570133F?cnum=1",
-      "q": "The Fly",
-      "d": "2026-11-03"
-     },
-     {
-      "t": "IDEXX Laboratories Delivered Strong Results Despite Lackluster Vet Visit Backdrop, UBS Says",
-      "u": "https://app.bigdata.com/documents/E9C5B013F475FA3B8C223EE4AF13B549?cnum=2",
-      "q": "MT Newswires",
-      "d": "2026-11-03"
-     },
-     {
-      "t": "IDEXX Laboratories, Perion Network, TAT Technologies And Other Big Stocks Moving Higher On Monday",
-      "u": "https://app.bigdata.com/documents/6496D8B81D219C86F259AA85CF6A2F0B?cnum=1",
-      "q": "Benzinga",
-      "d": "2026-11-02"
-     },
-     {
-      "t": "IDEXX: 3 Key Takeaways for Long-Term Investors",
-      "u": "https://app.bigdata.com/documents/A8A94259B0369FDFB90E4A0B69FD2F0B?cnum=2",
-      "q": "The Globe And Mail",
+      "t": "2 Dates for Disney Investors to Circle in December",
+      "u": "https://app.bigdata.com/documents/C48A9B4E2312A8F0C31616093FA0D9CF?cnum=1",
+      "q": "The Globe And Mail / Motley Fool",
       "d": "2026-11-30"
+     },
+     {
+      "t": "Dividend Increase Might Change The Case For Investing In Disney (DIS)",
+      "u": "https://app.bigdata.com/documents/72A06386930054E03F3D00592D9FDCBF?cnum=3",
+      "q": "Simply Wall St",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "Disney: Executive Vice President Brent Woodford exercises options and reduces holdings",
+      "u": "https://app.bigdata.com/documents/A4A4163A92C6363FF90B398A0A16E7D2?cnum=1",
+      "q": "Eastmoney",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "Disney's $200 Million \"Hexed\" Is Missing Its Thanksgiving Box Office Targets",
+      "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
+      "q": "Yahoo Finance",
+      "d": "2026-11-28"
      }
     ]
    }
   ],
   "7": [
    {
-    "s": "CLX",
-    "einschaetzung": "Schwung stark, aber heiß gelaufen",
-    "warum": "Clorox liegt rund 26 % über dem Stand vor vier Wochen und knapp 18 % über dem vor drei Monaten, steht fast am 10-Tage-Hoch und hat mit RSI 70 die Überhitzungsgrenze erreicht. Getragen wird der Lauf von der Suche nach defensiven Konsumwerten in einem schwachen November. Neu seit heute früh: Laut einer Auswertung auf Yahoo/AOL liegt das mittlere Analysten-Kursziel mit 97,69 US-Dollar deutlich unter dem Kurs, und der freie Mittelzufluss deckte die Dividende zuletzt nicht; Tikr verweist allerdings darauf, dass ein Großteil davon eine Einmalzahlung für das Ende des Glad-Gemeinschaftsunternehmens war. Am 5. Januar übernimmt ein neuer Chef.",
-    "ausblick": "Über sieben Handelstage kommen der Arbeitsmarktbericht am Freitag und die Vorbereitung auf die Fed-Sitzung hinzu; steigende Zinsen belasten oft dividendenstarke Konsumwerte. Die übliche Sieben-Tage-Bewegung von 5,7 % liegt über der Hürde von 4,12 %, nach dem Lauf über das Analystenziel hinaus ist eine weitere Steigerung in dieser Größe aber eher unwahrscheinlich.",
-    "szenarien": {
-     "gut": "Anleger bleiben bei defensiven Konsumwerten und der Kurs bricht über das jüngste Hoch aus.",
-     "schlecht": "Geld fließt weiter zurück in Technologiewerte und löst Gewinnmitnahmen bei den defensiven Gewinnern aus."
-    },
-    "treiber": [
-     "Umschichtung in defensive Konsumgüter",
-     "Bewertung unter dem Konkurrenten P&G"
-    ],
-    "risiken": [
-     "RSI 70, Kurs über dem mittleren Analystenziel",
-     "Rotation zurück in Technologiewerte",
-     "Dividende zuletzt nicht vom freien Mittelzufluss gedeckt"
-    ],
-    "termine": [
-     "04.12.2026: US-Arbeitsmarktbericht",
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
-    ],
-    "quellen": [
-     {
-      "t": "Wall Street Is Sleeping on These 4 Elite Dividend Stocks That Pay You Every Quarter",
-      "u": "https://app.bigdata.com/documents/49086546896D80075053B05BBFC4DF58?cnum=2",
-      "q": "Yahoo Finance",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "Clorox vs. Hercules Capital: Which Dividend Stock Pays You More in 10 Years?",
-      "u": "https://app.bigdata.com/documents/B0471B8CE64E7AA1E3F7D22B207D0F86?cnum=2",
-      "q": "Tikr",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
-      "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
-      "q": "Bloomberg Línea",
-      "d": "2026-11-28"
-     }
-    ],
-    "zuversicht": "niedrig"
-   },
-   {
-    "s": "DIS",
-    "einschaetzung": "Ausbruch mit Rückenwind, aber teuer",
-    "warum": "Disney notiert auf dem höchsten Stand seit 2022, gut 8 % über dem Stand vor fünf Tagen, 15 % über dem vor vier Wochen und 19 % über dem vor drei Monaten, RSI 71. Treiber sind starke Quartalszahlen, eine erhöhte Dividende, mehr Rückkäufe und die gerichtliche Entlastung im Streit mit der FCC. Gedämpft wird das Bild vom schwachen Kinostart des teuren Animationsfilms Hexed. Neu heute: Nielsen-Daten zeigen, dass YouTube in den USA mehr TV-Zeit erreicht als Disney, Prime Video, Peacock und Paramount zusammen, ein Hinweis auf den harten Wettbewerb im Streaming.",
-    "ausblick": "Der Ausbruch auf ein Mehrjahreshoch kann über eine Woche weitere Käufer anziehen, zumal Disney im Dezember die Integration von Hulu in Disney+ vorantreibt. Die übliche Sieben-Tage-Bewegung von 4,0 % liegt knapp unter der Hürde von 4,12 %, das Ziel braucht also einen zusätzlichen Schub.",
-    "szenarien": {
-     "gut": "Der Ausbruch hält und weitere Analysten heben ihre Ziele an.",
-     "schlecht": "Gewinnmitnahmen nach dem starken Monat."
-    },
-    "treiber": [
-     "Mehrjahreshoch",
-     "FCC-Entlastung, höhere Dividende"
-    ],
-    "risiken": [
-     "Wenig Abstand zu Analystenzielen",
-     "Hürde nur knapp unter der üblichen Bewegung",
-     "Schwacher Kinostart von Hexed"
-    ],
-    "termine": [
-     "04.12.2026: US-Arbeitsmarktbericht",
-     "Dezember 2026: geplante Integration von Hulu in Disney+"
-    ],
-    "quellen": [
-     {
-      "t": "Disney's $200 Million \"Hexed\" Is Missing Its Thanksgiving Box Office Targets",
-      "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
-      "q": "Yahoo Finance",
-      "d": "2026-11-28"
-     },
-     {
-      "t": "'The Hunger Games' dominates Thanksgiving box office while Disney's 'Hexed' starts slow",
-      "u": "https://www.clickondetroit.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/",
-      "q": "AP / ClickOnDetroit",
-      "d": "2026-11-29"
-     },
-     {
-      "t": "Disney Stock Just Closed at Its Highest Level Since April 2022",
-      "u": "https://app.bigdata.com/documents/A1BBCB56F78682A19AA266AC338AAB45?cnum=1",
-      "q": "AOL.com",
-      "d": "2026-11-26"
-     },
-     {
-      "t": "DIS Stock Breaks Above $125 For First Time Since 2022",
-      "u": "https://app.bigdata.com/documents/03BB8B127DB3DBDDB2000E2BDEEE4898?cnum=1",
-      "q": "Yahoo Finance / Stocktwits",
-      "d": "2026-11-26"
-     },
-     {
-      "t": "Alphabet Stock Rallies 6%: What's Driving the Gains?",
-      "u": "https://app.bigdata.com/documents/84FEDF30B01ECD948F6858E3E162E371?cnum=1",
-      "q": "Benzinga",
-      "d": "2026-11-30"
-     }
-    ],
-    "zuversicht": "mittel"
-   },
-   {
     "s": "APP",
-    "einschaetzung": "Hohe Chance, hohes Risiko",
-    "warum": "AppLovin hat in fünf Tagen gut 19 % und heute weitere rund 4 % zugelegt, liegt rund 82 % über dem Stand vor vier Wochen und steht am 10-Tage-Hoch (RSI 65). Laut Bloomberg war AppLovin der stärkste S&P-500-Wert im November, getragen vom starken dritten Quartal mit 55 % Umsatzplus und einer angehobenen Prognose. Jefferies zählt die Aktie zu seinen fünf Favoriten nach dem Tech-Rückschlag (Kursziel 500 US-Dollar). Neue Firmenmeldungen gab es seit heute früh nicht, der heutige Anstieg kommt mit der breiten Erholung der KI- und Technologiewerte.",
-    "ausblick": "Über sieben Handelstage ist die Spanne sehr groß: Die übliche Bewegung von 13,9 % liegt weit über der Hürde von 4,12 %, in beide Richtungen. Entscheidend dürften die KI-Stimmung nach Huangs Anhörung, der Arbeitsmarktbericht und die Erwartung an die Fed-Sitzung sein.",
+    "einschaetzung": "Chancen vorhanden, Risiko hoch.",
+    "warum": "AppLovin hat in fünf Tagen gut 17 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
+    "ausblick": "Mit einer üblichen Sieben-Tage-Bewegung von knapp 14 % ist die Hürde von gut 4 % erreichbar, doch die Spanne nach unten ist ebenso groß. Auf Sicht von sieben Tagen fallen der Arbeitsmarktbericht am Freitag und die Fed-Sitzung kommende Woche hinein, beides kann Technologiewerte stark bewegen. Am wahrscheinlichsten ist ein unruhiger Seitwärts- bis Aufwärtsverlauf, abhängig von der Marktstimmung.",
     "szenarien": {
-     "gut": "Die Tech-Erholung hält an und Anleger setzen weiter auf das starke Wachstum.",
-     "schlecht": "Gewinnmitnahmen nach dem Lauf oder neue Zweifel an KI-Werten nach Huangs Anhörung."
+     "gut": "Die Technologie-Erholung hält an und die Fed-Erwartungen verschärfen sich nicht weiter.",
+     "schlecht": "Ein starker Arbeitsmarktbericht schürt Sorgen vor mehreren Zinserhöhungen und trifft hoch bewertete Wachstumswerte."
     },
     "treiber": [
-     "Erholung der KI- und Technologiewerte",
-     "Starkes Wachstum im dritten Quartal",
-     "Jefferies-Favorit"
+     "Auftritt auf der UBS-Konferenz heute",
+     "Wedbush-Top-Pick für 2027",
+     "Erholung der KI- und Technologiewerte"
     ],
     "risiken": [
-     "Sehr hohe Schwankung",
-     "Kurs nach steilem Lauf am Hoch",
-     "Ungewisse Criteo-Spekulation"
+     "Sehr hohe Schwankung, Rücksetzer von 10 % in wenigen Tagen möglich",
+     "Lauf von fast 80 % in vier Wochen",
+     "Erwartete Zinserhöhung der Fed"
     ],
     "termine": [
+     "01.12.2026: Kamingespräch auf der UBS Global Technology and AI Conference",
      "04.12.2026: US-Arbeitsmarktbericht",
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
+     "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
+    "zuversicht": "mittel",
     "quellen": [
+     {
+      "t": "AppLovin to Participate at the UBS Global Technology and AI Conference",
+      "u": "https://app.bigdata.com/documents/0C72BD7906A1FDB4E56E4B566B514F02?cnum=1",
+      "q": "AppLovin (PubT)",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "AppLovin, Take-Two, Imax Named Top Media, Entertainment Stocks for 2027 by Wedbush",
+      "u": "https://app.bigdata.com/documents/E589EDBC0EE3DBBC19A5EBF9F78A9150?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Applovin Corp Stock (APP) Moved Up by 4.62% on Nov 30",
+      "u": "https://app.bigdata.com/documents/BA303ABC04840E1D87C93725B47B95FB?cnum=1",
+      "q": "TradingKey.com",
+      "d": "2026-11-30"
+     },
      {
       "t": "Pay attention to Jefferies' top 5 picks amid the US market 'Black Friday rally'",
       "u": "https://app.bigdata.com/documents/FE66CAC5163B7540CBC2AE3E8CDA09A2?cnum=2",
       "q": "Wow Tv",
       "d": "2026-11-29"
-     },
-     {
-      "t": "AppLovin (APP) Shares Jumped, What Is Behind The Latest Attention?",
-      "u": "https://app.bigdata.com/documents/9D9A3B3AC38506C3EAA65FECA8EB13C2?cnum=1",
-      "q": "Simply Wall St",
-      "d": "2026-11-29"
-     },
-     {
-      "t": "The stocks defying the S&P 500's worst November since 2008 and why they are rising",
-      "u": "https://app.bigdata.com/documents/99B7D2960CAF817273682ED86318089E?cnum=2&cnum=1",
-      "q": "Bloomberg Línea",
-      "d": "2026-11-28"
-     },
-     {
-      "t": "Stocks Push Higher as Market Sentiment Improves",
-      "u": "https://app.bigdata.com/documents/2AF6F570E3FD6938E5376EE6E26EF5F6?cnum=1",
-      "q": "Nasdaq / Barchart",
-      "d": "2026-11-30"
      }
-    ],
-    "zuversicht": "mittel"
+    ]
    },
    {
     "s": "IDXX",
-    "einschaetzung": "Trend intakt, Bewertung anspruchsvoll",
-    "warum": "Idexx liegt rund 29 % über dem Stand vor vier Wochen und 34 % über dem vor drei Monaten, hat in fünf Tagen knapp 5 % zugelegt und steht nur gut 1 % unter dem 10-Tage-Hoch (RSI 64). Auslöser war Anfang November ein drittes Quartal über den Erwartungen mit angehobener Jahresprognose, die Aktie sprang an dem Tag um rund 20 %. Jefferies hob das Kursziel auf 770 US-Dollar (Kaufen), UBS auf 700 US-Dollar, bleibt aber neutral und sieht nach dem Sprung wenig weiteren Bewertungsspielraum. Gegenwind sind weiter sinkende Tierarztbesuche, die Idexx bisher über Preise und neue Tests ausgleicht.",
-    "ausblick": "Über sieben Handelstage liegt die übliche Bewegung von 8,1 % deutlich über der Hürde von 4,12 %, der Trend spricht eher für eine Fortsetzung. Eine erwartete Zinserhöhung der Fed kann hoch bewertete Wachstumswerte aber bremsen.",
+    "einschaetzung": "Chancen überwiegen leicht.",
+    "warum": "Idexx liegt knapp 29 % über dem Stand vor vier Wochen und 34 % über dem vor drei Monaten, hat in fünf Tagen knapp 5 % gewonnen, RSI 64 und nur gut 1 % unter dem 10-Tage-Hoch. Auslöser war ein drittes Quartal über den Erwartungen mit angehobener Prognose; Jefferies hob das Kursziel auf 770 US-Dollar. UBS bleibt neutral und sieht nach dem Sprung wenig Bewertungsspielraum. Seit gestern gibt es keine neuen Firmenmeldungen, nur die Aufnahme in einen gleichgewichteten Nasdaq-100-ETF.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von gut 8 % liegt klar über der Hürde von gut 4 %. Da der RSI noch Luft lässt und der Trend stetig ist, ist eine Fortsetzung plausibel, wenn die Gesamtbörse mitspielt. Die Fed-Sitzung kommende Woche ist das größte Marktrisiko im Zeitraum.",
     "szenarien": {
-     "gut": "Der Aufwärtstrend hält und weitere Analysten heben ihre Ziele an.",
-     "schlecht": "Anleger nehmen nach dem starken Monat Gewinne mit oder schichten in Technologiewerte um."
+     "gut": "Der stetige Aufwärtstrend nach den Zahlen hält an und Gesundheitswerte bleiben gefragt.",
+     "schlecht": "Bewertungsbedenken führen zu Gewinnmitnahmen oder Daten zu sinkenden Tierarztbesuchen belasten."
     },
     "treiber": [
-     "Angehobene Jahresprognose",
-     "Kurszielanhebungen nach den Zahlen"
+     "Angehobene Prognose nach dem dritten Quartal",
+     "Kursziel-Anhebungen",
+     "Ruhiger, stetiger Trend"
     ],
     "risiken": [
-     "Hohe Bewertung, UBS sieht wenig Spielraum",
-     "Schwache Zahl der Tierarztbesuche"
+     "Hohe Bewertung nach dem Sprung",
+     "Sinkende Tierarztbesuche",
+     "Kein frischer Auslöser"
     ],
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht",
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
+     "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
     "zuversicht": "mittel",
     "quellen": [
@@ -490,187 +389,178 @@
     ]
    },
    {
-    "s": "IBE.MC",
-    "einschaetzung": "Stabiler Versorger, Wahl entschieden",
-    "warum": "Iberdrola liegt knapp 19 % über dem Stand vor drei Monaten und rund 6 % über dem vor vier Wochen, steht am 10-Tage-Hoch, RSI 67. Die Deutsche Bank hat ihr Kursziel auf 24,50 Euro angehoben. Nach der Wahl hat das Lager aus PP und Vox eine klare Mehrheit; RBC sieht darin Vorteile für spanische Versorger, weil längere Laufzeiten für Kernkraftwerke, schnellerer Netzausbau und der Wegfall der Stromsteuer erwartet werden. Die Madrider Börse reagierte heute insgesamt aber verhalten, der IBEX schloss unverändert.",
-    "ausblick": "Der Wahlausgang nimmt Unsicherheit heraus, eine große Neubewertung ist an der Börse heute aber ausgeblieben. Die übliche Sieben-Tage-Bewegung von 2,5 % liegt deutlich unter der Hürde von 4,12 %, das Ziel ist ohne neuen Auslöser eher unwahrscheinlich; gewählt wurde der Wert wegen des stabilen Trends und schwächerer Alternativen.",
+    "s": "HEI.DE",
+    "einschaetzung": "Chancen überwiegen leicht, Rücksetzer möglich.",
+    "warum": "Heidelberg Materials liegt 22 % über dem Stand vor vier Wochen, hat in fünf Tagen knapp 6 % gewonnen und steht am 10-Tage-Hoch, RSI 74 nahe der Überhitzung. JPMorgan führt den Wert als Top-Pick der Baustoffbranche mit Kursziel 230 Euro und erwartet für 2027 steigende Preise. AlphaValue/Baader hat dagegen die Gewinnschätzungen gesenkt. Seit gestern gibt es nur Randmeldungen, etwa einen Test mit Pflanzenkohle-Zuschlag in Großbritannien; der DAX wird heute früh höher erwartet.",
+    "ausblick": "Mit einer üblichen Sieben-Tage-Bewegung von 5,4 % ist die Hürde von gut 4 % erreichbar. Analysten-Rückenwind und der intakte Trend sprechen für weitere Aufwärtschancen, der hohe RSI dagegen für eine zwischenzeitliche Pause. Die Fed-Sitzung kommende Woche kann zyklische Werte insgesamt bewegen.",
     "szenarien": {
-     "gut": "Die neue Mehrheit bildet zügig eine Regierung mit einer Politik, die Netze und Kernkraft stützt.",
-     "schlecht": "Zähe Koalitionsgespräche mit Vox oder steigende Anleihezinsen."
+     "gut": "Konjunkturdaten stabilisieren sich und weitere Analysten folgen JPMorgan.",
+     "schlecht": "Steigende Zinsen in den USA und Europa belasten Bau- und Zykluswerte."
     },
     "treiber": [
-     "Klare Mehrheit nach der Wahl, RBC sieht Rückenwind für Versorger",
-     "Analysten-Kurszielanhebung"
+     "JPMorgan-Top-Pick mit Kursziel 230 Euro",
+     "Erwartete Preiserhöhungen 2027",
+     "Freundlicher Europastart"
     ],
     "risiken": [
-     "Zinsempfindlichkeit",
-     "Unklare Energiepolitik der neuen Regierung"
+     "RSI 74, überkauft",
+     "Gesenkte Gewinnschätzungen bei AlphaValue/Baader",
+     "Konjunkturdaten aus Europa"
     ],
     "termine": [
-     "04.12.2026: Amtliche Auszählung inklusive Auslandsstimmen",
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
+     "01.12.2026: Einkaufsmanagerindizes Industrie Eurozone und Deutschland",
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
+    "zuversicht": "mittel",
     "quellen": [
      {
-      "t": "RBC Sees Spanish Utilities Benefiting from People's Party, Vox Election Win",
-      "u": "https://app.bigdata.com/documents/842A42027AA7E7D7EFD69718E46BFE95?cnum=1",
-      "q": "MT Newswires",
+      "t": "Heidelberg Materials JPMorgan Raises Target to 230 Euros",
+      "u": "https://app.bigdata.com/documents/EA13818696954E3BE109669CA365037B?cnum=2",
+      "q": "Adalytica.com",
+      "d": "2026-11-28"
+     },
+     {
+      "t": "Heidelberg Materials Aktie Prognose: JPMorgan hebt das Kursziel auf 230 Euro",
+      "u": "https://aktiencheck.de/artikel/heidelberg-materials-aktie-prognose-jpmorgan-hebt-das-kursziel-auf-230-euro-und",
+      "q": "aktiencheck.de",
+      "d": "2026-11-24"
+     },
+     {
+      "t": "Heidelberg Materials trials biochar aggregate in UK ready-mixed concrete first",
+      "u": "https://app.bigdata.com/documents/A0A6EF786B4A87EA6509BE4DD1C2C83A?cnum=1",
+      "q": "Cemnet",
       "d": "2026-11-30"
      },
      {
-      "t": "Iberdrola and bp start operating the largest green hydrogen plant in Spain",
-      "u": "https://app.bigdata.com/documents/45D376EE9667A926251D20D2435D4136?cnum=1",
-      "q": "Iberdrola (PubT)",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "Spain's right-wing parties win parliamentary majority as vote counting nears completion",
-      "u": "https://app.bigdata.com/documents/FF1C71093A14D7276CA09031752ABCCF?cnum=3&cnum=1",
-      "q": "People's Daily / Xinhua",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "Deutsche Bank Research raises Iberdrola price target to 24.50 euros",
-      "u": "https://app.bigdata.com/documents/85313E72F837E842DD2ABEDDE7AF2737?cnum=1",
-      "q": "Bigdata.com",
-      "d": "2026-11-23"
-     },
-     {
-      "t": "Europe close: Stocks end mixed as earlier gains evaporate; German data in focus",
-      "u": "https://app.bigdata.com/documents/21D2A4191BE7A064CCEE826BAF4C6AA7?cnum=1",
-      "q": "ShareCast",
-      "d": "2026-11-30"
+      "t": "GLOBAL BRIEFING: Japanese unemployment steady at 2.4% in October",
+      "u": "https://app.bigdata.com/documents/0D1B817AF489AD36B96DE2A9D170FA4B?cnum=1",
+      "q": "Alliance News",
+      "d": "2026-12-01"
      }
+    ]
+   },
+   {
+    "s": "DIS",
+    "einschaetzung": "Chancen und Risiken etwa ausgeglichen.",
+    "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember, für den es laut Motley Fool bereits hohe Vorverkäufe gibt. Ein Finanzvorstand hat zuletzt nach Optionsausübung Aktien verkauft, das ist eher Routine.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von 4 % liegt knapp unter der Hürde von gut 4 %, ein ausreichender Anstieg bräuchte also eine Fortsetzung des aktuellen Schwungs. Der Avengers-Start liegt erst nach dem Zeitraum, kann aber die Erwartungen vorher stützen. Am wahrscheinlichsten ist eine Seitwärtsphase auf hohem Niveau.",
+    "szenarien": {
+     "gut": "Starke Vorverkaufszahlen für Avengers und eine freundliche Gesamtbörse treiben den Kurs weiter.",
+     "schlecht": "Die Fed-Sitzung belastet zinsempfindliche Konsumwerte und der überkaufte Kurs gibt nach."
+    },
+    "treiber": [
+     "Ausbruch auf Mehrjahreshoch",
+     "Höhere Dividende und Rückkäufe",
+     "Vorfreude auf den Avengers-Start"
     ],
-    "zuversicht": "niedrig"
+    "risiken": [
+     "RSI 73, kurzfristig überkauft",
+     "Übliche Bewegung nur knapp über der Hürde",
+     "Starker Wettbewerb im Streaming"
+    ],
+    "termine": [
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank"
+    ],
+    "zuversicht": "niedrig",
+    "quellen": [
+     {
+      "t": "2 Dates for Disney Investors to Circle in December",
+      "u": "https://app.bigdata.com/documents/C48A9B4E2312A8F0C31616093FA0D9CF?cnum=1",
+      "q": "The Globe And Mail / Motley Fool",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Dividend Increase Might Change The Case For Investing In Disney (DIS)",
+      "u": "https://app.bigdata.com/documents/72A06386930054E03F3D00592D9FDCBF?cnum=3",
+      "q": "Simply Wall St",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "Disney: Executive Vice President Brent Woodford exercises options and reduces holdings",
+      "u": "https://app.bigdata.com/documents/A4A4163A92C6363FF90B398A0A16E7D2?cnum=1",
+      "q": "Eastmoney",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "Disney's $200 Million \"Hexed\" Is Missing Its Thanksgiving Box Office Targets",
+      "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
+      "q": "Yahoo Finance",
+      "d": "2026-11-28"
+     }
+    ]
+   },
+   {
+    "s": "FRE.DE",
+    "einschaetzung": "Solider Kandidat, Hürde knapp erreichbar.",
+    "warum": "Fresenius liegt knapp 20 % über dem Stand vor drei Monaten und rund 9 % über dem vor vier Wochen, RSI 66 und nur gut 1 % unter dem 10-Tage-Hoch. Goldman Sachs hat die Aktie am Freitag auf Kaufen hochgestuft und verweist auf die Berechenbarkeit des Biopharma-Geschäfts. JPMorgan bestätigte Kaufen mit Kursziel 60,40 Euro, UBS hält 65 Euro für erreichbar. Das dritte Quartal brachte mehr Umsatz und Gewinn als im Vorjahr.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von 4,2 % liegt nur knapp über der Hürde von gut 4 %, ein ausreichender Anstieg braucht also überdurchschnittlichen Schwung. Die frischen Hochstufungen können dafür sorgen, ein großer Termin steht aber nicht an. Wahrscheinlich ist ein ruhiger Aufwärtstrend, der die Hürde nur knapp schafft oder knapp verfehlt.",
+    "szenarien": {
+     "gut": "Weitere Anleger folgen den Hochstufungen und defensive Gesundheitswerte bleiben gefragt.",
+     "schlecht": "Ein schwacher Gesamtmarkt oder Zinssorgen bremsen den ruhigen Aufwärtstrend."
+    },
+    "treiber": [
+     "Hochstufung durch Goldman Sachs",
+     "Kaufempfehlungen von JPMorgan und UBS",
+     "Wachstum im Biopharma-Geschäft"
+    ],
+    "risiken": [
+     "Übliche Bewegung nur knapp über der Hürde",
+     "Kein großer Termin im Zeitraum",
+     "Zinsumfeld"
+    ],
+    "termine": [
+     "09.12.2026: Zinsentscheid der US-Notenbank"
+    ],
+    "zuversicht": "niedrig",
+    "quellen": [
+     {
+      "t": "ANALYSE-FLASH: Goldman hebt Fresenius SE auf 'Buy' - Biopharma-Berechenbarkeit",
+      "u": "https://de.finance.yahoo.com/nachrichten/analyse-flash-goldman-hebt-fresenius-133041355.html",
+      "q": "Yahoo Finanzen / dpa-AFX",
+      "d": "2026-11-27"
+     },
+     {
+      "t": "Fresenius SE & Co. KGaA Gets a Buy from J.P. Morgan",
+      "u": "https://app.bigdata.com/documents/DB76847A14BE93CE8A7619F9B39F642A?cnum=1",
+      "q": "Business Insider",
+      "d": "2026-11-27"
+     },
+     {
+      "t": "WOCHENVORSCHAU: Termine bis 9. Dezember 2026",
+      "u": "https://de.finance.yahoo.com/nachrichten/wochenvorschau-termine-9-dezem-2026-050507782.html",
+      "q": "Yahoo Finanzen / dpa-AFX",
+      "d": "2026-11-26"
+     }
+    ]
    }
   ],
   "30": [
    {
-    "s": "IBE.MC",
-    "einschaetzung": "Stabiler Versorger, Wahl entschieden",
-    "warum": "Iberdrola liegt knapp 19 % über dem Stand vor drei Monaten und rund 6 % über dem vor vier Wochen, steht am 10-Tage-Hoch, RSI 67. Die Deutsche Bank hat ihr Kursziel auf 24,50 Euro angehoben. Nach der Wahl hat das Lager aus PP und Vox eine klare Mehrheit; RBC sieht darin Vorteile für spanische Versorger, weil längere Laufzeiten für Kernkraftwerke, schnellerer Netzausbau und der Wegfall der Stromsteuer erwartet werden. Die Madrider Börse reagierte heute insgesamt aber verhalten, der IBEX schloss unverändert.",
-    "ausblick": "Über 30 Tage zählen vor allem Regierungsbildung und Zinsen; eine Politik für Netze und Kernkraft würde die Aktie stützen, steigende Anleihezinsen belasten Versorger. Die übliche 30-Tage-Bewegung von 5,1 % liegt weit unter der Hürde von 17,4 %, ein solcher Anstieg ist nicht realistisch.",
+    "s": "MAR",
+    "einschaetzung": "Chancen überwiegen leicht, Hürde aber hoch.",
+    "warum": "Marriott liegt rund 25 % über dem Stand vor drei Monaten und gut 5 % über dem vor vier Wochen, hat in fünf Tagen gut 3 % gewonnen, RSI 59 und gut 1 % unter dem 10-Tage-Hoch. Nach dem starken dritten Quartal mit angehobener Gewinnprognose haben Bernstein (479 US-Dollar) und Morgan Stanley (431 US-Dollar) ihre Kursziele erhöht. Gestern kündigte Marriott eine Partnerschaft mit SAMHI Hotels in Indien an. Der RSI lässt im Vergleich zu anderen Kandidaten noch Luft.",
+    "ausblick": "Die übliche 30-Tage-Bewegung von 7,5 % liegt weit unter der Hürde von gut 17 %. Ein weiterer Anstieg ist plausibel, wenn die Reisenachfrage robust bleibt, aber eher in moderatem Tempo. Die erwartete Zinserhöhung der Fed ist ein Gegenwind für Konsum- und Reisewerte.",
     "szenarien": {
-     "gut": "Die neue Mehrheit bildet zügig eine Regierung mit einer Politik, die Netze und Kernkraft stützt.",
-     "schlecht": "Zähe Koalitionsgespräche mit Vox oder steigende Anleihezinsen."
+     "gut": "Robuste Reisedaten und weitere Kurszielanhebungen stützen den Trend.",
+     "schlecht": "Eine schärfere Zinswende der Fed dämpft die Konsum- und Reisenachfrage."
     },
     "treiber": [
-     "Klare Mehrheit nach der Wahl, RBC sieht Rückenwind für Versorger",
-     "Analysten-Kurszielanhebung"
+     "Angehobene Gewinnprognose",
+     "Kurszielanhebungen",
+     "Expansion in Indien"
     ],
     "risiken": [
-     "Zinsempfindlichkeit",
-     "Unklare Energiepolitik der neuen Regierung"
-    ],
-    "termine": [
-     "04.12.2026: Amtliche Auszählung inklusive Auslandsstimmen",
-     "08.–09.12.2026: Zinssitzung der US-Notenbank",
-     "23.12.2026: Konstituierung des neuen spanischen Parlaments"
-    ],
-    "quellen": [
-     {
-      "t": "RBC Sees Spanish Utilities Benefiting from People's Party, Vox Election Win",
-      "u": "https://app.bigdata.com/documents/842A42027AA7E7D7EFD69718E46BFE95?cnum=1",
-      "q": "MT Newswires",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "Iberdrola and bp start operating the largest green hydrogen plant in Spain",
-      "u": "https://app.bigdata.com/documents/45D376EE9667A926251D20D2435D4136?cnum=1",
-      "q": "Iberdrola (PubT)",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "Spain's right-wing parties win parliamentary majority as vote counting nears completion",
-      "u": "https://app.bigdata.com/documents/FF1C71093A14D7276CA09031752ABCCF?cnum=3&cnum=1",
-      "q": "People's Daily / Xinhua",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "Deutsche Bank Research raises Iberdrola price target to 24.50 euros",
-      "u": "https://app.bigdata.com/documents/85313E72F837E842DD2ABEDDE7AF2737?cnum=1",
-      "q": "Bigdata.com",
-      "d": "2026-11-23"
-     },
-     {
-      "t": "Europe close: Stocks end mixed as earlier gains evaporate; German data in focus",
-      "u": "https://app.bigdata.com/documents/21D2A4191BE7A064CCEE826BAF4C6AA7?cnum=1",
-      "q": "ShareCast",
-      "d": "2026-11-30"
-     }
-    ],
-    "zuversicht": "niedrig"
-   },
-   {
-    "s": "VLTO",
-    "einschaetzung": "Gute Geschäftslage, Bewertung hoch",
-    "warum": "Veralto steigt seit Monaten stabil: knapp 22 % in drei Monaten und gut 7 % in vier Wochen, Trend aufwärts, RSI 68, knapp unter dem 10-Tage-Hoch. Das dritte Quartal brachte mehr Umsatz, eine höhere Marge und einen angehobenen Jahresausblick. Von 16 Analysten raten laut Barchart zehn zum starken Kauf, das mittlere Kursziel von 124,69 US-Dollar liegt aber nur wenig über dem Kurs. Kritiker halten den Bewertungsaufschlag für schwer zu rechtfertigen; neue Meldungen gab es seit heute früh nicht.",
-    "ausblick": "Der Trend dürfte sich eher in kleinen Schritten fortsetzen. Die übliche 30-Tage-Bewegung von 7,7 % liegt weit unter der Hürde von 17,4 %, das Ziel ist praktisch nicht realistisch.",
-    "szenarien": {
-     "gut": "Weitere Kurszielanhebungen und ein stabiler Gesamtmarkt.",
-     "schlecht": "Eine Bewertungskorrektur oder Zinssorgen vor der Fed-Sitzung."
-    },
-    "treiber": [
-     "Starke Margen und angehobene Prognose",
-     "Überwiegend positive Analysten"
-    ],
-    "risiken": [
-     "Kurs nahe am mittleren Kursziel",
-     "Übliche Bewegung unter der Hürde"
+     "Erwartete Zinserhöhung",
+     "Hohe Bewertung",
+     "Nötige Steigerung unrealistisch hoch"
     ],
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht",
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
+     "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "quellen": [
-     {
-      "t": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
-      "u": "https://app.bigdata.com/documents/B9E937A6F20EFF2F3873D1A8E16284E8?cnum=1",
-      "q": "Livemint",
-      "d": "2026-11-28"
-     },
-     {
-      "t": "Veralto Stock: Analyst Estimates & Ratings",
-      "u": "https://app.bigdata.com/documents/2B0FF321B5072674DFDA9D4674E72031?cnum=1&cnum=2",
-      "q": "Yahoo Finance / Barchart",
-      "d": "2026-11-24"
-     },
-     {
-      "t": "Veralto: Solid Growth, But The Premium Is Hard To Justify",
-      "u": "https://finnhub.io/api/news?id=285d9f52059601abf6113d020ec43ee1f43b3b14f5f2f63a990bcd80adc1a6a7",
-      "q": "Seeking Alpha",
-      "d": "2026-11-21"
-     },
-     {
-      "t": "ETFs Are Net Sellers of Veralto (VLTO) on Nov. 23",
-      "u": "https://finnhub.io/api/news?id=1638feefb95d09bf854190d6e25e198fde444f680175bcc1c6f9c46fde439f1f",
-      "q": "Yahoo",
-      "d": "2026-11-25"
-     }
-    ],
-    "zuversicht": "niedrig"
-   },
-   {
-    "s": "MAR",
-    "einschaetzung": "Gute Geschäftslage, kurzfristig Verschnaufpause",
-    "warum": "Marriott liegt rund 25 % über dem Stand vor drei Monaten und gut 5 % über dem vor vier Wochen, hat in fünf Tagen gut 3 % zugelegt, RSI 59, gut 1 % unter dem 10-Tage-Hoch. Nach starken Zahlen zum dritten Quartal mit angehobener Gewinnprognose haben Bernstein (Ziel 479 US-Dollar) und Morgan Stanley (Ziel 431 US-Dollar) ihre Kursziele erhöht. Bernstein verweist auf robuste Nachfrage in den USA bei knappem Hotelneubau. In Europa waren Reise- und Freizeitwerte heute gefragt; Gegenwind kann die erwartete Zinserhöhung der US-Notenbank im Dezember sein.",
-    "ausblick": "Der Rücksetzer kann eine Konsolidierung im intakten Trend sein, die Analysten-Unterstützung spricht eher für eine Erholung. Die nötigen 17,4 % liegen aber weit über der üblichen 30-Tage-Bewegung von 7,5 %.",
-    "szenarien": {
-     "gut": "Die Reisenachfrage bleibt stark und weitere Analysten heben ihre Ziele an.",
-     "schlecht": "Konjunktursorgen oder hohe Zinsen belasten Reisewerte."
-    },
-    "treiber": [
-     "Angehobene Prognose",
-     "Kurszielerhöhungen"
-    ],
-    "risiken": [
-     "Leichter Abwärtsdruck zuletzt",
-     "Zinssensible Branche"
-    ],
-    "termine": [
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
-    ],
+    "zuversicht": "niedrig",
     "quellen": [
      {
       "t": "Steady US job growth set to keep Fed's focus on inflation",
@@ -695,35 +585,83 @@
       "u": "https://app.bigdata.com/documents/80C0DE2FC486C622F0400F927DA15C34?cnum=1",
       "q": "Yahoo Finance / Simply Wall St",
       "d": "2026-11-19"
+     }
+    ]
+   },
+   {
+    "s": "IBE.MC",
+    "einschaetzung": "Ruhiger Aufwärtstrend, Hürde sehr hoch.",
+    "warum": "Iberdrola liegt gut 18 % über dem Stand vor drei Monaten und 6 % über dem vor vier Wochen, hat in fünf Tagen knapp 4 % gewonnen und steht am 10-Tage-Hoch, RSI 64. Nach der spanischen Wahl erwartet RBC Vorteile für Versorger, etwa längere Laufzeiten für Kernkraftwerke und schnelleren Netzausbau. Neu seit gestern Abend: Die Tochter Scottish Power hat einen Netzausbauplan über 10,4 Mrd. Pfund für 2028 bis 2033 eingereicht, und mit BP ist Spaniens größte Anlage für grünen Wasserstoff angelaufen. Die Deutsche Bank sieht das Kursziel bei 24,50 Euro.",
+    "ausblick": "Für 30 Tage wären gut 17 % nötig, die übliche Bewegung liegt bei rund 5 %; die Hürde ist daher kaum realistisch. Der Trend ist dennoch stabil und durch Netzinvestitionen und politische Rückenwinde gestützt. Steigende Zinsen sind für Versorger der größte Gegenwind.",
+    "szenarien": {
+     "gut": "Die neue spanische Regierung setzt versorgerfreundliche Maßnahmen schnell um und die Zinsen steigen weniger als erwartet.",
+     "schlecht": "Zinserhöhungen von Fed und EZB drücken auf die Bewertung von Versorgern."
+    },
+    "treiber": [
+     "Politischer Rückenwind in Spanien",
+     "Großer Netzausbauplan in Großbritannien",
+     "Kurszielanhebung der Deutschen Bank"
+    ],
+    "risiken": [
+     "Steigende Zinsen",
+     "Nötige Steigerung weit über der üblichen Bewegung",
+     "Kurs nahe an Analystenzielen"
+    ],
+    "termine": [
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank",
+     "Dezember 2026: erwartete Zinserhöhung der EZB"
+    ],
+    "zuversicht": "niedrig",
+    "quellen": [
+     {
+      "t": "Iberdrola's Scottish Power submits £10.4 billion grid upgrade plan",
+      "u": "https://app.bigdata.com/documents/4FF175779B89F1457926ABD36A810E1D?cnum=1",
+      "q": "Reuters / AOL.com",
+      "d": "2026-11-30"
      },
      {
-      "t": "European shares log modest November loss on AI concerns; Spanish elections in focus",
-      "u": "https://app.bigdata.com/documents/E0F54D136F0A1425EB696B01507A795D?cnum=1",
-      "q": "Reuters / Macon Telegraph",
+      "t": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant",
+      "u": "https://app.bigdata.com/documents/493D3BFD8AF08D9B4D0151690AC60E68?cnum=1",
+      "q": "Rigzone",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "RBC Sees Spanish Utilities Benefiting from People's Party, Vox Election Win",
+      "u": "https://app.bigdata.com/documents/842A42027AA7E7D7EFD69718E46BFE95?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Iberdrola and bp start operating the largest green hydrogen plant in Spain",
+      "u": "https://app.bigdata.com/documents/45D376EE9667A926251D20D2435D4136?cnum=1",
+      "q": "Iberdrola (PubT)",
       "d": "2026-11-30"
      }
-    ],
-    "zuversicht": "niedrig"
+    ]
    },
    {
     "s": "MSI",
-    "einschaetzung": "Solide Geschäftslage, kurzfristig heiß",
-    "warum": "Motorola Solutions liegt knapp 15 % über dem Stand vor drei Monaten und rund 10 % über dem vor vier Wochen, hat vor zwei Tagen ein 52-Wochen-Hoch erreicht, RSI 71. Das dritte Quartal übertraf die Erwartungen mit zweistelligem Umsatzplus, höherer Marge und einem Rekord-Auftragsbestand; die Prognose wurde angehoben und das Rückkaufprogramm um 2 Mrd. US-Dollar aufgestockt. UBS und JPMorgan hoben ihre Kursziele auf 570 US-Dollar, Barclays auf 598 US-Dollar. JPMorgan warnt aber, dass der vorsichtige Ausblick fürs vierte Quartal und offene Fragen zur Bruttomarge 2027 die Begeisterung zum Jahresende dämpfen können.",
-    "ausblick": "Getragen von Aufträgen und Rückkäufen ist ein ruhiger weiterer Anstieg plausibel, der Kurs liegt aber schon nahe an mehreren Kurszielen. Das Muster 52-Wochen-Hoch hat im Rückblick keinen klaren Vorteil gebracht. Die übliche 30-Tage-Bewegung von 6,2 % liegt weit unter der Hürde von 17,4 %, ein solcher Anstieg ist nicht realistisch.",
+    "einschaetzung": "Trend stark, aber überhitzt.",
+    "warum": "Motorola Solutions liegt knapp 16 % über dem Stand vor drei Monaten und 11 % über dem vor vier Wochen und hat ein neues 52-Wochen-Hoch erreicht; mit RSI 76 ist der Wert allerdings überhitzt. Das dritte Quartal übertraf die Erwartungen mit Rekord-Auftragsbestand, die Prognose wurde angehoben und das Rückkaufprogramm aufgestockt. UBS und JPMorgan hoben ihre Kursziele auf 570 US-Dollar, Barclays auf 598 US-Dollar. Das erkannte 52-Wochen-Hoch-Muster brachte im Rückblick keinen klaren Vorteil und ist nur ein schwaches Signal.",
+    "ausblick": "Für 30 Tage wären gut 17 % nötig, bei einer üblichen Bewegung von gut 6 % ist das kaum zu schaffen. Wegen des hohen RSI ist zunächst eher eine Pause wahrscheinlich, danach kann der intakte Trend weiterlaufen. JPMorgan sieht den vorsichtigen Ausblick fürs vierte Quartal als möglichen Dämpfer.",
     "szenarien": {
-     "gut": "Weitere Großaufträge und anhaltende Nachfrage nach Sicherheitstechnik.",
-     "schlecht": "Sorgen um Speicherkosten und Marge 2027 oder eine Bewertungskorrektur."
+     "gut": "Neue Großaufträge und weitere Rückkäufe tragen den Kurs über das Hoch.",
+     "schlecht": "Gewinnmitnahmen wegen Überhitzung oder Zweifel an der Bruttomarge 2027."
     },
     "treiber": [
-     "Rekord-Auftragsbestand und angehobene Prognose",
-     "Aufgestocktes Rückkaufprogramm"
+     "Rekord-Auftragsbestand",
+     "Größeres Rückkaufprogramm",
+     "Kurszielanhebungen"
     ],
     "risiken": [
-     "RSI 71, nahe an Analystenzielen",
-     "Steigende Speicherkosten belasten die Marge"
+     "RSI 76, überhitzt",
+     "Vorsichtiger Ausblick fürs vierte Quartal",
+     "Nötige Steigerung unrealistisch hoch"
     ],
     "termine": [
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
     "zuversicht": "niedrig",
     "quellen": [
@@ -754,99 +692,153 @@
     ]
    },
    {
-    "s": "BRK-B",
-    "einschaetzung": "Defensiver Anker, langsam",
-    "warum": "Berkshire Hathaway hat im November ein Rekordhoch erreicht und liegt rund 13 % über dem Stand vor drei Monaten und 6 % über dem vor vier Wochen. Zuletzt lief der Kurs ruhig, 3 % unter dem 10-Tage-Hoch, die Rechnung wertet das als Atempause im Aufwärtstrend. Der Konzern hat seine Aktienrückkäufe beschleunigt, das operative Ergebnis sank im dritten Quartal aber. Neue Meldungen gab es seit heute früh nicht.",
-    "ausblick": "Wahrscheinlich ist eine ruhige Entwicklung mit leichtem Aufwärtstrend; die Aktie dient eher als Stabilisator. Die nötigen 17,4 % sind praktisch nicht realistisch.",
+    "s": "VLTO",
+    "einschaetzung": "Stabiler Trend, Hürde sehr hoch.",
+    "warum": "Veralto steigt seit Monaten gleichmäßig: knapp 22 % in drei Monaten und gut 7 % in vier Wochen, RSI 67, rund 1 % unter dem 10-Tage-Hoch. Das dritte Quartal brachte mehr Umsatz, eine höhere Marge und einen angehobenen Ausblick. Die Mehrheit der Analysten rät laut Barchart zum Kauf, das mittlere Kursziel liegt aber nur wenig über dem Kurs. Neue Meldungen gibt es seit gestern nicht.",
+    "ausblick": "Die nötigen gut 17 % in 30 Tagen liegen mehr als doppelt so hoch wie die übliche Bewegung von knapp 8 %. Wahrscheinlich setzt sich der ruhige Trend fort, aber ohne die Hürde zu erreichen. Die Bewertung lässt wenig Raum für Enttäuschungen.",
     "szenarien": {
-     "gut": "Weitere Rückkäufe und anhaltende Suche nach sicheren Werten.",
-     "schlecht": "Eine starke Rotation zurück in Technologiewerte lässt die Aktie zurückfallen."
+     "gut": "Der stetige Trend hält an und Anleger bleiben in Qualitätswerten.",
+     "schlecht": "Zinsanstieg oder Umschichtung aus defensiven Industriewerten."
     },
     "treiber": [
-     "Aktienrückkäufe",
-     "Defensiver Charakter"
+     "Angehobener Ausblick",
+     "Breite Analystenunterstützung",
+     "Stetiger Trend"
     ],
     "risiken": [
-     "Sinkendes operatives Ergebnis",
-     "Sehr träge"
+     "Kursziel nur knapp über Kurs",
+     "Hoher Bewertungsaufschlag",
+     "Nötige Steigerung unrealistisch hoch"
     ],
     "termine": [
-     "08.–09.12.2026: Zinssitzung der US-Notenbank"
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
+    "zuversicht": "niedrig",
     "quellen": [
      {
-      "t": "Steady US job growth set to keep Fed's focus on inflation",
-      "u": "https://app.bigdata.com/documents/05AB10B4FBFFB16A1DB07E2F094180E1?cnum=2",
-      "q": "Malaysia Edge / Bloomberg",
-      "d": "2026-11-29"
+      "t": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
+      "u": "https://app.bigdata.com/documents/B9E937A6F20EFF2F3873D1A8E16284E8?cnum=1",
+      "q": "Livemint",
+      "d": "2026-11-28"
      },
      {
-      "t": "Berkshire breaks out to record high with fourth-quarter rally",
-      "u": "https://www.cnbc.com/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html",
-      "q": "CNBC",
-      "d": "2026-11-14"
+      "t": "Veralto Stock: Analyst Estimates & Ratings",
+      "u": "https://app.bigdata.com/documents/2B0FF321B5072674DFDA9D4674E72031?cnum=1&cnum=2",
+      "q": "Yahoo Finance / Barchart",
+      "d": "2026-11-24"
      },
      {
-      "t": "Berkshire Hathaway accelerates stock buybacks, operating profit falls",
-      "u": "https://gvwire.com/2026/11/07/berkshire-hathaway-accelerates-stock-buybacks-operating-profit-falls/",
-      "q": "GV Wire",
-      "d": "2026-11-07"
+      "t": "Veralto: Solid Growth, But The Premium Is Hard To Justify",
+      "u": "https://finnhub.io/api/news?id=285d9f52059601abf6113d020ec43ee1f43b3b14f5f2f63a990bcd80adc1a6a7",
+      "q": "Seeking Alpha",
+      "d": "2026-11-21"
+     },
+     {
+      "t": "ETFs Are Net Sellers of Veralto (VLTO) on Nov. 23",
+      "u": "https://finnhub.io/api/news?id=1638feefb95d09bf854190d6e25e198fde444f680175bcc1c6f9c46fde439f1f",
+      "q": "Yahoo",
+      "d": "2026-11-25"
      }
+    ]
+   },
+   {
+    "s": "FRE.DE",
+    "einschaetzung": "Trend intakt, nötige Steigerung aber sehr hoch.",
+    "warum": "Fresenius liegt knapp 20 % über dem Stand vor drei Monaten und rund 9 % über dem vor vier Wochen, RSI 66 und nur gut 1 % unter dem 10-Tage-Hoch. Goldman Sachs hat die Aktie am Freitag auf Kaufen hochgestuft und verweist auf die Berechenbarkeit des Biopharma-Geschäfts. JPMorgan bestätigte Kaufen mit Kursziel 60,40 Euro, UBS hält 65 Euro für erreichbar. Das dritte Quartal brachte mehr Umsatz und Gewinn als im Vorjahr.",
+    "ausblick": "Für 30 Tage wären gut 17 % nötig, bei einer üblichen Bewegung von knapp 9 % ist das nur in einem sehr guten Verlauf erreichbar. Der Rückenwind aus Hochstufungen und dem Biopharma-Geschäft spricht für einen weiter steigenden Trend, aber eher langsam. Realistisch ist ein moderater Anstieg unter der Hürde.",
+    "szenarien": {
+     "gut": "Weitere Hochstufungen und ein stabiler Markt tragen den Trend bis ins neue Jahr.",
+     "schlecht": "Rückschläge im Biosimilar-Geschäft oder ein schwacher Gesundheitssektor beenden den Anstieg."
+    },
+    "treiber": [
+     "Hochstufung durch Goldman Sachs",
+     "Kaufempfehlungen von JPMorgan und UBS",
+     "Wachstum im Biopharma-Geschäft"
     ],
-    "zuversicht": "niedrig"
+    "risiken": [
+     "Übliche Bewegung nur knapp über der Hürde",
+     "Kein großer Termin im Zeitraum",
+     "Zinsumfeld"
+    ],
+    "termine": [
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank"
+    ],
+    "zuversicht": "niedrig",
+    "quellen": [
+     {
+      "t": "ANALYSE-FLASH: Goldman hebt Fresenius SE auf 'Buy' - Biopharma-Berechenbarkeit",
+      "u": "https://de.finance.yahoo.com/nachrichten/analyse-flash-goldman-hebt-fresenius-133041355.html",
+      "q": "Yahoo Finanzen / dpa-AFX",
+      "d": "2026-11-27"
+     },
+     {
+      "t": "Fresenius SE & Co. KGaA Gets a Buy from J.P. Morgan",
+      "u": "https://app.bigdata.com/documents/DB76847A14BE93CE8A7619F9B39F642A?cnum=1",
+      "q": "Business Insider",
+      "d": "2026-11-27"
+     },
+     {
+      "t": "WOCHENVORSCHAU: Termine bis 9. Dezember 2026",
+      "u": "https://de.finance.yahoo.com/nachrichten/wochenvorschau-termine-9-dezem-2026-050507782.html",
+      "q": "Yahoo Finanzen / dpa-AFX",
+      "d": "2026-11-26"
+     }
+    ]
    }
   ]
  },
  "aussortiert": [
   {
+   "s": "CLX",
+   "h": 3,
+   "grund": "RSI 72 nach steilem Lauf, und das mittlere Analystenziel liegt deutlich unter dem Kurs."
+  },
+  {
    "s": "LHA.DE",
    "h": 3,
-   "grund": "In fünf Tagen im Minus und Pilotentarifkonflikt ohne Einigung, die Gewerkschaft schließt Streiks nicht aus."
+   "grund": "Kaum Schwung in fünf Tagen, Pilotentarifkonflikt ohne Einigung mit Streikrisiko."
   },
   {
    "s": "U",
    "h": 3,
-   "grund": "Sehr starker Lauf auf Übernahmespekulation, das erkannte Doppelboden-Muster war im Rückblick eher negativ."
-  },
-  {
-   "s": "EW",
-   "h": 3,
-   "grund": "Übliche Drei-Tage-Bewegung von 2,8 % nur knapp über der Hürde und kein frischer Auslöser."
+   "grund": "Starker Lauf vor allem auf Übernahmespekulation, das Doppelboden-Muster ist ein unsicheres Signal."
   },
   {
    "s": "CHTR",
    "h": 3,
-   "grund": "Gut 3 % unter dem 10-Tage-Hoch nach steilem Lauf, Kurs nahe am mittleren Analystenziel."
+   "grund": "Drei Monate im Minus und Abkühlungsmuster nach Übertreibung, der Sprung wirkt ausgereizt."
   },
   {
-   "s": "STE",
+   "s": "PHIA.AS",
    "h": 3,
-   "grund": "Kaum Schwung in fünf Tagen und übliche Bewegung nur knapp über der Hürde."
+   "grund": "Kein frischer Auslöser seit den Zahlen Anfang November."
+  },
+  {
+   "s": "CLX",
+   "h": 7,
+   "grund": "Überkauft, Analystenziele unter dem Kurs und freier Mittelzufluss deckte die Dividende zuletzt nicht."
   },
   {
    "s": "PHIA.AS",
    "h": 7,
-   "grund": "Kein frischer Auslöser seit den Zahlen Anfang November, übliche Bewegung von 3,8 % unter der Hürde."
-  },
-  {
-   "s": "MSI",
-   "h": 7,
-   "grund": "Übliche Sieben-Tage-Bewegung von 3,0 % deutlich unter der Hürde; für 30 Tage gewählt."
-  },
-  {
-   "s": "SAN.PA",
-   "h": 7,
-   "grund": "RSI 78 nach Sprung, DZ Bank stuft nach Erreichen des fairen Werts ab, Moody's-Ausblick wegen Insmed-Übernahme negativ."
-  },
-  {
-   "s": "EW",
-   "h": 7,
-   "grund": "Übliche Bewegung von 4,3 % kaum über der Hürde und ohne neuen Auslöser."
+   "grund": "Übliche Bewegung von 3,8 % unter der Hürde von gut 4 % und kein neuer Auslöser."
   },
   {
    "s": "LHA.DE",
    "h": 7,
    "grund": "Streikrisiko im Pilotentarifkonflikt und Stellenabbau wegen Verlusten."
+  },
+  {
+   "s": "HEN3.DE",
+   "h": 7,
+   "grund": "Übliche Bewegung von 3,2 % deutlich unter der Hürde, trotz Kurszielanhebung der Deutschen Bank zu träge."
+  },
+  {
+   "s": "EW",
+   "h": 7,
+   "grund": "Übliche Bewegung kaum über der Hürde und kein neuer Auslöser."
   },
   {
    "s": "TECH",
@@ -856,17 +848,17 @@
   {
    "s": "NA9.DE",
    "h": 30,
-   "grund": "Persistent hat die Mehrheit übernommen, Kurs seitwärts mit Abwärtstrend."
+   "grund": "Mehrheitsübernahme durch Persistent, Kurs seitwärts mit Abwärtstrend."
   },
   {
    "s": "QIA.DE",
    "h": 30,
-   "grund": "Übernahmeangebot deckelt das Potenzial bis zum Abschluss."
+   "grund": "Übernahmesituation deckelt das Kurspotenzial, in vier Wochen kaum bewegt."
   },
   {
    "s": "MTD",
    "h": 30,
-   "grund": "In vier Wochen kaum bewegt und fast 3 % unter dem 10-Tage-Hoch, kein neuer Auslöser."
+   "grund": "In vier Wochen kaum bewegt und ohne neuen Auslöser."
   },
   {
    "s": "PHIA.AS",
