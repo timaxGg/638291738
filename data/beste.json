@@ -1,32 +1,26 @@
 {
- "id": "b-2026-12-01-morgens",
+ "id": "b-2026-12-01-mittags",
  "datum": "2026-12-01",
- "slot": "morgens",
- "erstellt": "2026-12-01T07:18:12+01:00",
- "markt": "Nach dem schwachen November startet der Dezember freundlich: Wall Street schloss gestern mit Gewinnen (Nasdaq rund +1,5 %), Asien zog mit Chipwerten nach, und für DAX und Stoxx wird ein höherer Start erwartet. Im Blick stehen heute die Einkaufsmanagerindizes und die Inflation der Eurozone sowie das Treffen von Nvidia-Chef Huang mit US-Abgeordneten. Bremsend wirken die hohe US-Rendite von knapp 5 % und die am Markt fest eingepreiste Zinserhöhung der Fed am 9. Dezember; am Freitag folgt der US-Arbeitsmarktbericht.",
+ "slot": "mittags",
+ "erstellt": "2026-12-01T12:18:01.740Z",
+ "markt": "Europas Börsen bauen am Mittag ihre Gewinne aus: Der DAX liegt knapp 1 % im Plus, der Stoxx 600 rund 0,5 %, getragen von Banken- und Ölwerten, während Technologiewerte nach der Erholung pausieren. Die Inflation der Eurozone fiel im November mit 3,7 % niedriger aus als erwartet, und der Einkaufsmanagerindex der Industrie erreichte den höchsten Stand seit 54 Monaten; eine Zinserhöhung der EZB am 17. Dezember gilt dennoch als wahrscheinlich. Der Ölpreis steigt wegen neuer Angriffe in der Straße von Hormus, am Nachmittag folgen US-Daten und die Anhörung von Nvidia-Chef Huang im Kongress.",
  "marktQuellen": [
   {
-   "t": "Morning Bid: Santa rally coming to town?",
-   "u": "https://app.bigdata.com/documents/09007BD0B584B2EBB31B29B1795D0EF0?cnum=1",
-   "q": "Reuters / Yahoo News",
+   "t": "Bank and Oil Shares Lead European Bourses Higher",
+   "u": "https://app.bigdata.com/documents/A6026130F1B4B35569D9CA3544C13D9B?cnum=1",
+   "q": "MT Newswires",
    "d": "2026-12-01"
   },
   {
-   "t": "GLOBAL BRIEFING: Japanese unemployment steady at 2.4% in October",
-   "u": "https://app.bigdata.com/documents/0D1B817AF489AD36B96DE2A9D170FA4B?cnum=1",
-   "q": "Alliance News",
+   "t": "Europe gains momentum to open December",
+   "u": "https://app.bigdata.com/documents/1D013A7BBA05E8EA9E4163181F6CA427?cnum=1",
+   "q": "Easy Bourse / Zonebourse",
    "d": "2026-12-01"
   },
   {
-   "t": "EMEA Morning Briefing: Stock Futures Rise as AI Rebound Continues",
-   "u": "https://app.bigdata.com/documents/D595058D00DD0BD1FA185EF27FE95A0D?cnum=1",
+   "t": "European Midday Briefing: Shares Gain Amid Broad Market Optimism",
+   "u": "https://app.bigdata.com/documents/A8346797F4F2B4982EFC0A257314E3FA?cnum=1",
    "q": "Morningstar / Dow Jones",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "EUR/USD Price Forecast: Strengthens to near 1.0900",
-   "u": "https://app.bigdata.com/documents/3DE3106A09CC4CF5C381AA0B304B9090?cnum=1",
-   "q": "FXStreet",
    "d": "2026-12-01"
   }
  ],
@@ -35,7 +29,7 @@
    {
     "s": "APP",
     "einschaetzung": "Schwung stark, aber sehr schwankungsanfällig.",
-    "warum": "AppLovin hat in fünf Tagen gut 17 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
+    "warum": "AppLovin hat in fünf Tagen gut 18 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
     "ausblick": "Die übliche Drei-Tage-Bewegung von gut 9 % liegt weit über der Hürde von knapp 2 %, ein weiterer Anstieg ist also rechnerisch gut möglich, aber genauso ein heftiger Rücksetzer. Wahrscheinlich hängt die Richtung an der Tonlage auf der UBS-Konferenz und an der Stimmung bei KI- und Technologiewerten. Nach fast 80 % in vier Wochen ist Gewinnmitnahme jederzeit denkbar.",
     "szenarien": {
      "gut": "Positive Aussagen zum Werbegeschäft außerhalb von Spielen auf der UBS-Konferenz und eine anhaltende Erholung der Technologiewerte.",
@@ -186,24 +180,24 @@
    {
     "s": "HEI.DE",
     "einschaetzung": "Trend intakt, aber überkauft.",
-    "warum": "Heidelberg Materials liegt 22 % über dem Stand vor vier Wochen, hat in fünf Tagen knapp 6 % gewonnen und steht am 10-Tage-Hoch, RSI 74 nahe der Überhitzung. JPMorgan führt den Wert als Top-Pick der Baustoffbranche mit Kursziel 230 Euro und erwartet für 2027 steigende Preise. AlphaValue/Baader hat dagegen die Gewinnschätzungen gesenkt. Seit gestern gibt es nur Randmeldungen, etwa einen Test mit Pflanzenkohle-Zuschlag in Großbritannien; der DAX wird heute früh höher erwartet.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von 3,5 % übertrifft die Hürde von knapp 2 %, ein weiterer Anstieg ist damit rechnerisch erreichbar. Wegen des hohen RSI ist aber auch eine kurze Konsolidierung gut möglich. Rückenwind kann ein freundlicher Europastart geben.",
+    "warum": "Heidelberg Materials liegt knapp 18 % über dem Stand vor vier Wochen, hat in fünf Tagen knapp 5 % gewonnen und liegt gut 1 % unter dem 10-Tage-Hoch, RSI 68. JPMorgan führt den Wert als Top-Pick der Baustoffbranche mit Kursziel 230 Euro und erwartet für 2027 steigende Preise, AlphaValue/Baader hat dagegen die Gewinnschätzungen gesenkt. Neu seit heute früh: Der Einkaufsmanagerindex der Eurozone-Industrie stieg im November auf den höchsten Stand seit 54 Monaten, und der DAX legt am Mittag knapp 1 % zu. Firmenspezifische Neuigkeiten gibt es nicht.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von 3,5 % übertrifft die Hürde von knapp 2 %, ein weiterer Anstieg ist damit rechnerisch erreichbar. Die robusten Industriedaten passen zu einem zyklischen Wert wie Heidelberg Materials. Da der RSI etwas abgekühlt ist, ist die Überhitzungsgefahr geringer als am Morgen, eine kurze Pause bleibt aber möglich.",
     "szenarien": {
      "gut": "Der DAX setzt die Erholung fort und Anleger greifen weiter zu zyklischen Werten mit Analystenrückenwind.",
      "schlecht": "Schwache Einkaufsmanagerdaten aus der Eurozone oder Gewinnmitnahmen nach dem RSI über 70."
     },
     "treiber": [
      "JPMorgan-Top-Pick mit Kursziel 230 Euro",
-     "Erwartete Preiserhöhungen 2027",
-     "Freundlicher Europastart"
+     "Starker Einkaufsmanagerindex der Eurozone-Industrie",
+     "Freundlicher DAX"
     ],
     "risiken": [
-     "RSI 74, überkauft",
+     "RSI 68, nahe am überkauften Bereich",
      "Gesenkte Gewinnschätzungen bei AlphaValue/Baader",
-     "Konjunkturdaten aus Europa"
+     "Erwartete Zinserhöhung der EZB"
     ],
     "termine": [
-     "01.12.2026: Einkaufsmanagerindizes Industrie Eurozone und Deutschland"
+     "04.12.2026: US-Arbeitsmarktbericht"
     ],
     "zuversicht": "mittel",
     "quellen": [
@@ -220,15 +214,9 @@
       "d": "2026-11-24"
      },
      {
-      "t": "Heidelberg Materials trials biochar aggregate in UK ready-mixed concrete first",
-      "u": "https://app.bigdata.com/documents/A0A6EF786B4A87EA6509BE4DD1C2C83A?cnum=1",
-      "q": "Cemnet",
-      "d": "2026-11-30"
-     },
-     {
-      "t": "GLOBAL BRIEFING: Japanese unemployment steady at 2.4% in October",
-      "u": "https://app.bigdata.com/documents/0D1B817AF489AD36B96DE2A9D170FA4B?cnum=1",
-      "q": "Alliance News",
+      "t": "Bank and Oil Shares Lead European Bourses Higher",
+      "u": "https://app.bigdata.com/documents/A6026130F1B4B35569D9CA3544C13D9B?cnum=1",
+      "q": "MT Newswires",
       "d": "2026-12-01"
      }
     ]
@@ -236,14 +224,14 @@
    {
     "s": "DIS",
     "einschaetzung": "Trend intakt, aber kurzfristig heiß gelaufen.",
-    "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember, für den es laut Motley Fool bereits hohe Vorverkäufe gibt. Ein Finanzvorstand hat zuletzt nach Optionsausübung Aktien verkauft, das ist eher Routine.",
+    "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Neu seit heute früh: Daiwa hat das Kursziel von 133 auf 145 US-Dollar angehoben, und Disneyland hat sein Veranstaltungsprogramm für 2027 vorgestellt. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember.",
     "ausblick": "Die übliche Drei-Tage-Bewegung von 2,6 % liegt nur knapp über der Hürde von 1,9 %, ein weiterer Anstieg in dieser Größe ist möglich, aber kein Selbstläufer. Nach dem steilen Anstieg ist eine Verschnaufpause ähnlich wahrscheinlich wie eine Fortsetzung. Neue Firmenmeldungen sind vor dem Filmstart kaum zu erwarten.",
     "szenarien": {
      "gut": "Weitere Käufe aus dem Ausbruch über das Hoch seit 2022 und positive Vorverkaufsmeldungen zum Avengers-Film.",
      "schlecht": "Gewinnmitnahmen nach dem RSI über 70 oder eine schwächere Gesamtbörse."
     },
     "treiber": [
-     "Ausbruch auf Mehrjahreshoch",
+     "Kurszielanhebung durch Daiwa",
      "Höhere Dividende und Rückkäufe",
      "Vorfreude auf den Avengers-Start"
     ],
@@ -257,6 +245,12 @@
     ],
     "zuversicht": "niedrig",
     "quellen": [
+     {
+      "t": "Daiwa Securities Adjusts Price Target on Walt Disney to $145 From $133",
+      "u": "https://app.bigdata.com/documents/8EB459C25F3098B8371E09D7C707956A?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-12-01"
+     },
      {
       "t": "2 Dates for Disney Investors to Circle in December",
       "u": "https://app.bigdata.com/documents/C48A9B4E2312A8F0C31616093FA0D9CF?cnum=1",
@@ -274,12 +268,6 @@
       "u": "https://app.bigdata.com/documents/A4A4163A92C6363FF90B398A0A16E7D2?cnum=1",
       "q": "Eastmoney",
       "d": "2026-12-01"
-     },
-     {
-      "t": "Disney's $200 Million \"Hexed\" Is Missing Its Thanksgiving Box Office Targets",
-      "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
-      "q": "Yahoo Finance",
-      "d": "2026-11-28"
      }
     ]
    }
@@ -288,7 +276,7 @@
    {
     "s": "APP",
     "einschaetzung": "Chancen vorhanden, Risiko hoch.",
-    "warum": "AppLovin hat in fünf Tagen gut 17 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
+    "warum": "AppLovin hat in fünf Tagen gut 18 % und in vier Wochen fast 80 % zugelegt, liegt nur rund 1,5 % unter dem 10-Tage-Hoch, RSI 64, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Wedbush hat die Aktie gestern zu einem Top-Wert für 2027 erklärt (Kursziel 600 US-Dollar), die Aktie stieg am Montag um rund 4,6 %. Heute spricht das Management auf der UBS-Technologiekonferenz.",
     "ausblick": "Mit einer üblichen Sieben-Tage-Bewegung von knapp 14 % ist die Hürde von gut 4 % erreichbar, doch die Spanne nach unten ist ebenso groß. Auf Sicht von sieben Tagen fallen der Arbeitsmarktbericht am Freitag und die Fed-Sitzung kommende Woche hinein, beides kann Technologiewerte stark bewegen. Am wahrscheinlichsten ist ein unruhiger Seitwärts- bis Aufwärtsverlauf, abhängig von der Marktstimmung.",
     "szenarien": {
      "gut": "Die Technologie-Erholung hält an und die Fed-Erwartungen verschärfen sich nicht weiter.",
@@ -389,68 +377,113 @@
     ]
    },
    {
-    "s": "HEI.DE",
-    "einschaetzung": "Chancen überwiegen leicht, Rücksetzer möglich.",
-    "warum": "Heidelberg Materials liegt 22 % über dem Stand vor vier Wochen, hat in fünf Tagen knapp 6 % gewonnen und steht am 10-Tage-Hoch, RSI 74 nahe der Überhitzung. JPMorgan führt den Wert als Top-Pick der Baustoffbranche mit Kursziel 230 Euro und erwartet für 2027 steigende Preise. AlphaValue/Baader hat dagegen die Gewinnschätzungen gesenkt. Seit gestern gibt es nur Randmeldungen, etwa einen Test mit Pflanzenkohle-Zuschlag in Großbritannien; der DAX wird heute früh höher erwartet.",
-    "ausblick": "Mit einer üblichen Sieben-Tage-Bewegung von 5,4 % ist die Hürde von gut 4 % erreichbar. Analysten-Rückenwind und der intakte Trend sprechen für weitere Aufwärtschancen, der hohe RSI dagegen für eine zwischenzeitliche Pause. Die Fed-Sitzung kommende Woche kann zyklische Werte insgesamt bewegen.",
+    "s": "SAN.PA",
+    "einschaetzung": "Analysten-Rückenwind stark, aber überhitzt.",
+    "warum": "Sanofi liegt 22 % über dem Stand vor vier Wochen und gut 32 % über dem vor drei Monaten, hat in fünf Tagen knapp 6 % gewonnen und steht auf einem neuen 52-Wochen-Hoch, mit RSI 79 allerdings klar überhitzt. Auslöser ist die angekündigte Übernahme des US-Biotechunternehmens Insmed für rund 41 Mrd. US-Dollar, die die Abhängigkeit vom Bestseller Dupixent vor dessen Patentablauf verringern soll. Seitdem haben RBC (105 Euro), Deutsche Bank (115 Euro) und gestern Citi (Hochstufung auf Kaufen, 120 Euro) ihre Ziele angehoben. Die DZ Bank sieht dagegen den fairen Wert mit 102 Euro fast erreicht und stufte auf Halten ab.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von gut 5 % liegt über der Hürde von gut 4 %, ein ausreichender Anstieg ist also möglich. Der Schwung aus den Hochstufungen kann noch nachwirken, der RSI von 79 spricht aber für eine baldige Verschnaufpause. Am wahrscheinlichsten ist ein Verlauf auf hohem Niveau mit Schwankungen; das erkannte 52-Wochen-Hoch-Muster brachte im Rückblick keinen klaren Vorteil.",
     "szenarien": {
-     "gut": "Konjunkturdaten stabilisieren sich und weitere Analysten folgen JPMorgan.",
-     "schlecht": "Steigende Zinsen in den USA und Europa belasten Bau- und Zykluswerte."
+     "gut": "Weitere Analysten folgen Citi und Investoren schichten in europäische Pharmawerte um.",
+     "schlecht": "Gewinnmitnahmen nach der Überhitzung oder Sorgen um die Verschuldung durch die Übernahme."
     },
     "treiber": [
-     "JPMorgan-Top-Pick mit Kursziel 230 Euro",
-     "Erwartete Preiserhöhungen 2027",
-     "Freundlicher Europastart"
+     "Insmed-Übernahme als Antwort auf den Dupixent-Patentablauf",
+     "Hochstufung durch Citi, Kurszielanhebungen von RBC und Deutscher Bank",
+     "Neues 52-Wochen-Hoch"
     ],
     "risiken": [
-     "RSI 74, überkauft",
-     "Gesenkte Gewinnschätzungen bei AlphaValue/Baader",
-     "Konjunkturdaten aus Europa"
+     "RSI 79, klar überhitzt",
+     "DZ Bank sieht fairen Wert fast erreicht",
+     "Höhere Verschuldung, Moody's-Ausblick negativ"
     ],
     "termine": [
-     "01.12.2026: Einkaufsmanagerindizes Industrie Eurozone und Deutschland",
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank"
     ],
-    "zuversicht": "mittel",
+    "zuversicht": "niedrig",
     "quellen": [
      {
-      "t": "Heidelberg Materials JPMorgan Raises Target to 230 Euros",
-      "u": "https://app.bigdata.com/documents/EA13818696954E3BE109669CA365037B?cnum=2",
-      "q": "Adalytica.com",
-      "d": "2026-11-28"
-     },
-     {
-      "t": "Heidelberg Materials Aktie Prognose: JPMorgan hebt das Kursziel auf 230 Euro",
-      "u": "https://aktiencheck.de/artikel/heidelberg-materials-aktie-prognose-jpmorgan-hebt-das-kursziel-auf-230-euro-und",
-      "q": "aktiencheck.de",
-      "d": "2026-11-24"
-     },
-     {
-      "t": "Heidelberg Materials trials biochar aggregate in UK ready-mixed concrete first",
-      "u": "https://app.bigdata.com/documents/A0A6EF786B4A87EA6509BE4DD1C2C83A?cnum=1",
-      "q": "Cemnet",
+      "t": "Sanofi upgraded to Buy from Neutral at Citi",
+      "u": "https://app.bigdata.com/documents/CF9ACF36D704E1D49C73B7BFD0F7756E?cnum=1",
+      "q": "The Fly",
       "d": "2026-11-30"
      },
      {
-      "t": "GLOBAL BRIEFING: Japanese unemployment steady at 2.4% in October",
-      "u": "https://app.bigdata.com/documents/0D1B817AF489AD36B96DE2A9D170FA4B?cnum=1",
-      "q": "Alliance News",
-      "d": "2026-12-01"
+      "t": "Citi upgrades Sanofi as Insmed deal helps plug looming Dupixent patent cliff",
+      "u": "https://app.bigdata.com/documents/3191078034CE5873B8468B0380CE5DCF?cnum=2",
+      "q": "Yahoo Finance",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Deutsche Bank raises price target for Sanofi following major acquisition - reiterates Buy",
+      "u": "https://app.bigdata.com/documents/4217B58C026D3EABC0AAEB529DCA2139?cnum=1",
+      "q": "Finwire",
+      "d": "2026-11-27"
+     },
+     {
+      "t": "ANALYSE-FLASH: DZ Bank senkt Sanofi auf 'Halten' - Fairer Wert fast erreicht",
+      "u": "https://de.finance.yahoo.com/nachrichten/analyse-flash-dz-bank-senkt-122002782.html?.tsrc=rss",
+      "q": "Yahoo Finanzen",
+      "d": "2026-11-26"
+     }
+    ]
+   },
+   {
+    "s": "EW",
+    "einschaetzung": "Termin als Auslöser, Hürde knapp.",
+    "warum": "Edwards Lifesciences liegt 14 % über dem Stand vor vier Wochen und 17 % über dem vor drei Monaten, RSI 63 und 2 % unter dem 10-Tage-Hoch, in fünf Tagen plus 3 %. Das Unternehmen hat nach dem dritten Quartal seine Prognosen für das Herzklappen-Geschäft (TAVR) und für die Mitral- und Trikuspidal-Therapien angehoben. Piper Sandler hob das Kursziel gestern auf 120 US-Dollar und erwartet beim anstehenden Investorentag erste Ziele für 2027. RBC rechnet dafür mit 9 bis 11 % organischem Umsatzwachstum.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von 4,3 % liegt nur knapp über der Hürde von gut 4 %, ein ausreichender Anstieg braucht also einen Anstoß. Den kann der Investorentag liefern, wenn der Ausblick für 2027 über den Erwartungen liegt; ein vorsichtiger Ausblick kann aber ebenso enttäuschen. Ohne klare Überraschung ist ein ruhiger Seitwärtsverlauf wahrscheinlich.",
+    "szenarien": {
+     "gut": "Der Investorentag bringt einen Ausblick für 2027 über den Erwartungen und positive Signale zur Behandlung mittelschwerer Aortenstenose.",
+     "schlecht": "Ein vorsichtiger Ausblick oder Hinweise auf härteren Wettbewerb bei TAVR."
+    },
+    "treiber": [
+     "Investorentag mit erstem Ausblick auf 2027",
+     "Angehobene Prognosen nach dem dritten Quartal",
+     "Kurszielanhebung durch Piper Sandler"
+    ],
+    "risiken": [
+     "Übliche Bewegung nur knapp über der Hürde",
+     "Marktanteilsgewinne bei TAVR laufen aus",
+     "Ausblick könnte vorsichtig ausfallen"
+    ],
+    "termine": [
+     "Anfang Dezember 2026: Investorentag (genaues Datum in den Quellen nicht genannt)",
+     "04.12.2026: US-Arbeitsmarktbericht",
+     "09.12.2026: Zinsentscheid der US-Notenbank"
+    ],
+    "zuversicht": "niedrig",
+    "quellen": [
+     {
+      "t": "Edwards Lifesciences price target raised to $120 from $115 at Piper Sandler",
+      "u": "https://app.bigdata.com/documents/07E11DEC47CC69C9A004E1E94096D9A5?cnum=1",
+      "q": "The Fly",
+      "d": "2026-11-30"
+     },
+     {
+      "t": "Edwards Lifesciences growth expected to continue, says RBC Capital",
+      "u": "https://app.bigdata.com/documents/006E6690E28323194DCAFD6089F317F2?cnum=1",
+      "q": "The Fly",
+      "d": "2026-11-20"
+     },
+     {
+      "t": "Edwards Lifesciences Corporation (EW) Zacks Company Report",
+      "u": "https://app.bigdata.com/documents/5942EE4FE054A8565CC8D894722C7BBF?cnum=14",
+      "q": "Zacks",
+      "d": "2026-11-24"
      }
     ]
    },
    {
     "s": "DIS",
     "einschaetzung": "Chancen und Risiken etwa ausgeglichen.",
-    "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember, für den es laut Motley Fool bereits hohe Vorverkäufe gibt. Ein Finanzvorstand hat zuletzt nach Optionsausübung Aktien verkauft, das ist eher Routine.",
+    "warum": "Disney hat in fünf Tagen 9 % und in drei Monaten 20 % zugelegt und steht am 10-Tage-Hoch, mit RSI 73 nahe an der Überhitzung. Auslöser waren gute Quartalszahlen, eine um ein Drittel erhöhte Dividende und mehr Aktienrückkäufe. Neu seit heute früh: Daiwa hat das Kursziel von 133 auf 145 US-Dollar angehoben, und Disneyland hat sein Veranstaltungsprogramm für 2027 vorgestellt. Für Dezember richtet sich der Blick auf den Kinostart von „Avengers: Doomsday“ am 18. Dezember.",
     "ausblick": "Die übliche Sieben-Tage-Bewegung von 4 % liegt knapp unter der Hürde von gut 4 %, ein ausreichender Anstieg bräuchte also eine Fortsetzung des aktuellen Schwungs. Der Avengers-Start liegt erst nach dem Zeitraum, kann aber die Erwartungen vorher stützen. Am wahrscheinlichsten ist eine Seitwärtsphase auf hohem Niveau.",
     "szenarien": {
      "gut": "Starke Vorverkaufszahlen für Avengers und eine freundliche Gesamtbörse treiben den Kurs weiter.",
      "schlecht": "Die Fed-Sitzung belastet zinsempfindliche Konsumwerte und der überkaufte Kurs gibt nach."
     },
     "treiber": [
-     "Ausbruch auf Mehrjahreshoch",
+     "Kurszielanhebung durch Daiwa",
      "Höhere Dividende und Rückkäufe",
      "Vorfreude auf den Avengers-Start"
     ],
@@ -465,6 +498,12 @@
     ],
     "zuversicht": "niedrig",
     "quellen": [
+     {
+      "t": "Daiwa Securities Adjusts Price Target on Walt Disney to $145 From $133",
+      "u": "https://app.bigdata.com/documents/8EB459C25F3098B8371E09D7C707956A?cnum=1",
+      "q": "MT Newswires",
+      "d": "2026-12-01"
+     },
      {
       "t": "2 Dates for Disney Investors to Circle in December",
       "u": "https://app.bigdata.com/documents/C48A9B4E2312A8F0C31616093FA0D9CF?cnum=1",
@@ -482,56 +521,6 @@
       "u": "https://app.bigdata.com/documents/A4A4163A92C6363FF90B398A0A16E7D2?cnum=1",
       "q": "Eastmoney",
       "d": "2026-12-01"
-     },
-     {
-      "t": "Disney's $200 Million \"Hexed\" Is Missing Its Thanksgiving Box Office Targets",
-      "u": "https://app.bigdata.com/documents/45D6C6EAAB398FBAD4862775BEAF4965?cnum=1",
-      "q": "Yahoo Finance",
-      "d": "2026-11-28"
-     }
-    ]
-   },
-   {
-    "s": "FRE.DE",
-    "einschaetzung": "Solider Kandidat, Hürde knapp erreichbar.",
-    "warum": "Fresenius liegt knapp 20 % über dem Stand vor drei Monaten und rund 9 % über dem vor vier Wochen, RSI 66 und nur gut 1 % unter dem 10-Tage-Hoch. Goldman Sachs hat die Aktie am Freitag auf Kaufen hochgestuft und verweist auf die Berechenbarkeit des Biopharma-Geschäfts. JPMorgan bestätigte Kaufen mit Kursziel 60,40 Euro, UBS hält 65 Euro für erreichbar. Das dritte Quartal brachte mehr Umsatz und Gewinn als im Vorjahr.",
-    "ausblick": "Die übliche Sieben-Tage-Bewegung von 4,2 % liegt nur knapp über der Hürde von gut 4 %, ein ausreichender Anstieg braucht also überdurchschnittlichen Schwung. Die frischen Hochstufungen können dafür sorgen, ein großer Termin steht aber nicht an. Wahrscheinlich ist ein ruhiger Aufwärtstrend, der die Hürde nur knapp schafft oder knapp verfehlt.",
-    "szenarien": {
-     "gut": "Weitere Anleger folgen den Hochstufungen und defensive Gesundheitswerte bleiben gefragt.",
-     "schlecht": "Ein schwacher Gesamtmarkt oder Zinssorgen bremsen den ruhigen Aufwärtstrend."
-    },
-    "treiber": [
-     "Hochstufung durch Goldman Sachs",
-     "Kaufempfehlungen von JPMorgan und UBS",
-     "Wachstum im Biopharma-Geschäft"
-    ],
-    "risiken": [
-     "Übliche Bewegung nur knapp über der Hürde",
-     "Kein großer Termin im Zeitraum",
-     "Zinsumfeld"
-    ],
-    "termine": [
-     "09.12.2026: Zinsentscheid der US-Notenbank"
-    ],
-    "zuversicht": "niedrig",
-    "quellen": [
-     {
-      "t": "ANALYSE-FLASH: Goldman hebt Fresenius SE auf 'Buy' - Biopharma-Berechenbarkeit",
-      "u": "https://de.finance.yahoo.com/nachrichten/analyse-flash-goldman-hebt-fresenius-133041355.html",
-      "q": "Yahoo Finanzen / dpa-AFX",
-      "d": "2026-11-27"
-     },
-     {
-      "t": "Fresenius SE & Co. KGaA Gets a Buy from J.P. Morgan",
-      "u": "https://app.bigdata.com/documents/DB76847A14BE93CE8A7619F9B39F642A?cnum=1",
-      "q": "Business Insider",
-      "d": "2026-11-27"
-     },
-     {
-      "t": "WOCHENVORSCHAU: Termine bis 9. Dezember 2026",
-      "u": "https://de.finance.yahoo.com/nachrichten/wochenvorschau-termine-9-dezem-2026-050507782.html",
-      "q": "Yahoo Finanzen / dpa-AFX",
-      "d": "2026-11-26"
      }
     ]
    }
@@ -591,7 +580,7 @@
    {
     "s": "IBE.MC",
     "einschaetzung": "Ruhiger Aufwärtstrend, Hürde sehr hoch.",
-    "warum": "Iberdrola liegt gut 18 % über dem Stand vor drei Monaten und 6 % über dem vor vier Wochen, hat in fünf Tagen knapp 4 % gewonnen und steht am 10-Tage-Hoch, RSI 64. Nach der spanischen Wahl erwartet RBC Vorteile für Versorger, etwa längere Laufzeiten für Kernkraftwerke und schnelleren Netzausbau. Neu seit gestern Abend: Die Tochter Scottish Power hat einen Netzausbauplan über 10,4 Mrd. Pfund für 2028 bis 2033 eingereicht, und mit BP ist Spaniens größte Anlage für grünen Wasserstoff angelaufen. Die Deutsche Bank sieht das Kursziel bei 24,50 Euro.",
+    "warum": "Iberdrola liegt gut 18 % über dem Stand vor drei Monaten und 6 % über dem vor vier Wochen, hat in fünf Tagen 3 % gewonnen und steht am 10-Tage-Hoch, RSI 68. Nach der spanischen Wahl erwartet RBC Vorteile für Versorger, etwa längere Laufzeiten für Kernkraftwerke und schnelleren Netzausbau. Seit gestern Abend: Die Tochter Scottish Power hat einen Netzausbauplan über 10,4 Mrd. Pfund für 2028 bis 2033 eingereicht, und mit BP ist Spaniens größte Anlage für grünen Wasserstoff angelaufen. Die Deutsche Bank sieht das Kursziel bei 24,50 Euro.",
     "ausblick": "Für 30 Tage wären gut 17 % nötig, die übliche Bewegung liegt bei rund 5 %; die Hürde ist daher kaum realistisch. Der Trend ist dennoch stabil und durch Netzinvestitionen und politische Rückenwinde gestützt. Steigende Zinsen sind für Versorger der größte Gegenwind.",
     "szenarien": {
      "gut": "Die neue spanische Regierung setzt versorgerfreundliche Maßnahmen schnell um und die Zinsen steigen weniger als erwartet.",
@@ -610,7 +599,7 @@
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht",
      "09.12.2026: Zinsentscheid der US-Notenbank",
-     "Dezember 2026: erwartete Zinserhöhung der EZB"
+     "17.12.2026: Zinsentscheid der EZB (Erhöhung erwartet)"
     ],
     "zuversicht": "niedrig",
     "quellen": [
@@ -633,10 +622,10 @@
       "d": "2026-11-30"
      },
      {
-      "t": "Iberdrola and bp start operating the largest green hydrogen plant in Spain",
-      "u": "https://app.bigdata.com/documents/45D376EE9667A926251D20D2435D4136?cnum=1",
-      "q": "Iberdrola (PubT)",
-      "d": "2026-11-30"
+      "t": "European Midday Briefing: Shares Gain Amid Broad Market Optimism",
+      "u": "https://app.bigdata.com/documents/A8346797F4F2B4982EFC0A257314E3FA?cnum=1",
+      "q": "Morningstar / Dow Jones",
+      "d": "2026-12-01"
      }
     ]
    },
@@ -743,47 +732,48 @@
     ]
    },
    {
-    "s": "FRE.DE",
-    "einschaetzung": "Trend intakt, nötige Steigerung aber sehr hoch.",
-    "warum": "Fresenius liegt knapp 20 % über dem Stand vor drei Monaten und rund 9 % über dem vor vier Wochen, RSI 66 und nur gut 1 % unter dem 10-Tage-Hoch. Goldman Sachs hat die Aktie am Freitag auf Kaufen hochgestuft und verweist auf die Berechenbarkeit des Biopharma-Geschäfts. JPMorgan bestätigte Kaufen mit Kursziel 60,40 Euro, UBS hält 65 Euro für erreichbar. Das dritte Quartal brachte mehr Umsatz und Gewinn als im Vorjahr.",
-    "ausblick": "Für 30 Tage wären gut 17 % nötig, bei einer üblichen Bewegung von knapp 9 % ist das nur in einem sehr guten Verlauf erreichbar. Der Rückenwind aus Hochstufungen und dem Biopharma-Geschäft spricht für einen weiter steigenden Trend, aber eher langsam. Realistisch ist ein moderater Anstieg unter der Hürde.",
+    "s": "HNR1.DE",
+    "einschaetzung": "Solide, aber träge; Hürde sehr hoch.",
+    "warum": "Hannover Rück liegt gut 20 % über dem Stand vor drei Monaten, in vier Wochen aber nur gut 2 % und in fünf Tagen praktisch unverändert, RSI 58, knapp am 10-Tage-Hoch. Auf dem Investorentag am 25. November stellte der Rückversicherer für 2027 einen Gewinn von mindestens 2,9 Mrd. Euro in Aussicht und will den Gewinn im Zyklus 2027 bis 2029 weiter steigern; die Aktie gab an dem Tag trotzdem nach. JPMorgan hob das Kursziel zwar auf 275 Euro, bleibt aber bei Untergewichten und damit unter dem aktuellen Kurs. Belastend ist der anhaltende Preiskampf in der Rückversicherung.",
+    "ausblick": "Für 30 Tage wären gut 17 % nötig, die übliche Bewegung liegt bei rund 7 %; die Hürde ist kaum realistisch. Wahrscheinlich bewegt sich die Aktie ohne neuen Auslöser in einem ruhigen Band, gestützt von Dividendenerwartung und Gewinnzielen. Wichtig werden die Preise bei den Vertragserneuerungen zum Jahreswechsel.",
     "szenarien": {
-     "gut": "Weitere Hochstufungen und ein stabiler Markt tragen den Trend bis ins neue Jahr.",
-     "schlecht": "Rückschläge im Biosimilar-Geschäft oder ein schwacher Gesundheitssektor beenden den Anstieg."
+     "gut": "Die Vertragserneuerungen zum 1. Januar fallen besser aus als befürchtet und Versicherer bleiben gefragt.",
+     "schlecht": "Deutlich sinkende Rückversicherungspreise oder große Schadenereignisse."
     },
     "treiber": [
-     "Hochstufung durch Goldman Sachs",
-     "Kaufempfehlungen von JPMorgan und UBS",
-     "Wachstum im Biopharma-Geschäft"
+     "Gewinnziel 2027 von mindestens 2,9 Mrd. Euro",
+     "Hohe Eigenkapitalrendite im laufenden Zyklus",
+     "Defensiver Charakter bei unruhigen Märkten"
     ],
     "risiken": [
-     "Übliche Bewegung nur knapp über der Hürde",
-     "Kein großer Termin im Zeitraum",
-     "Zinsumfeld"
+     "Preiskampf in der Rückversicherung",
+     "JPMorgan-Kursziel unter dem Kurs",
+     "Nötige Steigerung weit über der üblichen Bewegung"
     ],
     "termine": [
-     "04.12.2026: US-Arbeitsmarktbericht",
-     "09.12.2026: Zinsentscheid der US-Notenbank"
+     "09.12.2026: Zinsentscheid der US-Notenbank",
+     "17.12.2026: Zinsentscheid der EZB",
+     "01.01.2027: Vertragserneuerungsrunde (Ergebnisse folgen später)"
     ],
     "zuversicht": "niedrig",
     "quellen": [
      {
-      "t": "ANALYSE-FLASH: Goldman hebt Fresenius SE auf 'Buy' - Biopharma-Berechenbarkeit",
-      "u": "https://de.finance.yahoo.com/nachrichten/analyse-flash-goldman-hebt-fresenius-133041355.html",
-      "q": "Yahoo Finanzen / dpa-AFX",
-      "d": "2026-11-27"
+      "t": "EQS-News: Hannover Rück erwartet für 2027 einen Konzerngewinn von mindestens 2,9 Mrd. EUR",
+      "u": "https://app.bigdata.com/documents/FA748D2827C2D859CAC19C38FE40DED0?cnum=5",
+      "q": "Central Charts / EQS",
+      "d": "2026-11-25"
      },
      {
-      "t": "Fresenius SE & Co. KGaA Gets a Buy from J.P. Morgan",
-      "u": "https://app.bigdata.com/documents/DB76847A14BE93CE8A7619F9B39F642A?cnum=1",
-      "q": "Business Insider",
-      "d": "2026-11-27"
+      "t": "ROUNDUP 2: Hannover Rück peilt weitere Rekordgewinne an - Aktie verliert",
+      "u": "https://de.finance.yahoo.com/nachrichten/roundup-2-hannover-r%C3%BCck-peilt-121248044.html?.tsrc=rss",
+      "q": "Yahoo Finanzen / dpa-AFX",
+      "d": "2026-11-25"
      },
      {
-      "t": "WOCHENVORSCHAU: Termine bis 9. Dezember 2026",
-      "u": "https://de.finance.yahoo.com/nachrichten/wochenvorschau-termine-9-dezem-2026-050507782.html",
-      "q": "Yahoo Finanzen / dpa-AFX",
-      "d": "2026-11-26"
+      "t": "ANALYSE-FLASH: JPMorgan hebt Ziel für Hannover Rück auf 275 Euro - 'Underweight'",
+      "u": "https://de.finance.yahoo.com/nachrichten/analyse-flash-jpmorgan-hebt-ziel-133013643.html?.tsrc=rss",
+      "q": "Yahoo Finanzen",
+      "d": "2026-11-27"
      }
     ]
    }
@@ -796,11 +786,6 @@
    "grund": "RSI 72 nach steilem Lauf, und das mittlere Analystenziel liegt deutlich unter dem Kurs."
   },
   {
-   "s": "LHA.DE",
-   "h": 3,
-   "grund": "Kaum Schwung in fünf Tagen, Pilotentarifkonflikt ohne Einigung mit Streikrisiko."
-  },
-  {
    "s": "U",
    "h": 3,
    "grund": "Starker Lauf vor allem auf Übernahmespekulation, das Doppelboden-Muster ist ein unsicheres Signal."
@@ -811,9 +796,14 @@
    "grund": "Drei Monate im Minus und Abkühlungsmuster nach Übertreibung, der Sprung wirkt ausgereizt."
   },
   {
-   "s": "PHIA.AS",
+   "s": "EW",
    "h": 3,
-   "grund": "Kein frischer Auslöser seit den Zahlen Anfang November."
+   "grund": "Investorentag mit offenem Ausgang, für drei Tage fehlt ein klarer Schwung."
+  },
+  {
+   "s": "STE",
+   "h": 3,
+   "grund": "Kaum Bewegung in fünf Tagen und kein frischer Auslöser."
   },
   {
    "s": "CLX",
@@ -821,24 +811,24 @@
    "grund": "Überkauft, Analystenziele unter dem Kurs und freier Mittelzufluss deckte die Dividende zuletzt nicht."
   },
   {
-   "s": "PHIA.AS",
+   "s": "IBE.MC",
    "h": 7,
-   "grund": "Übliche Bewegung von 3,8 % unter der Hürde von gut 4 % und kein neuer Auslöser."
-  },
-  {
-   "s": "LHA.DE",
-   "h": 7,
-   "grund": "Streikrisiko im Pilotentarifkonflikt und Stellenabbau wegen Verlusten."
+   "grund": "Übliche Bewegung von 2,5 % weit unter der Hürde von gut 4 %."
   },
   {
    "s": "HEN3.DE",
    "h": 7,
-   "grund": "Übliche Bewegung von 3,2 % deutlich unter der Hürde, trotz Kurszielanhebung der Deutschen Bank zu träge."
+   "grund": "Übliche Bewegung von 3,2 % deutlich unter der Hürde, trotz neuem 52-Wochen-Hoch zu träge."
   },
   {
-   "s": "EW",
+   "s": "MAR",
    "h": 7,
-   "grund": "Übliche Bewegung kaum über der Hürde und kein neuer Auslöser."
+   "grund": "Übliche Bewegung von 3,6 % unter der Hürde und kein Termin im Zeitraum."
+  },
+  {
+   "s": "VLTO",
+   "h": 7,
+   "grund": "Übliche Bewegung von 3,7 % unter der Hürde, keine neuen Meldungen."
   },
   {
    "s": "TECH",
@@ -861,9 +851,9 @@
    "grund": "In vier Wochen kaum bewegt und ohne neuen Auslöser."
   },
   {
-   "s": "PHIA.AS",
+   "s": "MUV2.DE",
    "h": 30,
-   "grund": "Nötige Steigerung von gut 17 % nach dem Lauf seit den Zahlen kaum plausibel."
+   "grund": "RBC und JPMorgan sehen die Aktie nur neutral, der Ausblick am 10. Dezember ist ein Risiko in beide Richtungen."
   }
  ]
 }
