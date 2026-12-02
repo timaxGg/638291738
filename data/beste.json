@@ -1,27 +1,27 @@
 {
- "id": "b-2026-12-02-morgens",
+ "id": "b-2026-12-02-mittags",
  "datum": "2026-12-02",
- "slot": "morgens",
- "erstellt": "2026-12-02T06:19:06.000Z",
- "markt": "Die Wall Street startete freundlich in den Dezember: Der S&P 500 stieg um 0,8 %, der Nasdaq um 1,3 %, getragen von einer Erholung der Chip- und KI-Werte, während die Rendite zehnjähriger US-Anleihen nach robusten Konjunkturdaten wieder über 5 % kletterte und eine Zinserhöhung der Fed am 9. Dezember erwartet wird. In Asien legten Japan und Südkorea heute früh kräftig zu, die US-Futures notieren kaum verändert; Brent-Öl liegt nach Angriffen auf Tanker nahe 95 US-Dollar. Über Nacht wurde der Tod von Warren Buffett bekannt, im Blick steht nun vor allem der US-Arbeitsmarktbericht am Freitag.",
+ "slot": "mittags",
+ "erstellt": "2026-12-02T13:17:35+01:00",
+ "markt": "Europas Börsen legen am Mittag moderat zu, der Stoxx 600 gewinnt rund 0,5 % und der DAX ebenso, gestützt von der nachlassenden Kerninflation im Euroraum; Banken, Nahrungsmittel- und Ölwerte führen, Technologiewerte hinken hinterher. In den USA deuten die Futures auf einen schwächeren Start hin, die Nasdaq-Futures liegen rund 1 % im Minus, weil die Erholung der KI-Werte nach der Anhörung von Nvidia-Chef Huang stockt und die Markterwartung einer größeren Zinserhöhung der Fed nächste Woche gestiegen ist. Brent-Öl steigt nach Angriffen auf Tanker auf gut 96 US-Dollar, im Blick bleibt der US-Arbeitsmarktbericht am Freitag.",
  "marktQuellen": [
   {
-   "t": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap",
-   "u": "https://app.bigdata.com/documents/28BF1B172EB1E27FC19076B057EEFB71?cnum=1",
-   "q": "SWI swissinfo.ch / Bloomberg",
-   "d": "2026-12-01"
+   "t": "Inflation Outlook Undergirds European Bourses Midday",
+   "u": "https://app.bigdata.com/documents/498217501110E2748862DE0A19FBE0AF?cnum=1",
+   "q": "MT Newswires",
+   "d": "2026-12-02"
   },
   {
-   "t": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
-   "u": "https://app.bigdata.com/documents/7F3E22D8B942C57CA9E147CACF64E9C5?cnum=3",
-   "q": "CNBC",
-   "d": "2026-12-01"
+   "t": "Nasdaq futures slip as AI rebound loses momentum",
+   "u": "https://app.bigdata.com/documents/3B8C6871198B18A1794FDEA7F2365233?cnum=1",
+   "q": "Reuters / Fidelity",
+   "d": "2026-12-02"
   },
   {
-   "t": "Investing legend Warren Buffett dead at 96",
-   "u": "https://app.bigdata.com/documents/50E953431B2E7724D6FA2D07D3F18FFB?cnum=1",
-   "q": "Alliance News",
-   "d": "2026-12-01"
+   "t": "US Futures Fall as Markets Assess Buffett's Reported Death, Nvidia Scrutiny and Rising AI Spending",
+   "u": "https://app.bigdata.com/documents/1E0DB8864F79F8C8DB94B1FF811FE6C8?cnum=1",
+   "q": "Yahoo! Finance",
+   "d": "2026-12-02"
   }
  ],
  "listen": {
@@ -29,8 +29,8 @@
    {
     "s": "APP",
     "einschaetzung": "Schwung stark, aber sehr schwankungsanfällig.",
-    "warum": "AppLovin hat in fünf Tagen gut 14 % und in vier Wochen knapp 87 % zugelegt, steht am 10-Tage-Hoch, RSI 68, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal mit rund 55 % Umsatzwachstum und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 550 US-Dollar aufgenommen, Needham bestätigte die Kaufempfehlung. Für das Dezemberquartal hat das Management allerdings ein langsameres Wachstum von etwa 43 bis 44 % angekündigt, und die Aktie liegt noch weit unter ihrem Rekordschluss vom Dezember 2025.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 9 % liegt weit über der Hürde von knapp 2 %, ein ausreichender Anstieg ist also rechnerisch gut möglich, ein heftiger Rücksetzer aber genauso. Der Schwung durch neue Analystenstimmen und die freundliche Stimmung bei Technologiewerten sprechen kurzfristig eher für die Käufer, nach fast 90 % in vier Wochen ist Gewinnmitnahme aber jederzeit denkbar. Viel hängt am US-Arbeitsmarktbericht am Freitag.",
+    "warum": "AppLovin hat in fünf Tagen gut 13 % und in vier Wochen gut 85 % zugelegt, steht am 10-Tage-Hoch, RSI 68, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal mit rund 55 % Umsatzwachstum und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 550 US-Dollar aufgenommen, Needham bestätigte die Kaufempfehlung. Für das Dezemberquartal hat das Management allerdings ein langsameres Wachstum von etwa 43 bis 44 % angekündigt, und die Aktie liegt noch weit unter ihrem Rekordschluss vom Dezember 2025.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 9 % liegt weit über der Hürde von knapp 2 %, ein ausreichender Anstieg ist also rechnerisch gut möglich, ein heftiger Rücksetzer aber genauso. Der Schwung durch neue Analystenstimmen und die freundliche Stimmung bei Technologiewerten sprechen kurzfristig eher für die Käufer, nach fast 90 % in vier Wochen ist Gewinnmitnahme aber jederzeit denkbar. Viel hängt am US-Arbeitsmarktbericht am Freitag. Heute Mittag notieren die Nasdaq-Futures rund 1 % im Minus, weil die Erholung der KI-Werte stockt; das kann den Start in die US-Sitzung belasten.",
     "szenarien": {
      "gut": "Die Erholung der Technologiewerte hält an und weitere Analysten folgen mit Kaufempfehlungen.",
      "schlecht": "Gewinnmitnahmen nach dem steilen Lauf oder ein Rückschlag bei Technologiewerten wegen steigender Zinsen."
@@ -74,14 +74,20 @@
       "u": "https://app.bigdata.com/documents/FA8281F9A586B20AADE6081AA2ABBBB3?cnum=1",
       "q": "Tikr",
       "d": "2026-12-01"
+     },
+     {
+      "t": "Nasdaq futures slip as AI rebound loses momentum",
+      "u": "https://app.bigdata.com/documents/3B8C6871198B18A1794FDEA7F2365233?cnum=1",
+      "q": "Reuters / Fidelity",
+      "d": "2026-12-02"
      }
     ]
    },
    {
     "s": "TTWO",
     "einschaetzung": "Starker Rückenwind, aber gute Nachrichten weitgehend eingepreist.",
-    "warum": "Take-Two hat in fünf Tagen 15 % und in vier Wochen gut 25 % zugelegt und steht am 10-Tage-Hoch, RSI 66. GTA VI kam am 19. November mit rund 3,8 Mrd. US-Dollar Umsatz am ersten Tag auf den Markt. Neu: JPMorgan zählt die Aktie zu seinen Favoriten für 2027 mit Kursziel 310 US-Dollar, zuvor hatte Oppenheimer auf 300 US-Dollar erhöht. Laut Tikr wird die Aktie mit etwa dem 22-Fachen der erwarteten Gewinne bewertet, deutlich unter dem Fünfjahresschnitt, hängt nun aber stark daran, wie lange GTA VI sich gut verkauft.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von knapp 5 % liegt deutlich über der Hürde von knapp 2 %. Der Schwung aus Kurszielanhebungen dürfte kurzfristig nachwirken, doch nach dem steilen Lauf ist eine Atempause ebenso denkbar. Neue harte Zahlen zum Spiel gibt es erst mit dem nächsten Quartalsbericht.",
+    "warum": "Take-Two hat in fünf Tagen knapp 17 % und in vier Wochen 27 % zugelegt und steht am 10-Tage-Hoch, RSI 66. GTA VI kam am 19. November mit rund 3,8 Mrd. US-Dollar Umsatz am ersten Tag auf den Markt. Neu: JPMorgan zählt die Aktie zu seinen Favoriten für 2027 mit Kursziel 310 US-Dollar, zuvor hatte Oppenheimer auf 300 US-Dollar erhöht. Laut Tikr wird die Aktie mit etwa dem 22-Fachen der erwarteten Gewinne bewertet, deutlich unter dem Fünfjahresschnitt, hängt nun aber stark daran, wie lange GTA VI sich gut verkauft.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von knapp 5 % liegt deutlich über der Hürde von knapp 2 %. Der Schwung aus Kurszielanhebungen dürfte kurzfristig nachwirken, doch nach dem steilen Lauf ist eine Atempause ebenso denkbar. Neue harte Zahlen zum Spiel gibt es erst mit dem nächsten Quartalsbericht. Die schwachen Nasdaq-Futures heute Mittag sind ein Gegenwind für den Handelsstart.",
     "szenarien": {
      "gut": "Weitere Analysten heben ihre Ziele an und neue Verkaufsdaten bestätigen den Rekordstart.",
      "schlecht": "Anleger nehmen nach dem Lauf Gewinne mit oder Hinweise auf nachlassende Spielerzahlen tauchen auf."
@@ -124,8 +130,8 @@
    {
     "s": "U",
     "einschaetzung": "Starkes Geschäft, aber Übernahmegerücht deckelt womöglich den Kurs.",
-    "warum": "Unity hat in fünf Tagen knapp 14 %, in vier Wochen fast 39 % und in drei Monaten rund 30 % zugelegt und steht auf einem neuen 52-Wochen-Hoch, RSI 66, Trend aufwärts. Grundlage ist das erste Quartal mit Gewinn nach US-Bilanzregeln seit dem Börsengang und das stark wachsende KI-Werbegeschäft Vector. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 72 US-Dollar aufgenommen. Gleichzeitig kursieren Berichte über Übernahmegespräche mit Silver Lake und dem saudischen Staatsfonds zu rund 55 US-Dollar je Aktie, also kaum über dem aktuellen Kurs; bestätigt ist davon nichts. Das 52-Wochen-Hoch-Muster ist nur ein schwaches Signal.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 6 % liegt deutlich über der Hürde von knapp 2 %, ein ausreichender Anstieg ist also möglich. Das neue Kursziel von 72 US-Dollar gibt Fantasie, der gerüchtete Übernahmepreis von rund 55 US-Dollar könnte aber wie ein Deckel wirken. Ohne neue Nachrichten ist eher ein schwankender Seitwärtsverlauf zu erwarten.",
+    "warum": "Unity hat in fünf Tagen gut 12 %, in vier Wochen gut 37 % und in drei Monaten gut 28 % zugelegt und steht auf einem neuen 52-Wochen-Hoch, RSI 66, Trend aufwärts. Grundlage ist das erste Quartal mit Gewinn nach US-Bilanzregeln seit dem Börsengang und das stark wachsende KI-Werbegeschäft Vector. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 72 US-Dollar aufgenommen. Gleichzeitig kursieren Berichte über Übernahmegespräche mit Silver Lake und dem saudischen Staatsfonds zu rund 55 US-Dollar je Aktie, also kaum über dem aktuellen Kurs; bestätigt ist davon nichts. Das 52-Wochen-Hoch-Muster ist nur ein schwaches Signal.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 6 % liegt deutlich über der Hürde von knapp 2 %, ein ausreichender Anstieg ist also möglich. Das neue Kursziel von 72 US-Dollar gibt Fantasie, der gerüchtete Übernahmepreis von rund 55 US-Dollar könnte aber wie ein Deckel wirken. Ohne neue Nachrichten ist eher ein schwankender Seitwärtsverlauf zu erwarten. Heute Mittag notieren die Nasdaq-Futures rund 1 % im Minus, weil die Erholung der KI-Werte stockt; das kann den Start in die US-Sitzung belasten.",
     "szenarien": {
      "gut": "Weitere Analysten folgen Susquehanna oder ein konkretes Übernahmeangebot liegt deutlich über dem bisher genannten Preis.",
      "schlecht": "Ein Übernahmepreis nahe 55 US-Dollar deckelt den Kurs oder Technologiewerte geraten erneut unter Druck."
@@ -162,14 +168,20 @@
       "u": "https://app.bigdata.com/documents/CF171B248C2E19B74F6D21042A3F1CFD?cnum=1",
       "q": "The Globe And Mail / ValuEngine",
       "d": "2026-12-01"
+     },
+     {
+      "t": "Nasdaq futures slip as AI rebound loses momentum",
+      "u": "https://app.bigdata.com/documents/3B8C6871198B18A1794FDEA7F2365233?cnum=1",
+      "q": "Reuters / Fidelity",
+      "d": "2026-12-02"
      }
     ]
    },
    {
     "s": "RIOT",
     "einschaetzung": "Kräftiger Schwung, aber stark an Bitcoin und Texas-Politik gebunden.",
-    "warum": "Riot Platforms hat in fünf Tagen gut 15 % und in vier Wochen knapp 67 % zugelegt, steht am 10-Tage-Hoch, RSI 63, Trend aufwärts, liegt über drei Monate aber noch knapp 10 % im Minus. Gestern stieg die Aktie rund 6 %, weil Bitcoin sich über 60.000 US-Dollar erholte. Riot setzt zunehmend auf Rechenzentren und hat laut Quartalsbericht 1.151 MW an KI-Kapazität langfristig vermietet, braucht den Bitcoin-Preis also weniger als reine Miner. Dagegen stehen die Rekordabflüsse aus Bitcoin-ETFs im November, steigende US-Zinsen und das angekündigte Moratorium für neue Rechenzentren in Texas.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von fast 10 % liegt weit über der Hürde von knapp 2 %, ein ausreichender Anstieg ist rechnerisch gut möglich. Die Richtung hängt aber vor allem am Bitcoin-Kurs, und dessen Erholung gilt wegen der Rekordabflüsse aus Bitcoin-ETFs im November als wackelig. Ein Fortsetzen des Laufs und ein scharfer Rückschlag sind in drei Tagen ähnlich wahrscheinlich.",
+    "warum": "Riot Platforms hat in fünf Tagen knapp 13 % und in vier Wochen gut 63 % zugelegt, steht am 10-Tage-Hoch, RSI 63, Trend aufwärts, liegt über drei Monate aber noch gut 11 % im Minus. Gestern stieg die Aktie rund 6 %, weil Bitcoin sich über 60.000 US-Dollar erholte. Riot setzt zunehmend auf Rechenzentren und hat laut Quartalsbericht 1.151 MW an KI-Kapazität langfristig vermietet, braucht den Bitcoin-Preis also weniger als reine Miner. Dagegen stehen die Rekordabflüsse aus Bitcoin-ETFs im November, steigende US-Zinsen und das angekündigte Moratorium für neue Rechenzentren in Texas.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von fast 10 % liegt weit über der Hürde von knapp 2 %, ein ausreichender Anstieg ist rechnerisch gut möglich. Die Richtung hängt aber vor allem am Bitcoin-Kurs, und dessen Erholung gilt wegen der Rekordabflüsse aus Bitcoin-ETFs im November als wackelig. Ein Fortsetzen des Laufs und ein scharfer Rückschlag sind in drei Tagen ähnlich wahrscheinlich. Vorbörslich gibt die Aktie heute knapp 3 % nach, Krypto- und Rechenzentrumswerte stehen mit der KI-Schwäche unter Druck.",
     "szenarien": {
      "gut": "Bitcoin hält sich über 60.000 US-Dollar und es kommen weitere Nachrichten zur Finanzierung der Rechenzentren.",
      "schlecht": "Bitcoin fällt zurück oder neue Signale für einen Genehmigungsstopp für Rechenzentren in Texas."
@@ -211,47 +223,46 @@
     ]
    },
    {
-    "s": "HEI.DE",
-    "einschaetzung": "Trend intakt, aber überkauft.",
-    "warum": "Heidelberg Materials liegt gut 17 % über dem Stand vor vier Wochen, hat in fünf Tagen gut 3 % gewonnen und liegt knapp 2 % unter dem 10-Tage-Hoch, RSI 67. JPMorgan führt den Wert als Top-Pick der Baustoffbranche mit Kursziel 230 Euro, Jefferies bleibt bei Kaufen. Rückenwind kam zuletzt von besseren Industriedaten aus der Eurozone und einem festeren DAX, der gestern rund 0,7 % zulegte. Firmenspezifische Neuigkeiten seit gestern gibt es keine.",
-    "ausblick": "Die übliche Drei-Tage-Bewegung von 3,5 % übertrifft die Hürde von knapp 2 %, ein ausreichender Anstieg ist damit rechnerisch erreichbar, aber kein Selbstläufer. Steigende Anleiherenditen und der höhere Ölpreis sind ein Gegenwind für zyklische Werte. Ohne neuen Auslöser ist ein leichter Aufwärtsdrift mit Pausen am wahrscheinlichsten.",
+    "s": "RBLX",
+    "einschaetzung": "Schwung vorhanden, aber Kurs schon über dem mittleren Analystenziel.",
+    "warum": "Roblox hat in fünf Tagen gut 11 %, in vier Wochen 34 % und in drei Monaten knapp 33 % zugelegt, steht am 10-Tage-Hoch, RSI 64, Trend aufwärts. Neuer Anstoß war am 30. November die Hochstufung durch D.A. Davidson auf Kaufen mit Kursziel 70 US-Dollar, begründet mit dem KI-Werkzeug Build, mit dem sich Spiele per Texteingabe erstellen lassen. Laut den zitierten Nutzerdaten hat der Start von GTA VI die Spielerzahlen kaum gedrückt. Dagegen steht, dass der Kurs bereits über dem mittleren Analystenziel von rund 51 US-Dollar liegt, Citi nur noch neutral ist und das Management für das vierte Quartal sinkende Buchungen erwartet.",
+    "ausblick": "Die übliche Drei-Tage-Bewegung von gut 8 % liegt weit über der Hürde von knapp 2 %, rechnerisch ist ein ausreichender Anstieg also gut möglich. Neue harte Zahlen gibt es erst mit dem Quartalsbericht, voraussichtlich Anfang Februar; bis dahin treiben Stimmung und Analystenstimmen den Kurs. Die schwachen Nasdaq-Futures heute und die Skepsis vieler Analysten machen einen Rücksetzer ebenso wahrscheinlich wie eine Fortsetzung.",
     "szenarien": {
-     "gut": "Der DAX setzt die Erholung fort und Anleger greifen weiter zu zyklischen Werten mit Analystenrückenwind.",
-     "schlecht": "Schwache Einkaufsmanagerdaten aus der Eurozone oder Gewinnmitnahmen nach dem RSI über 70."
+     "gut": "Weitere Analysten folgen D.A. Davidson und die Spielerdaten bleiben trotz GTA VI stabil.",
+     "schlecht": "Technologiewerte geben breit nach oder Daten deuten auf schwächere Ausgaben der Spieler im Weihnachtsquartal."
     },
     "treiber": [
-     "JPMorgan-Top-Pick mit Kursziel 230 Euro",
-     "Bessere Industriedaten aus der Eurozone",
-     "Freundlicher DAX"
+     "Hochstufung durch D.A. Davidson (Ziel 70 US-Dollar)",
+     "KI-Werkzeug Build als neue Wachstumsgeschichte",
+     "GTA VI bremst die Nutzung bisher kaum"
     ],
     "risiken": [
-     "RSI 67, nahe am überkauften Bereich",
-     "Steigende Anleiherenditen und Ölpreis",
-     "Erwartete Zinserhöhung der EZB"
+     "Kurs über dem mittleren Analystenziel",
+     "Sinkende Buchungen im vierten Quartal erwartet",
+     "Hohe Schwankung, Nasdaq-Futures heute schwach"
     ],
     "termine": [
-     "04.12.2026: US-Arbeitsmarktbericht",
-     "17.12.2026: Zinsentscheid der EZB"
+     "04.12.2026: US-Arbeitsmarktbericht"
     ],
-    "zuversicht": "mittel",
+    "zuversicht": "niedrig",
     "quellen": [
      {
-      "t": "Heidelberg Materials JPMorgan Raises Target to 230 Euros",
-      "u": "https://app.bigdata.com/documents/EA13818696954E3BE109669CA365037B?cnum=2",
-      "q": "Adalytica.com",
-      "d": "2026-11-28"
+      "t": "Roblox upgraded to Buy at DA Davidson on AI creation feature upside",
+      "u": "https://app.bigdata.com/documents/AA9E7CF8851FF5BA4AC2376613A0E8F7?cnum=1",
+      "q": "The Fly",
+      "d": "2026-11-30"
      },
      {
-      "t": "Heidelberg Materials Aktie Prognose: JPMorgan hebt das Kursziel auf 230 Euro",
-      "u": "https://aktiencheck.de/artikel/heidelberg-materials-aktie-prognose-jpmorgan-hebt-das-kursziel-auf-230-euro-und",
-      "q": "aktiencheck.de",
-      "d": "2026-11-24"
+      "t": "Roblox Is Up 43% in 3 Months and Now Trades Above Wall Street's $51 Average Target. Time to Take Profits?",
+      "u": "https://app.bigdata.com/documents/BCAFADA6B9F59EC3FDC1096EC9E0EE5A?cnum=1",
+      "q": "Yahoo! Finance / TIKR",
+      "d": "2026-12-02"
      },
      {
-      "t": "Overnight Europe and America · December 2",
-      "u": "https://app.bigdata.com/documents/0C977D7A34E208B931EA9DB0CBFA8CE6?cnum=1",
-      "q": "Eastmoney",
-      "d": "2026-12-01"
+      "t": "Citi Downgraded Roblox, and It's Not About Valuation. Its $55 Target Now Implies 5% Downside",
+      "u": "https://app.bigdata.com/documents/113498FF1B26FCBD08BE00B77D965EA1?cnum=1",
+      "q": "Yahoo! Finance / TIKR",
+      "d": "2026-12-02"
      }
     ]
    }
@@ -260,8 +271,8 @@
    {
     "s": "APP",
     "einschaetzung": "Schwung stark, aber sehr schwankungsanfällig.",
-    "warum": "AppLovin hat in fünf Tagen gut 14 % und in vier Wochen knapp 87 % zugelegt, steht am 10-Tage-Hoch, RSI 68, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal mit rund 55 % Umsatzwachstum und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 550 US-Dollar aufgenommen, Needham bestätigte die Kaufempfehlung. Für das Dezemberquartal hat das Management allerdings ein langsameres Wachstum von etwa 43 bis 44 % angekündigt, und die Aktie liegt noch weit unter ihrem Rekordschluss vom Dezember 2025.",
-    "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 14 % liegt deutlich über der Hürde von gut 4 %, die nötige Steigerung ist damit realistisch, aber keineswegs sicher. Über eine Woche wiegen Zinssorgen vor der Fed-Sitzung am 9. Dezember und mögliche Gewinnmitnahmen schwerer als über drei Tage. Am wahrscheinlichsten ist ein weiter stark schwankender Verlauf mit leichtem Vorteil für die Käufer, solange die Analystenstimmen positiv bleiben.",
+    "warum": "AppLovin hat in fünf Tagen gut 13 % und in vier Wochen gut 85 % zugelegt, steht am 10-Tage-Hoch, RSI 68, Trend aufwärts. Getragen wird der Lauf vom starken dritten Quartal mit rund 55 % Umsatzwachstum und der Hoffnung, dass die Werbeplattform auch außerhalb von Spielen wächst. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 550 US-Dollar aufgenommen, Needham bestätigte die Kaufempfehlung. Für das Dezemberquartal hat das Management allerdings ein langsameres Wachstum von etwa 43 bis 44 % angekündigt, und die Aktie liegt noch weit unter ihrem Rekordschluss vom Dezember 2025.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 14 % liegt deutlich über der Hürde von gut 4 %, die nötige Steigerung ist damit realistisch, aber keineswegs sicher. Über eine Woche wiegen Zinssorgen vor der Fed-Sitzung am 9. Dezember und mögliche Gewinnmitnahmen schwerer als über drei Tage. Am wahrscheinlichsten ist ein weiter stark schwankender Verlauf mit leichtem Vorteil für die Käufer, solange die Analystenstimmen positiv bleiben. Heute Mittag notieren die Nasdaq-Futures rund 1 % im Minus, weil die Erholung der KI-Werte stockt; das kann den Start in die US-Sitzung belasten.",
     "szenarien": {
      "gut": "Die Erholung der Technologiewerte hält an und weitere Analysten folgen mit Kaufempfehlungen.",
      "schlecht": "Gewinnmitnahmen nach dem steilen Lauf oder ein Rückschlag bei Technologiewerten wegen steigender Zinsen."
@@ -305,14 +316,20 @@
       "u": "https://app.bigdata.com/documents/FA8281F9A586B20AADE6081AA2ABBBB3?cnum=1",
       "q": "Tikr",
       "d": "2026-12-01"
+     },
+     {
+      "t": "Nasdaq futures slip as AI rebound loses momentum",
+      "u": "https://app.bigdata.com/documents/3B8C6871198B18A1794FDEA7F2365233?cnum=1",
+      "q": "Reuters / Fidelity",
+      "d": "2026-12-02"
      }
     ]
    },
    {
     "s": "U",
     "einschaetzung": "Starkes Geschäft, aber Übernahmegerücht deckelt womöglich den Kurs.",
-    "warum": "Unity hat in fünf Tagen knapp 14 %, in vier Wochen fast 39 % und in drei Monaten rund 30 % zugelegt und steht auf einem neuen 52-Wochen-Hoch, RSI 66, Trend aufwärts. Grundlage ist das erste Quartal mit Gewinn nach US-Bilanzregeln seit dem Börsengang und das stark wachsende KI-Werbegeschäft Vector. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 72 US-Dollar aufgenommen. Gleichzeitig kursieren Berichte über Übernahmegespräche mit Silver Lake und dem saudischen Staatsfonds zu rund 55 US-Dollar je Aktie, also kaum über dem aktuellen Kurs; bestätigt ist davon nichts. Das 52-Wochen-Hoch-Muster ist nur ein schwaches Signal.",
-    "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 10 % liegt deutlich über der Hürde von gut 4 %, rechnerisch ist die nötige Steigerung realistisch. Über eine Woche wächst aber auch die Chance auf Klarheit zu den Übernahmegesprächen, die in beide Richtungen wirken kann. Insgesamt ist der Ausgang offen, daher nur niedrige Zuversicht.",
+    "warum": "Unity hat in fünf Tagen gut 12 %, in vier Wochen gut 37 % und in drei Monaten gut 28 % zugelegt und steht auf einem neuen 52-Wochen-Hoch, RSI 66, Trend aufwärts. Grundlage ist das erste Quartal mit Gewinn nach US-Bilanzregeln seit dem Börsengang und das stark wachsende KI-Werbegeschäft Vector. Susquehanna hat die Bewertung gestern mit Kaufempfehlung und Kursziel 72 US-Dollar aufgenommen. Gleichzeitig kursieren Berichte über Übernahmegespräche mit Silver Lake und dem saudischen Staatsfonds zu rund 55 US-Dollar je Aktie, also kaum über dem aktuellen Kurs; bestätigt ist davon nichts. Das 52-Wochen-Hoch-Muster ist nur ein schwaches Signal.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 10 % liegt deutlich über der Hürde von gut 4 %, rechnerisch ist die nötige Steigerung realistisch. Über eine Woche wächst aber auch die Chance auf Klarheit zu den Übernahmegesprächen, die in beide Richtungen wirken kann. Insgesamt ist der Ausgang offen, daher nur niedrige Zuversicht. Heute Mittag notieren die Nasdaq-Futures rund 1 % im Minus, weil die Erholung der KI-Werte stockt; das kann den Start in die US-Sitzung belasten.",
     "szenarien": {
      "gut": "Weitere Analysten folgen Susquehanna oder ein konkretes Übernahmeangebot liegt deutlich über dem bisher genannten Preis.",
      "schlecht": "Ein Übernahmepreis nahe 55 US-Dollar deckelt den Kurs oder Technologiewerte geraten erneut unter Druck."
@@ -355,8 +372,8 @@
    {
     "s": "SAN.PA",
     "einschaetzung": "Analysten-Rückenwind stark, aber überhitzt.",
-    "warum": "Sanofi liegt knapp 25 % über dem Stand vor vier Wochen und knapp 33 % über dem vor drei Monaten, hat in fünf Tagen fast 18 % gewonnen und liegt knapp 1 % unter dem Hoch; mit RSI 78 ist der Wert klar überhitzt. Auslöser ist die angekündigte Übernahme von Insmed für rund 41 Mrd. US-Dollar, die die Abhängigkeit vom Bestseller Dupixent verringern soll. Nach Citi, RBC und Deutscher Bank hat gestern auch Wolfe Research auf Kaufen hochgestuft. Laut Bloomberg erwägt Sanofi, den Überbrückungskredit von 35 Mrd. US-Dollar ab dem ersten Quartal durch eine große Anleiheemission abzulösen; die DZ Bank sieht den fairen Wert mit 102 Euro fast erreicht.",
-    "ausblick": "Die übliche Sieben-Tage-Bewegung von gut 5 % liegt über der Hürde von gut 4 %, ein ausreichender Anstieg ist also möglich. Der Schwung aus den Hochstufungen kann noch nachwirken, nach fast 18 % in fünf Tagen und RSI 78 ist eine Verschnaufpause aber mindestens ebenso wahrscheinlich. Das erkannte Golden-Cross-Muster ist im Rückblick nur ein schwaches Signal.",
+    "warum": "Sanofi liegt knapp 20 % über dem Stand vor vier Wochen und gut 35 % über dem vor drei Monaten, steht am 10-Tage-Hoch und hat in fünf Tagen noch gut 2 % gewonnen; mit RSI 80 ist der Wert klar überhitzt. Auslöser ist die angekündigte Übernahme von Insmed für rund 41 Mrd. US-Dollar, die die Abhängigkeit vom Bestseller Dupixent verringern soll. Nach Citi, RBC und Deutscher Bank hat gestern auch Wolfe Research auf Kaufen hochgestuft. Laut Bloomberg erwägt Sanofi, den Überbrückungskredit von 35 Mrd. US-Dollar ab dem ersten Quartal durch eine große Anleiheemission abzulösen; die DZ Bank sieht den fairen Wert mit 102 Euro fast erreicht.",
+    "ausblick": "Die übliche Sieben-Tage-Bewegung von gut 5 % liegt über der Hürde von gut 4 %, ein ausreichender Anstieg ist also möglich. Der Schwung aus den Hochstufungen kann noch nachwirken, nach dem Kurssprung um die Übernahmemeldung und RSI 80 ist eine Verschnaufpause aber mindestens ebenso wahrscheinlich. Das erkannte Golden-Cross-Muster ist im Rückblick nur ein schwaches Signal.",
     "szenarien": {
      "gut": "Weitere Analysten folgen Citi und Investoren schichten in europäische Pharmawerte um.",
      "schlecht": "Gewinnmitnahmen nach der Überhitzung oder Sorgen um die Verschuldung durch die Übernahme."
@@ -367,7 +384,7 @@
      "Golden-Cross-Muster (schwaches Signal)"
     ],
     "risiken": [
-     "RSI 78, klar überhitzt",
+     "RSI 80, klar überhitzt",
      "DZ Bank sieht fairen Wert fast erreicht",
      "Hohe Schulden für die Übernahme, Moody's-Ausblick negativ"
     ],
@@ -406,7 +423,7 @@
    {
     "s": "DIS",
     "einschaetzung": "Trend intakt, aber kurzfristig heiß gelaufen.",
-    "warum": "Disney hat in fünf Tagen knapp 9 %, in vier Wochen knapp 16 % und in drei Monaten gut 24 % zugelegt und steht am 10-Tage-Hoch, mit RSI 75 an der Grenze zur Überhitzung. Auslöser waren gute Quartalszahlen, eine deutlich erhöhte Dividende und mehr Aktienrückkäufe; Daiwa hob das Kursziel auf 145 US-Dollar. Gestern erreichte die Aktie ein neues 52-Wochen-Hoch, als Disney begann, Hulu + Live TV in die Disney+-App zu integrieren. Kleinere Störung: Disneyland schloss gestern Abend wegen eines schweren Unwetters in Südkalifornien früher.",
+    "warum": "Disney hat in fünf Tagen knapp 10 %, in vier Wochen knapp 17 % und in drei Monaten gut 25 % zugelegt und steht am 10-Tage-Hoch, mit RSI 75 an der Grenze zur Überhitzung. Auslöser waren gute Quartalszahlen, eine deutlich erhöhte Dividende und mehr Aktienrückkäufe; Daiwa hob das Kursziel auf 145 US-Dollar. Gestern erreichte die Aktie ein neues 52-Wochen-Hoch, als Disney begann, Hulu + Live TV in die Disney+-App zu integrieren. Kleinere Störung: Disneyland schloss gestern Abend wegen eines schweren Unwetters in Südkalifornien früher.",
     "ausblick": "Die übliche Sieben-Tage-Bewegung von rund 4 % liegt knapp unter der Hürde von gut 4 %, die nötige Steigerung ist also nur mit zusätzlichem Rückenwind realistisch. Nach dem steilen Anstieg und RSI 75 ist eine Verschnaufpause ähnlich wahrscheinlich wie eine Fortsetzung. Den nächsten größeren Anstoß dürfte erst der Kinostart von 'Avengers: Doomsday' am 18. Dezember liefern, also nach dem Zeitraum.",
     "szenarien": {
      "gut": "Weitere Käufe aus dem Ausbruch über das Hoch seit 2022 und positive Vorverkaufsmeldungen zum Avengers-Film.",
@@ -549,7 +566,7 @@
    {
     "s": "IBE.MC",
     "einschaetzung": "Ruhiger Aufwärtstrend, Hürde sehr hoch.",
-    "warum": "Iberdrola liegt 18 % über dem Stand vor drei Monaten und gut 5 % über dem vor vier Wochen, hat in fünf Tagen 2,5 % gewonnen und steht am 10-Tage-Hoch, RSI 68. Nach der spanischen Wahl erwartet RBC Vorteile für Versorger, die Tochter Scottish Power hat einen Netzausbauplan über 10,4 Mrd. Pfund eingereicht. Neu: Iberdrola hat gestern eine grüne Hybridanleihe über 1 Mrd. Euro mit 5 % Kupon platziert, die Nachfrage lag laut Unternehmen bei rund dem 6,7-Fachen. Das zeigt guten Zugang zum Kapitalmarkt, der hohe Kupon aber auch das gestiegene Zinsniveau.",
+    "warum": "Iberdrola liegt knapp 18 % über dem Stand vor drei Monaten und knapp 4 % über dem vor vier Wochen, hat in fünf Tagen gut 3 % gewonnen und steht knapp unter dem 10-Tage-Hoch, RSI 65. Nach der spanischen Wahl erwartet RBC Vorteile für Versorger, die Tochter Scottish Power hat einen Netzausbauplan über 10,4 Mrd. Pfund eingereicht. Neu: Iberdrola hat gestern eine grüne Hybridanleihe über 1 Mrd. Euro mit 5 % Kupon platziert, die Nachfrage lag laut Unternehmen bei rund dem 6,7-Fachen. Das zeigt guten Zugang zum Kapitalmarkt, der hohe Kupon aber auch das gestiegene Zinsniveau.",
     "ausblick": "Für 30 Tage wären gut 17 % nötig, die übliche Bewegung liegt bei rund 5 %; die Hürde ist daher kaum realistisch. Der Trend ist dennoch stabil und durch Netzinvestitionen und politische Rückenwinde gestützt. Steigende Zinsen sind für Versorger der größte Gegenwind.",
     "szenarien": {
      "gut": "Die neue spanische Regierung setzt versorgerfreundliche Maßnahmen schnell um und die Zinsen steigen weniger als erwartet.",
@@ -701,48 +718,48 @@
     ]
    },
    {
-    "s": "DIS",
-    "einschaetzung": "Trend intakt, aber kurzfristig heiß gelaufen; Hürde sehr hoch.",
-    "warum": "Disney hat in fünf Tagen knapp 9 %, in vier Wochen knapp 16 % und in drei Monaten gut 24 % zugelegt und steht am 10-Tage-Hoch, mit RSI 75 an der Grenze zur Überhitzung. Auslöser waren gute Quartalszahlen, eine deutlich erhöhte Dividende und mehr Aktienrückkäufe; Daiwa hob das Kursziel auf 145 US-Dollar. Gestern erreichte die Aktie ein neues 52-Wochen-Hoch, als Disney begann, Hulu + Live TV in die Disney+-App zu integrieren. Kleinere Störung: Disneyland schloss gestern Abend wegen eines schweren Unwetters in Südkalifornien früher.",
-    "ausblick": "Für 30 Tage wären gut 17 % nötig, die übliche Bewegung liegt bei rund 8 %; die Hürde ist kaum realistisch. Im Zeitraum liegt aber der Kinostart von „Avengers: Doomsday“ am 18. Dezember, der bei starkem Start zusätzlichen Schwung bringen kann. Wegen RSI 75 ist zunächst eine Pause wahrscheinlich, der mittelfristige Trend ist intakt.",
+    "s": "AI.PA",
+    "einschaetzung": "Ruhiger, intakter Aufwärtstrend, aber nahe am Rekordhoch und nicht billig.",
+    "warum": "Air Liquide liegt knapp 15 % über dem Stand vor drei Monaten und gut 3 % über dem vor vier Wochen, hat in fünf Tagen 2,5 % gewonnen und steht am 10-Tage-Hoch, RSI 71. Seit den Zahlen für neun Monate Ende Oktober, bei denen der Konzern seine Margenziele für 2026 und 2027 bekräftigte, haben mehrere Häuser ihre Ziele erhöht: Deutsche Bank auf 212 Euro, Citi auf 209 Euro und Kepler Cheuvreux auf 223 Euro, jeweils mit Kaufempfehlung. Dazu kommen eine Investition von über 100 Mio. US-Dollar in eine neue Luftzerlegungsanlage in Wisconsin und der Abschluss eines Zukaufs im brasilianischen Gesundheitsgeschäft. Santander und JPMorgan sind dagegen nur neutral und sehen viel Positives bereits im Kurs.",
+    "ausblick": "Für 30 Tage wären gut 17 % nötig, die übliche Bewegung liegt bei knapp 5 %; die Hürde ist damit kaum realistisch. Am wahrscheinlichsten ist ein ruhiges Weiterlaufen des Trends mit kleinen Rücksetzern, zumal der Wert mit RSI 71 kurzfristig heiß gelaufen ist und das Rekordhoch vom November knapp darüber liegt. Steigende Zinsen sind für hoch bewertete Qualitätswerte ein Gegenwind.",
     "szenarien": {
-     "gut": "Starker Kinostart von Avengers und weiter steigende Streaming-Zahlen.",
-     "schlecht": "Gewinnmitnahmen nach der Überhitzung oder schwächere Konsumlaune durch höhere Zinsen."
+     "gut": "Weitere Kurszielanhebungen und ein Ausbruch über das Rekordhoch ziehen neue Käufer an.",
+     "schlecht": "Höhere Zinsen von Fed und EZB drücken auf die Bewertung defensiver Qualitätswerte."
     },
     "treiber": [
-     "Ausbau von Disney+ mit Live-TV und Partnerinhalten",
-     "Kurszielanhebung durch Daiwa",
-     "Höhere Dividende und Rückkäufe"
+     "Kurszielanhebungen (Deutsche Bank, Citi, Kepler)",
+     "Bestätigte Margenziele für 2026 und 2027",
+     "Nachfrage nach Gasen für Halbleiterfertigung"
     ],
     "risiken": [
-     "RSI 75, kurzfristig überkauft",
-     "Übliche Bewegung knapp unter der Hürde",
-     "Unwetter-Schließung in Disneyland, steigende Zinsen"
+     "Nötige Steigerung weit über der üblichen Bewegung",
+     "RSI 71, nahe am Rekordhoch",
+     "Steigende Zinsen"
     ],
     "termine": [
      "04.12.2026: US-Arbeitsmarktbericht",
-     "09.12.2026: Zinsentscheid der US-Notenbank (Erhöhung erwartet)",
-     "18.12.2026: Kinostart „Avengers: Doomsday“"
+     "09.12.2026: Zinsentscheid der US-Notenbank",
+     "17.12.2026: Zinsentscheid der EZB"
     ],
-    "zuversicht": "niedrig",
+    "zuversicht": "mittel",
     "quellen": [
      {
-      "t": "Disney Stock Hits 52-Week High: What's Driving The Rally?",
-      "u": "https://app.bigdata.com/documents/CA39E481C2A6066645A17E17EE227267?cnum=1",
-      "q": "Benzinga",
-      "d": "2026-12-01"
-     },
-     {
-      "t": "Daiwa Securities Adjusts Price Target on Walt Disney to $145 From $133",
-      "u": "https://app.bigdata.com/documents/8EB459C25F3098B8371E09D7C707956A?cnum=1",
-      "q": "MT Newswires",
-      "d": "2026-12-01"
-     },
-     {
-      "t": "2 Dates for Disney Investors to Circle in December",
-      "u": "https://app.bigdata.com/documents/C48A9B4E2312A8F0C31616093FA0D9CF?cnum=1",
-      "q": "The Globe And Mail / Motley Fool",
+      "t": "Air Liquide shares up 13% over three months, upgraded by Deutsche Bank",
+      "u": "https://app.bigdata.com/documents/54F544B9EA4FBCB0277E1C31C6062622?cnum=1",
+      "q": "Europe Says",
       "d": "2026-11-30"
+     },
+     {
+      "t": "Air Liquide Stock Gets Fair Value Bump After Mixed Analyst Calls",
+      "u": "https://app.bigdata.com/documents/76AB17C6CF2D4B186433A1A285D91625?cnum=1",
+      "q": "Yahoo! Finance / Simply Wall St",
+      "d": "2026-12-01"
+     },
+     {
+      "t": "GLOBAL BROKER RATINGS: Summit cuts Nvidia to 'hold', others stay 'buy'",
+      "u": "https://app.bigdata.com/documents/964BC91BAF8C4697FB3D5964BBBC868A?cnum=1",
+      "q": "Alliance News",
+      "d": "2026-11-19"
      }
     ]
    }
@@ -750,19 +767,9 @@
  },
  "aussortiert": [
   {
-   "s": "LHA.DE",
-   "h": 3,
-   "grund": "JPMorgan hat auf Untergewichten mit Ziel 6,50 Euro abgestuft, fünf Tage im Minus, der Tarifstreit mit den Piloten ist ungelöst."
-  },
-  {
    "s": "CLX",
    "h": 3,
-   "grund": "Gestern knapp 2,5 % im Minus, mittleres Analystenziel deutlich unter dem Kurs."
-  },
-  {
-   "s": "AD.AS",
-   "h": 3,
-   "grund": "Übliche Bewegung von 2,5 % kaum über der Hürde, Umsatzeinbußen nach dem Hackerangriff belasten das vierte Quartal."
+   "grund": "Gestern knapp 2,5 % im Minus und 2,5 % unter dem 10-Tage-Hoch, mittleres Analystenziel deutlich unter dem Kurs."
   },
   {
    "s": "EW",
@@ -770,9 +777,29 @@
    "grund": "Fünf Tage leicht im Minus und übliche Bewegung nur knapp über der Hürde."
   },
   {
-   "s": "PHIA.AS",
+   "s": "CHTR",
    "h": 3,
-   "grund": "Morgan Stanley hat auf Untergewichten mit Ziel 21 Euro abgestuft, übliche Bewegung kaum über der Hürde."
+   "grund": "Gestern gut 2 % im Minus und fast 5 % unter dem 10-Tage-Hoch, nach dem Erholungssprung fehlt ein frischer Anlass."
+  },
+  {
+   "s": "VOLV-B.ST",
+   "h": 3,
+   "grund": "Übliche Drei-Tage-Bewegung von gut 2 % kaum über der Hürde, Autowerte sind heute in Europa schwächster Sektor."
+  },
+  {
+   "s": "CMG",
+   "h": 3,
+   "grund": "RSI 69 nach starkem Monat, ohne neuen Auslöser kaum Vorteil gegenüber den gewählten Werten."
+  },
+  {
+   "s": "HEN3.DE",
+   "h": 7,
+   "grund": "Übliche Bewegung von gut 3 % deutlich unter der Hürde von gut 4 %."
+  },
+  {
+   "s": "MSI",
+   "h": 7,
+   "grund": "Übliche Bewegung von 3 % klar unter der Hürde, RSI 75."
   },
   {
    "s": "IBE.MC",
@@ -780,24 +807,14 @@
    "grund": "Übliche Bewegung von 2,5 % weit unter der Hürde von gut 4 %."
   },
   {
-   "s": "PHIA.AS",
+   "s": "EW",
    "h": 7,
-   "grund": "Abstufung durch Morgan Stanley und übliche Bewegung von 3,8 % unter der Hürde."
+   "grund": "Fünf Tage leicht im Minus, gut 2 % unter dem 10-Tage-Hoch, ohne neuen Anstoß."
   },
   {
-   "s": "LHA.DE",
+   "s": "TTWO",
    "h": 7,
-   "grund": "Abstufung durch JPMorgan, fünf Tage im Minus und offener Tarifkonflikt mit den Piloten."
-  },
-  {
-   "s": "HEN3.DE",
-   "h": 7,
-   "grund": "Übliche Bewegung von 3,2 % deutlich unter der Hürde."
-  },
-  {
-   "s": "MSI",
-   "h": 7,
-   "grund": "Übliche Bewegung von 3 % klar unter der Hürde, RSI 75."
+   "grund": "Nach knapp 17 % in fünf Tagen ist der Kurzfrist-Schwung für sieben Tage eher ausgereizt; im Drei-Tage-Fenster gewählt."
   },
   {
    "s": "TECH",
@@ -807,7 +824,7 @@
   {
    "s": "NA9.DE",
    "h": 30,
-   "grund": "Persistent hält gut 94 % nach der Übernahme, Kurs seitwärts ohne Potenzial."
+   "grund": "Persistent hält nach der Übernahme gut 94 %, Kurs seitwärts ohne Potenzial."
   },
   {
    "s": "QIA.DE",
@@ -815,14 +832,14 @@
    "grund": "In vier Wochen kaum bewegt, ohne neuen Auslöser bleibt die Hürde unerreichbar."
   },
   {
-   "s": "MTD",
+   "s": "HEN3.DE",
    "h": 30,
-   "grund": "In vier Wochen kaum bewegt, fünf Tage im Minus und ohne neuen Auslöser."
+   "grund": "Kurs nahe am Ziel der Deutschen Bank von 93 Euro, Bernstein (Halten) und JPMorgan (Untergewichten) sehen deutlich tiefere Werte."
   },
   {
-   "s": "BRK-B",
+   "s": "PHIA.AS",
    "h": 30,
-   "grund": "Warren Buffett ist gestern gestorben; die Aktie gab nachbörslich rund 1 % nach, die Reaktion der kommenden Tage ist schwer abzuschätzen."
+   "grund": "Abstufung durch Morgan Stanley auf Untergewichten, in vier Wochen leicht im Minus."
   }
  ]
 }
