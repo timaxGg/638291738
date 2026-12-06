@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-05-abends",
- "datum": "2026-12-05",
- "slot": "abends",
- "erstellt": "2026-12-05T17:40:41.928Z",
+ "id": "b-2026-12-06-morgens",
+ "datum": "2026-12-06",
+ "slot": "morgens",
+ "erstellt": "2026-12-06T05:40:41.067Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18,14 +18,14 @@
  "methode": {
   "text": "Aktien und ETFs gemischt (typ a = Aktie, e = ETF). Rangliste nach risikobereinigtem Kursanstieg (Anstieg geteilt durch normale Schwankung) plus Trend, abzüglich Überhitzung (RSI über 75). rechenRang 1 = beste Punktzahl.",
   "test": {
-   "d": "2026-12-05",
+   "d": "2026-12-06",
    "version": 1,
    "k": "[0.15000000000000002,0.26375,0.3968378704429121]",
-   "von": "2025-12-05",
+   "von": "2025-12-06",
    "werte": 234,
    "h": {
     "3": {
-     "tage": 248,
+     "tage": 247,
      "zielQuote": {
       "1": 20,
       "2": 9,
@@ -37,9 +37,9 @@
      "nachSteuer": 0.18,
      "ueberKosten": 49,
      "ueberZiel": 31,
-     "topAvg": 0.25,
+     "topAvg": 0.24,
      "alleAvg": -0.13,
-     "vorsprung": 0.38,
+     "vorsprung": 0.37,
      "besser": 54,
      "plus": 49
     },
@@ -53,12 +53,12 @@
       "10": 0,
       "0.5": 26
      },
-     "nachSteuer": 0.52,
+     "nachSteuer": 0.53,
      "ueberKosten": 49,
      "ueberZiel": 24,
-     "topAvg": 0.71,
-     "alleAvg": 0.05,
-     "vorsprung": 0.66,
+     "topAvg": 0.72,
+     "alleAvg": 0.08,
+     "vorsprung": 0.64,
      "besser": 52,
      "plus": 49
     },
@@ -72,13 +72,13 @@
       "10": 0,
       "0.5": 9
      },
-     "nachSteuer": 0.7,
+     "nachSteuer": 0.67,
      "ueberKosten": 44,
      "ueberZiel": 8,
-     "topAvg": 0.95,
+     "topAvg": 0.92,
      "alleAvg": 1.25,
-     "vorsprung": -0.3,
-     "besser": 35,
+     "vorsprung": -0.33,
+     "besser": 34,
      "plus": 44
     }
    }
@@ -177,7 +177,7 @@
       "name": "Doppelboden",
       "vorTagen": 2,
       "rueckblick": {
-       "n": 532,
+       "n": 533,
        "avg": -0.03,
        "plus": 49,
        "vorsprung": -0.27,
@@ -190,10 +190,10 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 2,
       "rueckblick": {
-       "n": 3286,
+       "n": 3292,
        "avg": 0.2,
-       "plus": 52,
-       "vorsprung": 0.02,
+       "plus": 53,
+       "vorsprung": 0.03,
        "t": 0.4
       },
       "urteil": "kein klarer Vorteil",
@@ -212,20 +212,20 @@
      "s20": 42.4345,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -764,7 +764,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -864,7 +864,7 @@
       "name": "Neues 52-Wochen-Hoch",
       "vorTagen": 4,
       "rueckblick": {
-       "n": 891,
+       "n": 894,
        "avg": -0.08,
        "plus": 49,
        "vorsprung": -0.18,
@@ -877,10 +877,10 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 4,
       "rueckblick": {
-       "n": 3286,
+       "n": 3292,
        "avg": 0.2,
-       "plus": 52,
-       "vorsprung": 0.02,
+       "plus": 53,
+       "vorsprung": 0.03,
        "t": 0.4
       },
       "urteil": "kein klarer Vorteil",
@@ -899,20 +899,20 @@
      "s20": 222.9842,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -1331,16 +1331,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "00:07",
-       294.995
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1.9,
     "rechenRang": 2
@@ -1444,20 +1439,20 @@
      "s20": 50.89175,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -1996,7 +1991,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -2104,20 +2099,20 @@
      "s20": 260.086,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -2536,7 +2531,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -2636,10 +2631,10 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 4,
       "rueckblick": {
-       "n": 3286,
+       "n": 3292,
        "avg": 0.2,
-       "plus": 52,
-       "vorsprung": 0.02,
+       "plus": 53,
+       "vorsprung": 0.03,
        "t": 0.4
       },
       "urteil": "kein klarer Vorteil",
@@ -2649,7 +2644,7 @@
       "name": "Neues 52-Wochen-Hoch",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 891,
+       "n": 894,
        "avg": -0.08,
        "plus": 49,
        "vorsprung": -0.18,
@@ -2671,20 +2666,20 @@
      "s20": 308.7975,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -3103,64 +3098,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "22:50",
-       383
-      ],
-      [
-       "23:05",
-       383
-      ],
-      [
-       "23:25",
-       381
-      ],
-      [
-       "23:40",
-       380
-      ],
-      [
-       "23:55",
-       378.75
-      ],
-      [
-       "00:10",
-       377
-      ],
-      [
-       "00:25",
-       376.55
-      ],
-      [
-       "00:40",
-       377.49
-      ],
-      [
-       "00:55",
-       377
-      ],
-      [
-       "01:10",
-       375.5
-      ],
-      [
-       "01:25",
-       377.14
-      ],
-      [
-       "01:40",
-       378
-      ],
-      [
-       "01:55",
-       379.3
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 5
@@ -3256,10 +3198,10 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 4,
       "rueckblick": {
-       "n": 3286,
+       "n": 3292,
        "avg": 0.2,
-       "plus": 52,
-       "vorsprung": 0.02,
+       "plus": 53,
+       "vorsprung": 0.03,
        "t": 0.4
       },
       "urteil": "kein klarer Vorteil",
@@ -3269,7 +3211,7 @@
       "name": "Neues 52-Wochen-Hoch",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 891,
+       "n": 894,
        "avg": -0.08,
        "plus": 49,
        "vorsprung": -0.18,
@@ -3291,20 +3233,20 @@
      "s20": 359.238,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -3723,56 +3665,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "22:50",
-       466.9999
-      ],
-      [
-       "23:15",
-       466.1
-      ],
-      [
-       "23:30",
-       466.5939
-      ],
-      [
-       "23:50",
-       466.1888
-      ],
-      [
-       "00:05",
-       464
-      ],
-      [
-       "00:20",
-       463.47
-      ],
-      [
-       "00:35",
-       464.5
-      ],
-      [
-       "00:55",
-       464
-      ],
-      [
-       "01:10",
-       464.2
-      ],
-      [
-       "01:40",
-       464
-      ],
-      [
-       "01:54",
-       464.5
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 6
@@ -3876,20 +3773,20 @@
      "s20": 324.73,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -4428,7 +4325,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -4536,20 +4433,20 @@
      "s20": 122.734,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -4968,24 +4865,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "23:50",
-       129.82
-      ],
-      [
-       "01:15",
-       129.8017
-      ],
-      [
-       "01:26",
-       129.83
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1,
     "rechenRang": 8
@@ -5081,10 +4965,10 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 3,
       "rueckblick": {
-       "n": 3286,
+       "n": 3292,
        "avg": 0.2,
-       "plus": 52,
-       "vorsprung": 0.02,
+       "plus": 53,
+       "vorsprung": 0.03,
        "t": 0.4
       },
       "urteil": "kein klarer Vorteil",
@@ -5094,7 +4978,7 @@
       "name": "Doppelboden",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 532,
+       "n": 533,
        "avg": -0.03,
        "plus": 49,
        "vorsprung": -0.27,
@@ -5116,20 +5000,20 @@
      "s20": 640.6615,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -5548,7 +5432,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -5648,10 +5532,10 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 4,
       "rueckblick": {
-       "n": 3286,
+       "n": 3292,
        "avg": 0.2,
-       "plus": 52,
-       "vorsprung": 0.02,
+       "plus": 53,
+       "vorsprung": 0.03,
        "t": 0.4
       },
       "urteil": "kein klarer Vorteil",
@@ -5661,7 +5545,7 @@
       "name": "Doppelboden",
       "vorTagen": 2,
       "rueckblick": {
-       "n": 532,
+       "n": 533,
        "avg": -0.03,
        "plus": 49,
        "vorsprung": -0.27,
@@ -5683,20 +5567,20 @@
      "s20": 81.796,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -6235,7 +6119,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -6337,7 +6221,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 2,
       "rueckblick": {
-       "n": 3267,
+       "n": 3268,
        "avg": 0.36,
        "plus": 53,
        "vorsprung": -0.12,
@@ -6372,13 +6256,13 @@
      "s20": 87.515,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -6919,7 +6803,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -7032,7 +6916,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 4,
       "rueckblick": {
-       "n": 3267,
+       "n": 3268,
        "avg": 0.36,
        "plus": 53,
        "vorsprung": -0.12,
@@ -7054,20 +6938,20 @@
      "s20": 222.9842,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -7486,16 +7370,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "00:07",
-       294.995
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1.9,
     "rechenRang": 2
@@ -7599,20 +7478,20 @@
      "s20": 260.086,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -8031,7 +7910,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -8139,20 +8018,20 @@
      "s20": 122.734,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -8571,24 +8450,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "23:50",
-       129.82
-      ],
-      [
-       "01:15",
-       129.8017
-      ],
-      [
-       "01:26",
-       129.83
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1,
     "rechenRang": 4
@@ -8697,7 +8563,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 3267,
+       "n": 3268,
        "avg": 0.36,
        "plus": 53,
        "vorsprung": -0.12,
@@ -8719,20 +8585,20 @@
      "s20": 23.1455,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -9271,7 +9137,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -9393,20 +9259,20 @@
      "s20": 91.824,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -9945,7 +9811,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -10045,7 +9911,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 4,
       "rueckblick": {
-       "n": 3267,
+       "n": 3268,
        "avg": 0.36,
        "plus": 53,
        "vorsprung": -0.12,
@@ -10080,20 +9946,20 @@
      "s20": 9965.35,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -10632,7 +10498,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -10758,7 +10624,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 3,
       "rueckblick": {
-       "n": 3267,
+       "n": 3268,
        "avg": 0.36,
        "plus": 53,
        "vorsprung": -0.12,
@@ -10780,20 +10646,20 @@
      "s20": 110.729,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -11272,7 +11138,7 @@
      "fenster": {
       "t": "15:40",
       "bis": "15:55",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796654400000
      },
@@ -11380,20 +11246,20 @@
      "s20": 536.256,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -11812,7 +11678,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -11912,7 +11778,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 3267,
+       "n": 3268,
        "avg": 0.36,
        "plus": 53,
        "vorsprung": -0.12,
@@ -11934,13 +11800,13 @@
      "s20": 108.0025,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -12361,7 +12227,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -12463,7 +12329,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 3,
       "rueckblick": {
-       "n": 3153,
+       "n": 3154,
        "avg": 2.07,
        "plus": 56,
        "vorsprung": -0.05,
@@ -12485,13 +12351,13 @@
      "s20": 78.7525,
      "stat": {
       "3": {
-       "n": 6207,
+       "n": 6186,
        "avg": -0.12,
        "plus": 47
       },
       "7": {
-       "n": 6119,
-       "avg": 0.07,
+       "n": 6107,
+       "avg": 0.08,
        "plus": 50
       }
      },
@@ -12499,7 +12365,7 @@
      "fenster": {
       "t": "09:30",
       "bis": "10:00",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796632200000
      },
@@ -12599,11 +12465,11 @@
       "name": "Neues 52-Wochen-Hoch",
       "vorTagen": 0,
       "rueckblick": {
-       "n": 826,
-       "avg": 1.94,
+       "n": 830,
+       "avg": 1.92,
        "plus": 51,
-       "vorsprung": 0.88,
-       "t": 1.7
+       "vorsprung": 0.85,
+       "t": 1.6
       },
       "urteil": "kein klarer Vorteil",
       "hinweis": "nur mit Vorsicht verwenden"
@@ -12612,7 +12478,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 0,
       "rueckblick": {
-       "n": 3153,
+       "n": 3154,
        "avg": 2.07,
        "plus": 56,
        "vorsprung": -0.05,
@@ -12634,13 +12500,13 @@
      "s20": 118.535,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -12650,431 +12516,422 @@
       "b": [
        {
         "t": "15:30",
-        "avg": 0.16,
+        "avg": 0.17,
         "tief": 32
        },
        {
         "t": "15:35",
-        "avg": 0.18,
+        "avg": 0.19,
         "tief": 0
        },
        {
         "t": "15:40",
-        "avg": 0.2,
+        "avg": 0.21,
         "tief": 3
        },
        {
         "t": "15:45",
-        "avg": 0.19,
+        "avg": 0.2,
         "tief": 5
        },
        {
         "t": "15:50",
-        "avg": 0.21,
+        "avg": 0.22,
         "tief": 5
        },
        {
         "t": "15:55",
-        "avg": 0.14,
+        "avg": 0.15,
         "tief": 0
        },
        {
         "t": "16:00",
-        "avg": 0.16,
-        "tief": 2
-       },
-       {
-        "t": "16:05",
         "avg": 0.17,
         "tief": 2
        },
        {
-        "t": "16:10",
-        "avg": 0.2,
-        "tief": 5
-       },
-       {
-        "t": "16:15",
-        "avg": 0.21,
-        "tief": 0
-       },
-       {
-        "t": "16:20",
-        "avg": 0.19,
-        "tief": 2
-       },
-       {
-        "t": "16:25",
-        "avg": 0.19,
-        "tief": 0
-       },
-       {
-        "t": "16:30",
-        "avg": 0.2,
-        "tief": 2
-       },
-       {
-        "t": "16:35",
-        "avg": 0.22,
-        "tief": 2
-       },
-       {
-        "t": "16:40",
+        "t": "16:05",
         "avg": 0.18,
         "tief": 2
        },
        {
-        "t": "16:45",
-        "avg": 0.21,
-        "tief": 0
-       },
-       {
-        "t": "16:50",
+        "t": "16:10",
         "avg": 0.21,
         "tief": 5
        },
        {
-        "t": "16:55",
-        "avg": 0.21,
-        "tief": 3
+        "t": "16:15",
+        "avg": 0.22,
+        "tief": 0
        },
        {
-        "t": "17:00",
+        "t": "16:20",
+        "avg": 0.2,
+        "tief": 2
+       },
+       {
+        "t": "16:25",
         "avg": 0.2,
         "tief": 0
        },
        {
-        "t": "17:05",
+        "t": "16:30",
+        "avg": 0.21,
+        "tief": 2
+       },
+       {
+        "t": "16:35",
         "avg": 0.23,
+        "tief": 2
+       },
+       {
+        "t": "16:40",
+        "avg": 0.19,
+        "tief": 2
+       },
+       {
+        "t": "16:45",
+        "avg": 0.22,
+        "tief": 0
+       },
+       {
+        "t": "16:50",
+        "avg": 0.22,
+        "tief": 5
+       },
+       {
+        "t": "16:55",
+        "avg": 0.22,
+        "tief": 3
+       },
+       {
+        "t": "17:00",
+        "avg": 0.21,
+        "tief": 0
+       },
+       {
+        "t": "17:05",
+        "avg": 0.24,
         "tief": 2
        },
        {
         "t": "17:10",
-        "avg": 0.23,
+        "avg": 0.24,
         "tief": 0
        },
        {
         "t": "17:15",
-        "avg": 0.26,
+        "avg": 0.27,
         "tief": 0
        },
        {
         "t": "17:20",
-        "avg": 0.25,
-        "tief": 0
-       },
-       {
-        "t": "17:25",
-        "avg": 0.28,
-        "tief": 0
-       },
-       {
-        "t": "17:30",
         "avg": 0.26,
         "tief": 0
        },
        {
+        "t": "17:25",
+        "avg": 0.29,
+        "tief": 0
+       },
+       {
+        "t": "17:30",
+        "avg": 0.27,
+        "tief": 0
+       },
+       {
         "t": "17:35",
-        "avg": 0.28,
+        "avg": 0.29,
         "tief": 0
        },
        {
         "t": "17:40",
-        "avg": 0.29,
+        "avg": 0.3,
         "tief": 0
        },
        {
         "t": "17:45",
-        "avg": 0.29,
+        "avg": 0.3,
         "tief": 0
        },
        {
         "t": "17:50",
-        "avg": 0.29,
+        "avg": 0.3,
         "tief": 0
        },
        {
         "t": "17:55",
-        "avg": 0.31,
+        "avg": 0.32,
         "tief": 0
        },
        {
         "t": "18:00",
-        "avg": 0.3,
+        "avg": 0.31,
         "tief": 2
        },
        {
         "t": "18:05",
-        "avg": 0.33,
+        "avg": 0.34,
         "tief": 0
        },
        {
         "t": "18:10",
-        "avg": 0.32,
-        "tief": 0
-       },
-       {
-        "t": "18:15",
-        "avg": 0.34,
-        "tief": 0
-       },
-       {
-        "t": "18:20",
-        "avg": 0.34,
-        "tief": 0
-       },
-       {
-        "t": "18:25",
-        "avg": 0.36,
-        "tief": 0
-       },
-       {
-        "t": "18:30",
-        "avg": 0.37,
-        "tief": 2
-       },
-       {
-        "t": "18:35",
-        "avg": 0.35,
-        "tief": 0
-       },
-       {
-        "t": "18:40",
-        "avg": 0.34,
-        "tief": 0
-       },
-       {
-        "t": "18:45",
-        "avg": 0.31,
-        "tief": 0
-       },
-       {
-        "t": "18:50",
-        "avg": 0.35,
-        "tief": 0
-       },
-       {
-        "t": "18:55",
-        "avg": 0.36,
-        "tief": 0
-       },
-       {
-        "t": "19:00",
-        "avg": 0.35,
-        "tief": 0
-       },
-       {
-        "t": "19:05",
-        "avg": 0.36,
-        "tief": 0
-       },
-       {
-        "t": "19:10",
-        "avg": 0.37,
-        "tief": 0
-       },
-       {
-        "t": "19:15",
-        "avg": 0.38,
-        "tief": 0
-       },
-       {
-        "t": "19:20",
-        "avg": 0.35,
-        "tief": 0
-       },
-       {
-        "t": "19:25",
-        "avg": 0.37,
-        "tief": 0
-       },
-       {
-        "t": "19:30",
-        "avg": 0.37,
-        "tief": 0
-       },
-       {
-        "t": "19:35",
-        "avg": 0.37,
-        "tief": 0
-       },
-       {
-        "t": "19:40",
-        "avg": 0.38,
-        "tief": 0
-       },
-       {
-        "t": "19:45",
-        "avg": 0.38,
-        "tief": 0
-       },
-       {
-        "t": "19:50",
-        "avg": 0.38,
-        "tief": 0
-       },
-       {
-        "t": "19:55",
-        "avg": 0.38,
-        "tief": 2
-       },
-       {
-        "t": "20:00",
-        "avg": 0.37,
-        "tief": 0
-       },
-       {
-        "t": "20:05",
-        "avg": 0.38,
-        "tief": 0
-       },
-       {
-        "t": "20:10",
-        "avg": 0.39,
-        "tief": 0
-       },
-       {
-        "t": "20:15",
-        "avg": 0.4,
-        "tief": 0
-       },
-       {
-        "t": "20:20",
-        "avg": 0.38,
-        "tief": 0
-       },
-       {
-        "t": "20:25",
-        "avg": 0.39,
-        "tief": 0
-       },
-       {
-        "t": "20:30",
-        "avg": 0.38,
-        "tief": 0
-       },
-       {
-        "t": "20:35",
-        "avg": 0.37,
-        "tief": 0
-       },
-       {
-        "t": "20:40",
-        "avg": 0.37,
-        "tief": 2
-       },
-       {
-        "t": "20:45",
-        "avg": 0.38,
-        "tief": 3
-       },
-       {
-        "t": "20:50",
-        "avg": 0.36,
-        "tief": 2
-       },
-       {
-        "t": "20:55",
-        "avg": 0.36,
-        "tief": 0
-       },
-       {
-        "t": "21:00",
-        "avg": 0.31,
-        "tief": 2
-       },
-       {
-        "t": "21:05",
-        "avg": 0.32,
-        "tief": 0
-       },
-       {
-        "t": "21:10",
         "avg": 0.33,
         "tief": 0
        },
        {
-        "t": "21:15",
-        "avg": 0.34,
-        "tief": 0
-       },
-       {
-        "t": "21:20",
-        "avg": 0.34,
-        "tief": 2
-       },
-       {
-        "t": "21:25",
-        "avg": 0.34,
-        "tief": 2
-       },
-       {
-        "t": "21:30",
-        "avg": 0.34,
-        "tief": 2
-       },
-       {
-        "t": "21:35",
+        "t": "18:15",
         "avg": 0.35,
         "tief": 0
        },
        {
-        "t": "21:40",
+        "t": "18:20",
+        "avg": 0.35,
+        "tief": 0
+       },
+       {
+        "t": "18:25",
+        "avg": 0.37,
+        "tief": 0
+       },
+       {
+        "t": "18:30",
+        "avg": 0.38,
+        "tief": 2
+       },
+       {
+        "t": "18:35",
+        "avg": 0.36,
+        "tief": 0
+       },
+       {
+        "t": "18:40",
+        "avg": 0.35,
+        "tief": 0
+       },
+       {
+        "t": "18:45",
+        "avg": 0.32,
+        "tief": 0
+       },
+       {
+        "t": "18:50",
+        "avg": 0.36,
+        "tief": 0
+       },
+       {
+        "t": "18:55",
+        "avg": 0.37,
+        "tief": 0
+       },
+       {
+        "t": "19:00",
+        "avg": 0.36,
+        "tief": 0
+       },
+       {
+        "t": "19:05",
+        "avg": 0.37,
+        "tief": 0
+       },
+       {
+        "t": "19:10",
+        "avg": 0.38,
+        "tief": 0
+       },
+       {
+        "t": "19:15",
+        "avg": 0.39,
+        "tief": 0
+       },
+       {
+        "t": "19:20",
+        "avg": 0.36,
+        "tief": 0
+       },
+       {
+        "t": "19:25",
+        "avg": 0.38,
+        "tief": 0
+       },
+       {
+        "t": "19:30",
+        "avg": 0.38,
+        "tief": 0
+       },
+       {
+        "t": "19:35",
+        "avg": 0.38,
+        "tief": 0
+       },
+       {
+        "t": "19:40",
+        "avg": 0.39,
+        "tief": 0
+       },
+       {
+        "t": "19:45",
+        "avg": 0.39,
+        "tief": 0
+       },
+       {
+        "t": "19:50",
+        "avg": 0.39,
+        "tief": 0
+       },
+       {
+        "t": "19:55",
+        "avg": 0.39,
+        "tief": 2
+       },
+       {
+        "t": "20:00",
+        "avg": 0.38,
+        "tief": 0
+       },
+       {
+        "t": "20:05",
+        "avg": 0.39,
+        "tief": 0
+       },
+       {
+        "t": "20:10",
+        "avg": 0.4,
+        "tief": 0
+       },
+       {
+        "t": "20:15",
+        "avg": 0.41,
+        "tief": 0
+       },
+       {
+        "t": "20:20",
+        "avg": 0.39,
+        "tief": 0
+       },
+       {
+        "t": "20:25",
+        "avg": 0.4,
+        "tief": 0
+       },
+       {
+        "t": "20:30",
+        "avg": 0.39,
+        "tief": 0
+       },
+       {
+        "t": "20:35",
+        "avg": 0.38,
+        "tief": 0
+       },
+       {
+        "t": "20:40",
+        "avg": 0.38,
+        "tief": 2
+       },
+       {
+        "t": "20:45",
+        "avg": 0.39,
+        "tief": 3
+       },
+       {
+        "t": "20:50",
+        "avg": 0.37,
+        "tief": 2
+       },
+       {
+        "t": "20:55",
+        "avg": 0.37,
+        "tief": 0
+       },
+       {
+        "t": "21:00",
+        "avg": 0.32,
+        "tief": 2
+       },
+       {
+        "t": "21:05",
+        "avg": 0.33,
+        "tief": 0
+       },
+       {
+        "t": "21:10",
         "avg": 0.34,
         "tief": 0
        },
        {
+        "t": "21:15",
+        "avg": 0.35,
+        "tief": 0
+       },
+       {
+        "t": "21:20",
+        "avg": 0.35,
+        "tief": 2
+       },
+       {
+        "t": "21:25",
+        "avg": 0.35,
+        "tief": 2
+       },
+       {
+        "t": "21:30",
+        "avg": 0.35,
+        "tief": 2
+       },
+       {
+        "t": "21:35",
+        "avg": 0.36,
+        "tief": 0
+       },
+       {
+        "t": "21:40",
+        "avg": 0.35,
+        "tief": 0
+       },
+       {
         "t": "21:45",
-        "avg": 0.31,
+        "avg": 0.33,
         "tief": 2
        },
        {
         "t": "21:50",
-        "avg": 0.3,
+        "avg": 0.31,
         "tief": 0
        },
        {
         "t": "21:55",
-        "avg": 0.27,
+        "avg": 0.28,
         "tief": 7
        }
       ],
       "best": {
        "t": "15:30",
        "bis": "15:45",
-       "avg": 0.18,
+       "avg": 0.19,
        "tief": 35
       },
       "billig": {
        "t": "15:55",
        "bis": "16:10",
-       "avg": 0.16,
+       "avg": 0.17,
        "tief": 4
       },
       "teuer": {
        "t": "20:05",
        "bis": "20:20",
-       "avg": 0.39,
+       "avg": 0.4,
        "tief": 0
       }
      },
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "23:05",
-       120.6659
-      ],
-      [
-       "00:00",
-       120.6659
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 2
@@ -13178,20 +13035,20 @@
      "s20": 536.256,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -13610,7 +13467,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -13710,7 +13567,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 2,
       "rueckblick": {
-       "n": 3153,
+       "n": 3154,
        "avg": 2.07,
        "plus": 56,
        "vorsprung": -0.05,
@@ -13723,11 +13580,11 @@
       "name": "Abkühlung nach Übertreibung",
       "vorTagen": 0,
       "rueckblick": {
-       "n": 1239,
+       "n": 1240,
        "avg": 2.17,
        "plus": 58,
        "vorsprung": 0.77,
-       "t": 2.1
+       "t": 2.2
       },
       "urteil": "leicht positiv",
       "hinweis": "nur mit Vorsicht verwenden"
@@ -13745,13 +13602,13 @@
      "s20": 87.515,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -14292,7 +14149,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -14400,13 +14257,13 @@
      "s20": 1713.544,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -14421,12 +14278,12 @@
        },
        {
         "t": "15:35",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 3
        },
        {
         "t": "15:40",
-        "avg": 0.06,
+        "avg": 0.07,
         "tief": 5
        },
        {
@@ -14441,7 +14298,7 @@
        },
        {
         "t": "15:55",
-        "avg": 0.08,
+        "avg": 0.09,
         "tief": 2
        },
        {
@@ -14451,12 +14308,12 @@
        },
        {
         "t": "16:05",
-        "avg": -0.02,
+        "avg": -0.01,
         "tief": 5
        },
        {
         "t": "16:10",
-        "avg": 0,
+        "avg": 0.01,
         "tief": 3
        },
        {
@@ -14471,22 +14328,22 @@
        },
        {
         "t": "16:25",
-        "avg": -0.13,
+        "avg": -0.12,
         "tief": 0
        },
        {
         "t": "16:30",
-        "avg": -0.12,
+        "avg": -0.11,
         "tief": 5
        },
        {
         "t": "16:35",
-        "avg": -0.1,
+        "avg": -0.09,
         "tief": 2
        },
        {
         "t": "16:40",
-        "avg": -0.09,
+        "avg": -0.08,
         "tief": 2
        },
        {
@@ -14496,7 +14353,7 @@
        },
        {
         "t": "16:50",
-        "avg": -0.08,
+        "avg": -0.07,
         "tief": 2
        },
        {
@@ -14511,22 +14368,22 @@
        },
        {
         "t": "17:05",
-        "avg": 0,
+        "avg": 0.01,
         "tief": 0
        },
        {
         "t": "17:10",
-        "avg": 0.03,
+        "avg": 0.04,
         "tief": 2
        },
        {
         "t": "17:15",
-        "avg": 0.06,
+        "avg": 0.07,
         "tief": 0
        },
        {
         "t": "17:20",
-        "avg": 0.08,
+        "avg": 0.09,
         "tief": 0
        },
        {
@@ -14536,7 +14393,7 @@
        },
        {
         "t": "17:30",
-        "avg": 0.06,
+        "avg": 0.07,
         "tief": 0
        },
        {
@@ -14546,27 +14403,27 @@
        },
        {
         "t": "17:40",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "17:45",
-        "avg": 0.1,
+        "avg": 0.11,
         "tief": 0
        },
        {
         "t": "17:50",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "17:55",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "18:00",
-        "avg": 0.12,
+        "avg": 0.13,
         "tief": 0
        },
        {
@@ -14576,22 +14433,22 @@
        },
        {
         "t": "18:10",
-        "avg": 0.18,
+        "avg": 0.19,
         "tief": 0
        },
        {
         "t": "18:15",
-        "avg": 0.17,
+        "avg": 0.18,
         "tief": 0
        },
        {
         "t": "18:20",
-        "avg": 0.19,
+        "avg": 0.2,
         "tief": 2
        },
        {
         "t": "18:25",
-        "avg": 0.19,
+        "avg": 0.2,
         "tief": 0
        },
        {
@@ -14606,32 +14463,32 @@
        },
        {
         "t": "18:40",
-        "avg": 0.15,
+        "avg": 0.16,
         "tief": 2
        },
        {
         "t": "18:45",
-        "avg": 0.13,
+        "avg": 0.14,
         "tief": 0
        },
        {
         "t": "18:50",
-        "avg": 0.16,
-        "tief": 0
-       },
-       {
-        "t": "18:55",
-        "avg": 0.16,
-        "tief": 0
-       },
-       {
-        "t": "19:00",
         "avg": 0.17,
         "tief": 0
        },
        {
+        "t": "18:55",
+        "avg": 0.17,
+        "tief": 0
+       },
+       {
+        "t": "19:00",
+        "avg": 0.18,
+        "tief": 0
+       },
+       {
         "t": "19:05",
-        "avg": 0.19,
+        "avg": 0.2,
         "tief": 0
        },
        {
@@ -14641,17 +14498,17 @@
        },
        {
         "t": "19:15",
-        "avg": 0.18,
+        "avg": 0.19,
         "tief": 2
        },
        {
         "t": "19:20",
-        "avg": 0.17,
+        "avg": 0.18,
         "tief": 0
        },
        {
         "t": "19:25",
-        "avg": 0.19,
+        "avg": 0.2,
         "tief": 0
        },
        {
@@ -14661,17 +14518,17 @@
        },
        {
         "t": "19:35",
-        "avg": 0.16,
+        "avg": 0.17,
         "tief": 0
        },
        {
         "t": "19:40",
-        "avg": 0.16,
+        "avg": 0.17,
         "tief": 2
        },
        {
         "t": "19:45",
-        "avg": 0.15,
+        "avg": 0.16,
         "tief": 0
        },
        {
@@ -14681,22 +14538,22 @@
        },
        {
         "t": "19:55",
-        "avg": 0.13,
+        "avg": 0.14,
         "tief": 0
        },
        {
         "t": "20:00",
-        "avg": 0.18,
+        "avg": 0.19,
         "tief": 0
        },
        {
         "t": "20:05",
-        "avg": 0.21,
+        "avg": 0.22,
         "tief": 2
        },
        {
         "t": "20:10",
-        "avg": 0.27,
+        "avg": 0.28,
         "tief": 0
        },
        {
@@ -14711,7 +14568,7 @@
        },
        {
         "t": "20:25",
-        "avg": 0.27,
+        "avg": 0.28,
         "tief": 0
        },
        {
@@ -14726,32 +14583,32 @@
        },
        {
         "t": "20:40",
-        "avg": 0.23,
-        "tief": 0
-       },
-       {
-        "t": "20:45",
-        "avg": 0.23,
-        "tief": 2
-       },
-       {
-        "t": "20:50",
-        "avg": 0.22,
-        "tief": 0
-       },
-       {
-        "t": "20:55",
         "avg": 0.24,
         "tief": 0
        },
        {
+        "t": "20:45",
+        "avg": 0.24,
+        "tief": 2
+       },
+       {
+        "t": "20:50",
+        "avg": 0.23,
+        "tief": 0
+       },
+       {
+        "t": "20:55",
+        "avg": 0.25,
+        "tief": 0
+       },
+       {
         "t": "21:00",
-        "avg": 0.22,
+        "avg": 0.23,
         "tief": 2
        },
        {
         "t": "21:05",
-        "avg": 0.22,
+        "avg": 0.23,
         "tief": 0
        },
        {
@@ -14762,26 +14619,26 @@
        {
         "t": "21:15",
         "avg": 0.25,
-        "tief": 0
+        "tief": 2
        },
        {
         "t": "21:20",
-        "avg": 0.26,
+        "avg": 0.27,
         "tief": 0
        },
        {
         "t": "21:25",
-        "avg": 0.23,
+        "avg": 0.24,
         "tief": 0
        },
        {
         "t": "21:30",
         "avg": 0.23,
-        "tief": 2
+        "tief": 0
        },
        {
         "t": "21:35",
-        "avg": 0.23,
+        "avg": 0.24,
         "tief": 0
        },
        {
@@ -14791,7 +14648,7 @@
        },
        {
         "t": "21:45",
-        "avg": 0.24,
+        "avg": 0.25,
         "tief": 0
        },
        {
@@ -14801,46 +14658,37 @@
        },
        {
         "t": "21:55",
-        "avg": 0.16,
+        "avg": 0.17,
         "tief": 5
        }
       ],
       "best": {
        "t": "15:30",
        "bis": "15:45",
-       "avg": 0.05,
+       "avg": 0.06,
        "tief": 33
       },
       "billig": {
        "t": "16:25",
        "bis": "16:40",
-       "avg": -0.12,
+       "avg": -0.11,
        "tief": 7
       },
       "teuer": {
        "t": "20:10",
        "bis": "20:25",
-       "avg": 0.27,
+       "avg": 0.28,
        "tief": 0
       }
      },
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
-     "heute": [
-      [
-       "23:15",
-       1711.17
-      ],
-      [
-       "23:19",
-       1711.17
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.8,
     "rechenRang": 5
@@ -14936,11 +14784,11 @@
       "name": "Neues 52-Wochen-Hoch",
       "vorTagen": 0,
       "rueckblick": {
-       "n": 826,
-       "avg": 1.94,
+       "n": 830,
+       "avg": 1.92,
        "plus": 51,
-       "vorsprung": 0.88,
-       "t": 1.7
+       "vorsprung": 0.85,
+       "t": 1.6
       },
       "urteil": "kein klarer Vorteil",
       "hinweis": "nur mit Vorsicht verwenden"
@@ -14949,7 +14797,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 0,
       "rueckblick": {
-       "n": 3153,
+       "n": 3154,
        "avg": 2.07,
        "plus": 56,
        "vorsprung": -0.05,
@@ -14971,13 +14819,13 @@
      "s20": 27.1295,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -14987,7 +14835,7 @@
       "b": [
        {
         "t": "09:00",
-        "avg": 0.03,
+        "avg": 0.04,
         "tief": 40
        },
        {
@@ -14997,7 +14845,7 @@
        },
        {
         "t": "09:10",
-        "avg": 0,
+        "avg": 0.01,
         "tief": 5
        },
        {
@@ -15007,7 +14855,7 @@
        },
        {
         "t": "09:20",
-        "avg": 0.05,
+        "avg": 0.06,
         "tief": 0
        },
        {
@@ -15022,7 +14870,7 @@
        },
        {
         "t": "09:35",
-        "avg": 0.06,
+        "avg": 0.07,
         "tief": 0
        },
        {
@@ -15072,7 +14920,7 @@
        },
        {
         "t": "10:25",
-        "avg": 0.14,
+        "avg": 0.15,
         "tief": 0
        },
        {
@@ -15097,7 +14945,7 @@
        },
        {
         "t": "10:50",
-        "avg": 0.12,
+        "avg": 0.11,
         "tief": 0
        },
        {
@@ -15112,7 +14960,7 @@
        },
        {
         "t": "11:05",
-        "avg": 0.12,
+        "avg": 0.13,
         "tief": 0
        },
        {
@@ -15132,7 +14980,7 @@
        },
        {
         "t": "11:25",
-        "avg": 0.12,
+        "avg": 0.13,
         "tief": 2
        },
        {
@@ -15232,7 +15080,7 @@
        },
        {
         "t": "13:05",
-        "avg": 0.15,
+        "avg": 0.16,
         "tief": 2
        },
        {
@@ -15277,7 +15125,7 @@
        },
        {
         "t": "13:50",
-        "avg": 0.2,
+        "avg": 0.21,
         "tief": 0
        },
        {
@@ -15327,7 +15175,7 @@
        },
        {
         "t": "14:40",
-        "avg": 0.21,
+        "avg": 0.22,
         "tief": 0
        },
        {
@@ -15337,7 +15185,7 @@
        },
        {
         "t": "14:50",
-        "avg": 0.26,
+        "avg": 0.27,
         "tief": 0
        },
        {
@@ -15372,12 +15220,12 @@
        },
        {
         "t": "15:25",
-        "avg": 0.26,
+        "avg": 0.27,
         "tief": 2
        },
        {
         "t": "15:30",
-        "avg": 0.32,
+        "avg": 0.33,
         "tief": 5
        },
        {
@@ -15442,7 +15290,7 @@
        },
        {
         "t": "16:35",
-        "avg": 0.32,
+        "avg": 0.33,
         "tief": 0
        },
        {
@@ -15477,7 +15325,7 @@
        },
        {
         "t": "17:10",
-        "avg": 0.31,
+        "avg": 0.32,
         "tief": 2
        },
        {
@@ -15487,7 +15335,7 @@
        },
        {
         "t": "17:20",
-        "avg": 0.31,
+        "avg": 0.32,
         "tief": 2
        },
        {
@@ -15499,13 +15347,13 @@
       "best": {
        "t": "09:00",
        "bis": "09:15",
-       "avg": 0.02,
+       "avg": 0.03,
        "tief": 52
       },
       "billig": {
        "t": "09:00",
        "bis": "09:15",
-       "avg": 0.02,
+       "avg": 0.03,
        "tief": 52
       },
       "teuer": {
@@ -15518,7 +15366,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -15626,13 +15474,13 @@
      "s20": 45.20525,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -15642,538 +15490,538 @@
       "b": [
        {
         "t": "09:00",
-        "avg": -0.05,
+        "avg": -0.02,
         "tief": 18
        },
        {
         "t": "09:05",
-        "avg": -0.06,
+        "avg": -0.03,
         "tief": 5
        },
        {
         "t": "09:10",
-        "avg": -0.04,
+        "avg": -0.01,
         "tief": 0
        },
        {
         "t": "09:15",
-        "avg": -0.02,
+        "avg": 0.02,
         "tief": 0
        },
        {
         "t": "09:20",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "09:25",
-        "avg": -0.01,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "09:30",
-        "avg": -0.01,
+        "avg": 0.02,
         "tief": 0
        },
        {
         "t": "09:35",
-        "avg": -0.01,
+        "avg": 0.03,
         "tief": 2
        },
        {
         "t": "09:40",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "09:45",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "09:50",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "09:55",
-        "avg": 0.04,
+        "avg": 0.08,
         "tief": 0
        },
        {
         "t": "10:00",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 0
        },
        {
         "t": "10:05",
-        "avg": 0.02,
+        "avg": 0.06,
         "tief": 0
        },
        {
         "t": "10:10",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 3
        },
        {
         "t": "10:15",
-        "avg": 0,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "10:20",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 5
        },
        {
         "t": "10:25",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 2
        },
        {
         "t": "10:30",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 2
        },
        {
         "t": "10:35",
-        "avg": 0.05,
+        "avg": 0.08,
         "tief": 0
        },
        {
         "t": "10:40",
-        "avg": 0.04,
+        "avg": 0.07,
         "tief": 0
        },
        {
         "t": "10:45",
-        "avg": 0.04,
+        "avg": 0.08,
         "tief": 0
        },
        {
         "t": "10:50",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 0
        },
        {
         "t": "10:55",
-        "avg": 0.06,
+        "avg": 0.09,
         "tief": 0
        },
        {
         "t": "11:00",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "11:05",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "11:10",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "11:15",
-        "avg": 0.03,
+        "avg": 0.06,
         "tief": 0
        },
        {
         "t": "11:20",
-        "avg": 0.02,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "11:25",
-        "avg": 0.03,
+        "avg": 0.06,
         "tief": 2
        },
        {
         "t": "11:30",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "11:35",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "11:40",
-        "avg": -0.01,
+        "avg": 0.02,
         "tief": 2
        },
        {
         "t": "11:45",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "11:50",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 2
        },
        {
         "t": "11:55",
-        "avg": -0.01,
+        "avg": 0.02,
         "tief": 0
        },
        {
         "t": "12:00",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 0
        },
        {
         "t": "12:05",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "12:10",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 0
        },
        {
         "t": "12:15",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "12:20",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 2
        },
        {
         "t": "12:25",
-        "avg": -0.04,
+        "avg": 0,
         "tief": 0
        },
        {
         "t": "12:30",
-        "avg": 0.05,
+        "avg": 0.07,
         "tief": 0
        },
        {
         "t": "12:35",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 0
        },
        {
         "t": "12:40",
-        "avg": 0.04,
+        "avg": 0.07,
         "tief": 0
        },
        {
         "t": "12:45",
-        "avg": 0.03,
+        "avg": 0.06,
         "tief": 0
        },
        {
         "t": "12:50",
-        "avg": 0.07,
+        "avg": 0.11,
         "tief": 0
        },
        {
         "t": "12:55",
-        "avg": 0.07,
+        "avg": 0.1,
         "tief": 0
        },
        {
         "t": "13:00",
-        "avg": 0.06,
+        "avg": 0.09,
         "tief": 2
        },
        {
         "t": "13:05",
-        "avg": 0.09,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "13:10",
-        "avg": 0.09,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "13:15",
-        "avg": 0.07,
+        "avg": 0.11,
         "tief": 0
        },
        {
         "t": "13:20",
-        "avg": 0.06,
+        "avg": 0.1,
         "tief": 0
        },
        {
         "t": "13:25",
-        "avg": 0.1,
+        "avg": 0.13,
         "tief": 0
        },
        {
         "t": "13:30",
-        "avg": 0.07,
+        "avg": 0.1,
         "tief": 0
        },
        {
         "t": "13:35",
-        "avg": 0.06,
+        "avg": 0.1,
         "tief": 0
        },
        {
         "t": "13:40",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 0
        },
        {
         "t": "13:45",
-        "avg": 0.04,
+        "avg": 0.07,
         "tief": 0
        },
        {
         "t": "13:50",
-        "avg": 0.05,
+        "avg": 0.08,
         "tief": 0
        },
        {
         "t": "13:55",
-        "avg": 0.04,
+        "avg": 0.08,
         "tief": 0
        },
        {
         "t": "14:00",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "14:05",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 3
        },
        {
         "t": "14:10",
-        "avg": 0.03,
-        "tief": 0
-       },
-       {
-        "t": "14:15",
-        "avg": 0.02,
-        "tief": 0
-       },
-       {
-        "t": "14:20",
-        "avg": 0.05,
-        "tief": 0
-       },
-       {
-        "t": "14:25",
-        "avg": 0.01,
-        "tief": 0
-       },
-       {
-        "t": "14:30",
-        "avg": 0.03,
-        "tief": 2
-       },
-       {
-        "t": "14:35",
-        "avg": -0.01,
-        "tief": 2
-       },
-       {
-        "t": "14:40",
-        "avg": 0.01,
-        "tief": 0
-       },
-       {
-        "t": "14:45",
-        "avg": 0.03,
-        "tief": 2
-       },
-       {
-        "t": "14:50",
-        "avg": 0.07,
-        "tief": 0
-       },
-       {
-        "t": "14:55",
         "avg": 0.06,
         "tief": 0
        },
        {
-        "t": "15:00",
+        "t": "14:15",
+        "avg": 0.06,
+        "tief": 0
+       },
+       {
+        "t": "14:20",
         "avg": 0.08,
+        "tief": 0
+       },
+       {
+        "t": "14:25",
+        "avg": 0.05,
+        "tief": 0
+       },
+       {
+        "t": "14:30",
+        "avg": 0.06,
+        "tief": 2
+       },
+       {
+        "t": "14:35",
+        "avg": 0.02,
+        "tief": 2
+       },
+       {
+        "t": "14:40",
+        "avg": 0.04,
+        "tief": 0
+       },
+       {
+        "t": "14:45",
+        "avg": 0.05,
+        "tief": 2
+       },
+       {
+        "t": "14:50",
+        "avg": 0.1,
+        "tief": 0
+       },
+       {
+        "t": "14:55",
+        "avg": 0.09,
+        "tief": 0
+       },
+       {
+        "t": "15:00",
+        "avg": 0.1,
         "tief": 0
        },
        {
         "t": "15:05",
-        "avg": 0.09,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "15:10",
-        "avg": 0.09,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "15:15",
-        "avg": 0.09,
+        "avg": 0.12,
         "tief": 2
        },
        {
         "t": "15:20",
-        "avg": 0.08,
+        "avg": 0.11,
         "tief": 0
        },
        {
         "t": "15:25",
-        "avg": 0.11,
+        "avg": 0.14,
         "tief": 2
        },
        {
         "t": "15:30",
-        "avg": 0.1,
+        "avg": 0.13,
         "tief": 2
        },
        {
         "t": "15:35",
-        "avg": 0.08,
+        "avg": 0.11,
         "tief": 2
        },
        {
         "t": "15:40",
-        "avg": 0.07,
+        "avg": 0.1,
         "tief": 2
        },
        {
         "t": "15:45",
-        "avg": 0.02,
+        "avg": 0.05,
         "tief": 2
        },
        {
         "t": "15:50",
-        "avg": -0.01,
+        "avg": 0.02,
         "tief": 3
        },
        {
         "t": "15:55",
-        "avg": 0.03,
+        "avg": 0.06,
         "tief": 3
        },
        {
         "t": "16:00",
-        "avg": -0.02,
+        "avg": 0.01,
         "tief": 2
        },
        {
         "t": "16:05",
-        "avg": -0.04,
+        "avg": -0.01,
         "tief": 2
        },
        {
         "t": "16:10",
-        "avg": 0.02,
+        "avg": 0.06,
         "tief": 5
        },
        {
         "t": "16:15",
-        "avg": 0.03,
+        "avg": 0.06,
         "tief": 0
        },
        {
         "t": "16:20",
-        "avg": 0.03,
+        "avg": 0.06,
         "tief": 0
        },
        {
         "t": "16:25",
-        "avg": -0.01,
+        "avg": 0.02,
         "tief": 3
        },
        {
         "t": "16:30",
-        "avg": 0,
+        "avg": 0.02,
         "tief": 0
        },
        {
         "t": "16:35",
-        "avg": -0.02,
+        "avg": 0,
         "tief": 2
        },
        {
         "t": "16:40",
-        "avg": 0,
+        "avg": 0.03,
         "tief": 0
        },
        {
         "t": "16:45",
-        "avg": 0.01,
+        "avg": 0.04,
         "tief": 0
        },
        {
         "t": "16:50",
-        "avg": 0.03,
+        "avg": 0.06,
         "tief": 2
        },
        {
         "t": "16:55",
-        "avg": 0.04,
+        "avg": 0.07,
         "tief": 2
        },
        {
         "t": "17:00",
-        "avg": 0.05,
+        "avg": 0.08,
         "tief": 3
        },
        {
         "t": "17:05",
-        "avg": 0.07,
+        "avg": 0.1,
         "tief": 0
        },
        {
         "t": "17:10",
-        "avg": 0.07,
+        "avg": 0.1,
         "tief": 3
        },
        {
         "t": "17:15",
-        "avg": 0.1,
+        "avg": 0.13,
         "tief": 2
        },
        {
         "t": "17:20",
-        "avg": 0.1,
+        "avg": 0.13,
         "tief": 0
        },
        {
         "t": "17:25",
-        "avg": 0.11,
+        "avg": 0.14,
         "tief": 5
        }
       ],
       "best": {
        "t": "09:00",
        "bis": "09:15",
-       "avg": -0.05,
+       "avg": -0.02,
        "tief": 23
       },
       "billig": {
        "t": "09:00",
        "bis": "09:15",
-       "avg": -0.05,
+       "avg": -0.02,
        "tief": 23
       },
       "teuer": {
        "t": "15:20",
        "bis": "15:35",
-       "avg": 0.1,
+       "avg": 0.13,
        "tief": 4
       }
      },
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -16273,11 +16121,11 @@
       "name": "Neues 52-Wochen-Hoch",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 826,
-       "avg": 1.94,
+       "n": 830,
+       "avg": 1.92,
        "plus": 51,
-       "vorsprung": 0.88,
-       "t": 1.7
+       "vorsprung": 0.85,
+       "t": 1.6
       },
       "urteil": "kein klarer Vorteil",
       "hinweis": "nur mit Vorsicht verwenden"
@@ -16286,7 +16134,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 3153,
+       "n": 3154,
        "avg": 2.07,
        "plus": 56,
        "vorsprung": -0.05,
@@ -16308,13 +16156,13 @@
      "s20": 191.092,
      "stat": {
       "3": {
-       "n": 33145,
+       "n": 33071,
        "avg": -0.21,
        "plus": 47
       },
       "7": {
-       "n": 32425,
-       "avg": -0.18,
+       "n": 32330,
+       "avg": -0.16,
        "plus": 48
       }
      },
@@ -16324,7 +16172,7 @@
       "b": [
        {
         "t": "09:00",
-        "avg": 0.16,
+        "avg": 0.17,
         "tief": 33
        },
        {
@@ -16344,7 +16192,7 @@
        },
        {
         "t": "09:20",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 0
        },
        {
@@ -16359,7 +16207,7 @@
        },
        {
         "t": "09:35",
-        "avg": 0.13,
+        "avg": 0.14,
         "tief": 0
        },
        {
@@ -16394,7 +16242,7 @@
        },
        {
         "t": "10:10",
-        "avg": 0.13,
+        "avg": 0.14,
         "tief": 5
        },
        {
@@ -16414,12 +16262,12 @@
        },
        {
         "t": "10:30",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 0
        },
        {
         "t": "10:35",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 0
        },
        {
@@ -16449,7 +16297,7 @@
        },
        {
         "t": "11:05",
-        "avg": 0.1,
+        "avg": 0.11,
         "tief": 0
        },
        {
@@ -16489,12 +16337,12 @@
        },
        {
         "t": "11:45",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 2
        },
        {
         "t": "11:50",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 2
        },
        {
@@ -16509,7 +16357,7 @@
        },
        {
         "t": "12:05",
-        "avg": 0.1,
+        "avg": 0.11,
         "tief": 0
        },
        {
@@ -16529,27 +16377,27 @@
        },
        {
         "t": "12:25",
-        "avg": 0.1,
+        "avg": 0.11,
         "tief": 0
        },
        {
         "t": "12:30",
-        "avg": 0.11,
+        "avg": 0.12,
         "tief": 5
        },
        {
         "t": "12:35",
-        "avg": 0.12,
+        "avg": 0.13,
         "tief": 0
        },
        {
         "t": "12:40",
-        "avg": 0.13,
+        "avg": 0.14,
         "tief": 2
        },
        {
         "t": "12:45",
-        "avg": 0.14,
+        "avg": 0.15,
         "tief": 0
        },
        {
@@ -16574,17 +16422,17 @@
        },
        {
         "t": "13:10",
-        "avg": 0.15,
-        "tief": 0
-       },
-       {
-        "t": "13:15",
         "avg": 0.16,
         "tief": 0
        },
        {
-        "t": "13:20",
+        "t": "13:15",
         "avg": 0.17,
+        "tief": 0
+       },
+       {
+        "t": "13:20",
+        "avg": 0.18,
         "tief": 0
        },
        {
@@ -16594,12 +16442,12 @@
        },
        {
         "t": "13:30",
-        "avg": 0.17,
+        "avg": 0.18,
         "tief": 0
        },
        {
         "t": "13:35",
-        "avg": 0.16,
+        "avg": 0.17,
         "tief": 0
        },
        {
@@ -16619,7 +16467,7 @@
        },
        {
         "t": "13:55",
-        "avg": 0.19,
+        "avg": 0.2,
         "tief": 0
        },
        {
@@ -16629,7 +16477,7 @@
        },
        {
         "t": "14:05",
-        "avg": 0.17,
+        "avg": 0.18,
         "tief": 2
        },
        {
@@ -16644,7 +16492,7 @@
        },
        {
         "t": "14:20",
-        "avg": 0.19,
+        "avg": 0.2,
         "tief": 2
        },
        {
@@ -16664,7 +16512,7 @@
        },
        {
         "t": "14:40",
-        "avg": 0.21,
+        "avg": 0.22,
         "tief": 0
        },
        {
@@ -16694,7 +16542,7 @@
        },
        {
         "t": "15:10",
-        "avg": 0.21,
+        "avg": 0.22,
         "tief": 0
        },
        {
@@ -16734,7 +16582,7 @@
        },
        {
         "t": "15:50",
-        "avg": 0.22,
+        "avg": 0.23,
         "tief": 0
        },
        {
@@ -16749,12 +16597,12 @@
        },
        {
         "t": "16:05",
-        "avg": 0.24,
+        "avg": 0.25,
         "tief": 2
        },
        {
         "t": "16:10",
-        "avg": 0.23,
+        "avg": 0.24,
         "tief": 0
        },
        {
@@ -16764,7 +16612,7 @@
        },
        {
         "t": "16:20",
-        "avg": 0.22,
+        "avg": 0.23,
         "tief": 2
        },
        {
@@ -16794,7 +16642,7 @@
        },
        {
         "t": "16:50",
-        "avg": 0.25,
+        "avg": 0.26,
         "tief": 0
        },
        {
@@ -16814,17 +16662,17 @@
        },
        {
         "t": "17:10",
-        "avg": 0.25,
+        "avg": 0.26,
         "tief": 0
        },
        {
         "t": "17:15",
-        "avg": 0.24,
+        "avg": 0.25,
         "tief": 2
        },
        {
         "t": "17:20",
-        "avg": 0.24,
+        "avg": 0.25,
         "tief": 2
        },
        {
@@ -16836,12 +16684,12 @@
       "best": {
        "t": "09:00",
        "bis": "09:15",
-       "avg": 0.17,
+       "avg": 0.18,
        "tief": 38
       },
       "billig": {
-       "t": "10:20",
-       "bis": "10:35",
+       "t": "10:30",
+       "bis": "10:45",
        "avg": 0.11,
        "tief": 0
       },
@@ -16855,7 +16703,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -16955,11 +16803,11 @@
       "name": "Neues 52-Wochen-Hoch",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 826,
-       "avg": 1.94,
+       "n": 830,
+       "avg": 1.92,
        "plus": 51,
-       "vorsprung": 0.88,
-       "t": 1.7
+       "vorsprung": 0.85,
+       "t": 1.6
       },
       "urteil": "kein klarer Vorteil",
       "hinweis": "nur mit Vorsicht verwenden"
@@ -16968,7 +16816,7 @@
       "name": "Ausbruch aus ruhiger Seitwärtsphase",
       "vorTagen": 1,
       "rueckblick": {
-       "n": 3153,
+       "n": 3154,
        "avg": 2.07,
        "plus": 56,
        "vorsprung": -0.05,
@@ -16990,20 +16838,20 @@
      "s20": 23.1455,
      "stat": {
       "3": {
-       "n": 10135,
+       "n": 10100,
        "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 10100,
+       "n": 10063,
        "avg": 0.37,
        "plus": 53
       },
-      "faelle": 9864,
+      "faelle": 9853,
       "erreicht": 22,
       "medTage": 6,
-      "wartenAvg": 0.53,
-      "sofortAvg": 1.46
+      "wartenAvg": 0.54,
+      "sofortAvg": 1.45
      },
      "zeit": {
       "tage": 60,
@@ -17542,7 +17390,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -17650,9 +17498,9 @@
      "s20": 215.812,
      "stat": {
       "3": {
-       "n": 2166,
+       "n": 2164,
        "avg": -0.25,
-       "plus": 45
+       "plus": 46
       },
       "7": {
        "n": 2118,
@@ -18077,7 +17925,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 7.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -18125,6 +17973,27 @@
   "ZS": {
    "meldungen": [
     {
+     "t": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
+     "u": "https://finnhub.io/api/news?id=298b325c8a63838e58a8c3a4daab1e7b17eb59fc104b069e41dbc4632f2e9281",
+     "q": "Yahoo",
+     "d": "2026-12-05",
+     "z": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI threats."
+    },
+    {
+     "t": "CrowdStrike Is Up 11% in a Month While Palo Alto Is Up 34%: Which Is the Better Buy?",
+     "u": "https://finnhub.io/api/news?id=4a5de63e3ce906d9ab429827c64ed0208476c00f6fce42a7ca840672f481bd45",
+     "q": "Yahoo",
+     "d": "2026-12-05",
+     "z": "Key TakeawaysCrowdStrike is up 11% in the past month as fears of AI-powered attacks lifted cybersecurity stocks, but it still trails Palo Alto Networks. Its $43."
+    },
+    {
+     "t": "Baird Just Downgraded Zscaler With a $285 Target, and It’s Not About the Business",
+     "u": "https://finnhub.io/api/news?id=e70edf157b61ed4438e107c55133bd40e4207f1595acc01ef6347014ed85a827",
+     "q": "Yahoo",
+     "d": "2026-12-05",
+     "z": "Key TakeawaysBaird downgraded Zscaler to Neutral from Outperform and kept its $285 price target, 4% below Friday’s $296. 94 close."
+    },
+    {
      "t": "Could Your Browser's Encryption Be at Risk? Google, Mozilla Accelerate Security Changes After NSA Warning",
      "u": "https://finnhub.io/api/news?id=b469acf9b8b1aa3f00720a9844bbc2558fffc205071e9163dd9cb267a268a97e",
      "q": "Benzinga",
@@ -18137,27 +18006,6 @@
      "q": "Yahoo",
      "d": "2026-12-04",
      "z": "Key TakeawaysZscaler is up 35% in the past month, mostly on CrowdStrike’s $43. 9 billion all-stock offer."
-    },
-    {
-     "t": "Baird Downgrades Zscaler to Neutral, Announces $285 Price Target",
-     "u": "https://finnhub.io/api/news?id=0b9d10f2efc35e37549e45787cd5b59572b49f1f3669d028d7279403406b7856",
-     "q": "Benzinga",
-     "d": "2026-12-04",
-     "z": "Baird  analyst Shrenik Kothari   downgrades Zscaler (NASDAQ:ZS) from Outperform to Neutral and announces $285 price target."
-    },
-    {
-     "t": "Zscaler Stocks Jump 11.56% as Security Rally Lifts Its CrowdStrike Deal Value",
-     "u": "https://finnhub.io/api/news?id=8aaec61b5a942efffd9995473cc2ef40c92e22b89b7a5f626ed2ca557ad240d0",
-     "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "With an all-share takeover pending, Zscaler now trades about 2% below the value implied by CrowdStrike's share price."
-    },
-    {
-     "t": "Buy 5 AI-Driven Growth Stocks for December Despite Volatile AI Trade",
-     "u": "https://finnhub.io/api/news?id=8f54ac502aadcce12b6b104be2d17bdb1e57c44732cb79c61235823fdf648b6b",
-     "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "Despite AI trade volatility, CRWD, MDB, PWR, VRT and CLS offer compelling growth prospects backed by strong guidance and rising earnings estimates."
     }
    ],
    "quartalszahlen": null
@@ -18238,45 +18086,66 @@
   "NET": {
    "meldungen": [
     {
-     "t": "Standard Chartered revises Bitcoin price targets on AI threats",
-     "u": "https://finnhub.io/api/news?id=e0ef2896a0a85320342aed243a705acd40ab85911f4f24922b12f593019a398c",
+     "t": "Cathie Wood sends critical message on quantum 'red alert'",
+     "u": "https://finnhub.io/api/news?id=e8adbf9b496e1074b1f7a9ccd33e2932631669364bbbe796c264105acf84248d",
      "q": "Yahoo",
      "d": "2026-12-05",
-     "z": "Standard Chartered revises Bitcoin’s price targets through 2030."
+     "z": "Cathie Wood addresses the potential of quantum and AI risks to Bitcoin."
     },
     {
-     "t": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-     "u": "https://finnhub.io/api/news?id=32073df38e89fd167b1ca683781151a702c17d6d7c534422878f01da63fd5c1c",
+     "t": "Why Is Cloudflare (NET) Taking A Bigger Role In US Cyber Defense?",
+     "u": "https://finnhub.io/api/news?id=1283a4875806a40e44bf179b04637b1594070b63e54f45fffa75c23c458fdc34",
      "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "on what we know, what we don't, and two things worth doing about itST. LOUIS, MO / ACCESS Newswire / December 4, 2026 / Yesterday the NSA, CISA and the Office of the National Cyber Director put out a statement saying AI companies have discl"
+     "d": "2026-12-05",
+     "z": "Cloudflare (NYSE: NET) joined the federal Resilient SI program to help shield US critical infrastructure from AI-driven cyber attacks. The company is working alongside US cyber authorities and major tech groups on an urgent push for post qu"
     },
     {
-     "t": "10 Popular Cloud Computing Stocks to Buy Heading into 2027",
-     "u": "https://finnhub.io/api/news?id=c46863887ad8f70ffb719cbfe8c6c1fe54616bf5e5a09a04da996c0fb65dc3ff",
+     "t": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
+     "u": "https://finnhub.io/api/news?id=b337604081176b0f140289a2daa5bb238d501c3b98cc8b875d265201aec1e3b2",
      "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "Reuters reported on December 1, 2026 that the S&P 500 closed up 0.81% at 7,404.20 and the Nasdaq gained 1.31% to 24,800.05, as AI-linked shares extended their recovery into a third consecutive session. The agency tied November’s steep drop "
+     "d": "2026-12-05",
+     "z": "Bitcoin (CRYPTO: $BTC) fell as low as $40,906.74 early Saturday, before recovering to trade back above $42,000. The..."
     },
     {
-     "t": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
-     "u": "https://finnhub.io/api/news?id=2ef348bac88f7a51f40f52db20abcd25b2046a65720db75bd6e66670ac597d77",
+     "t": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
+     "u": "https://finnhub.io/api/news?id=298b325c8a63838e58a8c3a4daab1e7b17eb59fc104b069e41dbc4632f2e9281",
      "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "Bitcoin plummeted below $50,000 on Friday for the first time in two years as investors panicked that AI is advancing fast enough to soon become able to hack into cryptocurrency safeguards."
+     "d": "2026-12-05",
+     "z": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI threats."
     },
     {
-     "t": "Huntress Chosen for Federal Initiative to Defend America's Critical Infrastructure Against AI-Powered Adversaries",
-     "u": "https://finnhub.io/api/news?id=b50b7e0901c294c05397d794e84a748a342446961e89bb3db3b90f7a4dac7dd5",
+     "t": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
+     "u": "https://finnhub.io/api/news?id=be73a8bc90ee9e763dd28fcfe2294cf367bc66398a9073628ec683e172057577",
      "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "Huntress joins leading cybersecurity and AI companies to strengthen cyber resilience of organizations underpinning America's most essential servicesCOLUMBIA, Md., Dec. 04, 2026 (GLOBE NEWSWIRE) -- Huntress today announced it has been chosen"
+     "d": "2026-12-05",
+     "z": "A token built to never move just overtook one of crypto's giants, and it did not have to grow an inch. Behind the flip sit a quantum security scare, a wave of forced liquidations, and one price level that could reverse it."
     }
    ],
    "quartalszahlen": null
   },
   "PANW": {
    "meldungen": [
+    {
+     "t": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
+     "u": "https://finnhub.io/api/news?id=00357dfb41f8805c29ae235192f61858ba10ea06afb8af0544ef8b70bd346536",
+     "q": "Yahoo",
+     "d": "2026-12-05",
+     "z": "A Reuters report dated November 24 said S&P 500 earnings are forecast to grow 16.4% in 2027, compared with estimated growth of 37.1% for 2026. The figures came from Tajinder Dhillon, a head of earnings and equity research. In the same repor"
+    },
+    {
+     "t": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
+     "u": "https://finnhub.io/api/news?id=298b325c8a63838e58a8c3a4daab1e7b17eb59fc104b069e41dbc4632f2e9281",
+     "q": "Yahoo",
+     "d": "2026-12-05",
+     "z": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI threats."
+    },
+    {
+     "t": "CrowdStrike Is Up 11% in a Month While Palo Alto Is Up 34%: Which Is the Better Buy?",
+     "u": "https://finnhub.io/api/news?id=4a5de63e3ce906d9ab429827c64ed0208476c00f6fce42a7ca840672f481bd45",
+     "q": "Yahoo",
+     "d": "2026-12-05",
+     "z": "Key TakeawaysCrowdStrike is up 11% in the past month as fears of AI-powered attacks lifted cybersecurity stocks, but it still trails Palo Alto Networks. Its $43."
+    },
     {
      "t": "“It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock",
      "u": "https://finnhub.io/api/news?id=24e5aa9d240652c8831121e5f31a40c20c3e8ed5505408d33e06da1be819e6b3",
@@ -18290,27 +18159,6 @@
      "q": "Yahoo",
      "d": "2026-12-05",
      "z": "Palo Alto Networks stock rose 14.2% on Thursday, Dec 3. The S&P 500 gained 0.1% that day. The company put out no earnings report or SEC filing around the move. The lift came from a theme across cybersecurity: the U.S. National Security Agen"
-    },
-    {
-     "t": "Cisco Soars 13% in a Week on NSA’s Post-Quantum Warning: Jeetu Patel Calls Security “The Issue of Our Time”",
-     "u": "https://finnhub.io/api/news?id=223c76bfda6a0785685863dfd4cd0a5e6541f61e8aaafe4e1bf949fc7f29cc45",
-     "q": "Yahoo",
-     "d": "2026-12-05",
-     "z": "Key TakeawaysCisco rose 13% in a week after Anthropic research on a quantum attack and an NSA push for a faster switch to post-quantum encryption. Palo Alto Networks and Cloudflare rose about twice as much, but Cisco’s network gear also sit"
-    },
-    {
-     "t": "Palo Alto Networks Is Up 139% in a Year. BTIG Still Sees More Upside",
-     "u": "https://finnhub.io/api/news?id=5b0a3c0ee37aa1aa053e43c69d58c5dd625771117bce38a36f7f52323db49bda",
-     "q": "Yahoo",
-     "d": "2026-12-05",
-     "z": "Key TakeawaysBTIG raised its Palo Alto Networks target to $517 from $442 after an NSA advisory urging a faster move to post-quantum encryption, with the stock up 139% in a year. BTIG expects the upgrade work to favor the biggest vendors, wh"
-    },
-    {
-     "t": "This Is the Year's Top Stock -- and It's Not Even Close",
-     "u": "https://finnhub.io/api/news?id=7eb5cf2db13fb880b4d08db8efccf24cde6e84650320ffca18f6b02210fd2f68",
-     "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "Just 15 S&P 500 stocks have doubled this year. One is up 734%."
     }
    ],
    "quartalszahlen": null
@@ -18718,13 +18566,6 @@
      "q": "Yahoo",
      "d": "2026-12-03",
      "z": "Veralto stock gains 22.6% in three months as rising water treatment demand, operating efficiencies & strong cash flow fuel its growth & shareholder returns."
-    },
-    {
-     "t": "Veralto (VLTO) Stock Trades Below Fair Value On Cash Flow Estimates",
-     "u": "https://finnhub.io/api/news?id=508a6bf2e8602a4a4296679cc278de64a82f75084e8e8e1ba231f631276f3a73",
-     "q": "Yahoo",
-     "d": "2026-11-29",
-     "z": "Veralto has logged a solid share price run in recent years, and the key issue now is whether that performance lines up with the cash it is expected to generate. With the stock recently closing at US$120.06, investors are asking if the curre"
     }
    ],
    "quartalszahlen": null
