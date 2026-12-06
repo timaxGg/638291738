@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-06-morgens",
+ "id": "b-2026-12-06-mittags",
  "datum": "2026-12-06",
- "slot": "morgens",
- "erstellt": "2026-12-06T05:40:41.067Z",
+ "slot": "mittags",
+ "erstellt": "2026-12-06T11:40:40.939Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18046,6 +18046,13 @@
   "BIIB": {
    "meldungen": [
     {
+     "t": "Biogen (BIIB) Stock Sees Modest Fair Value Lift After Litifilimab Driven Analyst Revisions",
+     "u": "https://finnhub.io/api/news?id=307bcc876947798a173257e0bad1d6f6b813dcac786d15a81d0fb6bd8ae30d58",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Biogen’s updated fair value estimate has shifted from US$268.26 to US$279.89, giving investors a fresh reference point for where analysts currently see the stock on their models. This change sits against a mixed but generally constructive r"
+    },
+    {
      "t": "Biogen (BIIB) Stock Looks Below Fair Value As Its 70% Run Tests Cash Flow",
      "u": "https://finnhub.io/api/news?id=05d1df8858e50bddc292cfd7a461a110d87f8cbf64a5cdf8a163450df9b67c8d",
      "q": "Yahoo",
@@ -18072,13 +18079,6 @@
      "q": "Yahoo",
      "d": "2026-12-04",
      "z": "If you've watched Biogen climb all year and wondered whether it's too late to buy, Thursday made the question sharper. The stock jumped about 19% in a single day after Biogen reported results from three late-stage lupus studies, and finishe"
-    },
-    {
-     "t": "Stoke Therapeutics and Biogen Present Long-Term Clinical Data that Support the Disease-Modifying Potential of Zorevunersen, an Investigational Medicine for the Treatment of Dravet Syndrome, at the 2026 American Epilepsy Society Annual Meeting",
-     "u": "https://finnhub.io/api/news?id=b43abd4253c73aa47d26697ece21f5bac0fa6e7342f409a4a74047c1ab953d86",
-     "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "BEDFORD, Mass. & CAMBRIDGE, Mass., December 04, 2026--Stoke Therapeutics, Inc. (Nasdaq: STOK), a biotechnology company dedicated to restoring protein expression by harnessing the body’s potential with RNA medicine, and Biogen Inc. (Nasdaq: "
     }
    ],
    "quartalszahlen": null
@@ -18126,6 +18126,13 @@
   "PANW": {
    "meldungen": [
     {
+     "t": "What Could The NSA Quantum Warning Mean For Palo Alto Networks (PANW)?",
+     "u": "https://finnhub.io/api/news?id=053b8fe2fcfa9a76400bdc84e34ee805bd8f5f6e4b1bd42ffdbf6f8e3e1ae642",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Palo Alto Networks (NasdaqGS:PANW) is highlighted by the U.S. National Security Agency in a fresh warning on quantum-era cyber threats. The NSA advisory urges rapid adoption of quantum-resistant encryption, as advances in AI and quantum com"
+    },
+    {
      "t": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
      "u": "https://finnhub.io/api/news?id=00357dfb41f8805c29ae235192f61858ba10ea06afb8af0544ef8b70bd346536",
      "q": "Yahoo",
@@ -18152,13 +18159,6 @@
      "q": "Yahoo",
      "d": "2026-12-05",
      "z": "Nvidia's business is booming, yet a late filing, a CEO search, and Senate scrutiny have a famous trust eyeing the exit. Its other trade that same Friday reveals how it decides when a winner gets too big."
-    },
-    {
-     "t": "Why Did Palo Alto Stock Jump?",
-     "u": "https://finnhub.io/api/news?id=8b8cf763fa32ec9b80f674e25924b2870dfac4a15d0507f338829a31b4f51bb3",
-     "q": "Yahoo",
-     "d": "2026-12-05",
-     "z": "Palo Alto Networks stock rose 14.2% on Thursday, Dec 3. The S&P 500 gained 0.1% that day. The company put out no earnings report or SEC filing around the move. The lift came from a theme across cybersecurity: the U.S. National Security Agen"
     }
    ],
    "quartalszahlen": null
