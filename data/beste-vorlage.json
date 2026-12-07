@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-06-abends",
- "datum": "2026-12-06",
- "slot": "abends",
- "erstellt": "2026-12-06T17:40:40.221Z",
+ "id": "b-2026-12-07-morgens",
+ "datum": "2026-12-07",
+ "slot": "morgens",
+ "erstellt": "2026-12-07T05:40:43.942Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18,10 +18,10 @@
  "methode": {
   "text": "Aktien und ETFs gemischt (typ a = Aktie, e = ETF). Rangliste nach risikobereinigtem Kursanstieg (Anstieg geteilt durch normale Schwankung) plus Trend, abzüglich Überhitzung (RSI über 75). rechenRang 1 = beste Punktzahl.",
   "test": {
-   "d": "2026-12-06",
+   "d": "2026-12-07",
    "version": 1,
    "k": "[0.15000000000000002,0.26375,0.3968378704429121]",
-   "von": "2025-12-06",
+   "von": "2025-12-07",
    "werte": 234,
    "h": {
     "3": {
@@ -764,7 +764,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -1331,7 +1331,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -1991,7 +1991,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -2531,7 +2531,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -3098,7 +3098,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -3665,7 +3665,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -4325,7 +4325,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -4865,7 +4865,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -5432,7 +5432,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -6119,7 +6119,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -6803,7 +6803,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -7370,7 +7370,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -7910,7 +7910,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -8450,7 +8450,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -9137,7 +9137,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -9811,7 +9811,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -10498,7 +10498,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -11138,7 +11138,7 @@
      "fenster": {
       "t": "15:40",
       "bis": "15:55",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796654400000
      },
@@ -11678,7 +11678,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -12227,7 +12227,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -12365,7 +12365,7 @@
      "fenster": {
       "t": "09:30",
       "bis": "10:00",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796632200000
      },
@@ -12927,7 +12927,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -13467,7 +13467,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -14149,7 +14149,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -14684,7 +14684,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -15366,7 +15366,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -16021,7 +16021,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -16703,7 +16703,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -17390,7 +17390,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796630400000
      },
@@ -17925,7 +17925,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "morgen",
+      "tag": "heute",
       "jetzt": false,
       "start": 1796653800000
      },
@@ -17973,6 +17973,20 @@
   "ZS": {
    "meldungen": [
     {
+     "t": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
+     "u": "https://finnhub.io/api/news?id=3d11a1b2cd34afdf73a611dd3bf400c950759e7120b32932871d3b5801d9df27",
+     "q": "Yahoo",
+     "d": "2026-12-07",
+     "z": "Zscaler (NasdaqGS: ZS) introduced AI Guard, a real-time audio inspection tool for enterprise AI security. The product uses NVIDIA Nemotron 3.5 ASR to transcribe and inspect audio streams directly on Zscaler's platform. AI Guard targets emer"
+    },
+    {
+     "t": "Wedbush Just Added CrowdStrike to Its Best Ideas List. What This Means for CRWD Stock.",
+     "u": "https://finnhub.io/api/news?id=e861985b0f056036e771c99fe236bb501b0f5b8e4a743efc0a8bc7a3be5eed8f",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Wedbush just added CrowdStrike to its Best Ideas List, treating the recent pullback as an entry point."
+    },
+    {
      "t": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
      "u": "https://finnhub.io/api/news?id=298b325c8a63838e58a8c3a4daab1e7b17eb59fc104b069e41dbc4632f2e9281",
      "q": "Yahoo",
@@ -17992,20 +18006,6 @@
      "q": "Benzinga",
      "d": "2026-12-05",
      "z": "AI breakthroughs prompted an urgent NSA warning on post-quantum encryption, pushing tech giants and federal agencies to accelerate security upgrades."
-    },
-    {
-     "t": "Baird Just Downgraded Zscaler With a $285 Target, and It’s Not About the Business",
-     "u": "https://finnhub.io/api/news?id=e70edf157b61ed4438e107c55133bd40e4207f1595acc01ef6347014ed85a827",
-     "q": "Yahoo",
-     "d": "2026-12-05",
-     "z": "Key TakeawaysBaird downgraded Zscaler to Neutral from Outperform and kept its $285 price target, 4% below Friday’s $296. 94 close."
-    },
-    {
-     "t": "Could Your Browser's Encryption Be at Risk? Google, Mozilla Accelerate Security Changes After NSA Warning",
-     "u": "https://finnhub.io/api/news?id=b469acf9b8b1aa3f00720a9844bbc2558fffc205071e9163dd9cb267a268a97e",
-     "q": "Benzinga",
-     "d": "2026-12-04",
-     "z": "Alphabet and Mozilla are accelerating changes to the encryption technologies used by their browsers amid rising concerns."
     }
    ],
    "quartalszahlen": null
@@ -18046,6 +18046,13 @@
   "BIIB": {
    "meldungen": [
     {
+     "t": "Royalty Pharma (RPRX) Stock Looks Expensive After Its 174% Run",
+     "u": "https://finnhub.io/api/news?id=795db80e98bc073fb04c6c437b1b7b8ae79d060c58bfc73b80b70ad2bcd6bc6c",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Royalty Pharma has delivered a strong multi year share price run, which puts fresh attention on whether the current valuation lines up with the earnings the business is generating from its portfolio of drug royalties. With investors also di"
+    },
+    {
      "t": "Biogen (BIIB) Stock Sees Modest Fair Value Lift After Litifilimab Driven Analyst Revisions",
      "u": "https://finnhub.io/api/news?id=307bcc876947798a173257e0bad1d6f6b813dcac786d15a81d0fb6bd8ae30d58",
      "q": "Yahoo",
@@ -18072,19 +18079,33 @@
      "q": "Yahoo",
      "d": "2026-12-05",
      "z": "Biogen (BIIB) is back in the spotlight after strong Phase 3 results for its experimental lupus drug litifilimab in cutaneous lupus erythematosus, which met key goals and received FDA Breakthrough Therapy Designation. The litifilimab update "
-    },
-    {
-     "t": "Should I Buy Biogen Stock At Its Past-Year High?",
-     "u": "https://finnhub.io/api/news?id=675ca8180d4f7292378c1bfbc0fa8c442415ee9be92b303488e9399d78dc75ac",
-     "q": "Yahoo",
-     "d": "2026-12-04",
-     "z": "If you've watched Biogen climb all year and wondered whether it's too late to buy, Thursday made the question sharper. The stock jumped about 19% in a single day after Biogen reported results from three late-stage lupus studies, and finishe"
     }
    ],
    "quartalszahlen": null
   },
   "NET": {
    "meldungen": [
+    {
+     "t": "3 Growth Stocks With Revenue Growth Up To 26%",
+     "u": "https://finnhub.io/api/news?id=0467a23e02dfd4ed28f03e31d1ddd14b55d1b4d5d45a5916ad9683f33a60e51a",
+     "q": "Yahoo",
+     "d": "2026-12-07",
+     "z": "Inflation is still biting and central banks from the US Federal Reserve to the ECB are preparing or considering more rate hikes, which keeps pressure on weaker balance sheets. Stronger businesses with healthy finances and rapidly improving "
+    },
+    {
+     "t": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk",
+     "u": "https://finnhub.io/api/news?id=88b0e899e37ac9843ead643341eacea1ca5fdd0d0bdb8edc5f1d698fc2da8a23",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Key TakeawaysBitcoin fell below $41,000 early Saturday, its lowest price since January 2024, and Strategy and Coinbase both closed Friday at 52-week lows. AI labs and companies like Cloudflare can move their own systems to new encryption wh"
+    },
+    {
+     "t": "Cloudflare CEO: The Post-Quantum Shift Is “No Longer a Drill.” That Puts Cloudflare Ahead",
+     "u": "https://finnhub.io/api/news?id=8a9bc2971ed1cc56aaa9ab14d2c3d6c0956714e5ff72d4575440530c5bd699ba",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Key TakeawaysCloudflare (NET) surged 13. 2% on December 3 after a U."
+    },
     {
      "t": "Apple, Google and Microsoft issue a rare warning on encryption",
      "u": "https://finnhub.io/api/news?id=238fc1b238cf6ae048f4307d3a6f3a96c36facd125fd09bc72cf2a1a02890ce9",
@@ -18098,27 +18119,6 @@
      "q": "Yahoo",
      "d": "2026-12-05",
      "z": "Cathie Wood addresses the potential of quantum and AI risks to Bitcoin."
-    },
-    {
-     "t": "Why Is Cloudflare (NET) Taking A Bigger Role In US Cyber Defense?",
-     "u": "https://finnhub.io/api/news?id=1283a4875806a40e44bf179b04637b1594070b63e54f45fffa75c23c458fdc34",
-     "q": "Yahoo",
-     "d": "2026-12-05",
-     "z": "Cloudflare (NYSE: NET) joined the federal Resilient SI program to help shield US critical infrastructure from AI-driven cyber attacks. The company is working alongside US cyber authorities and major tech groups on an urgent push for post qu"
-    },
-    {
-     "t": "Anthropic, OpenAI Fast-Track Shift to Quantum-Safe Encryption After AI Tests Uncover Flaws",
-     "u": "https://finnhub.io/api/news?id=0f20416923743afacb500823c04a34bf62aad8e61a4390df6882cf3c87dced3e",
-     "q": "Benzinga",
-     "d": "2026-12-05",
-     "z": "OpenAI and Anthropic are accelerating encryption upgrades, moving critical systems to stronger security standards by the first half of 2027."
-    },
-    {
-     "t": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
-     "u": "https://finnhub.io/api/news?id=b337604081176b0f140289a2daa5bb238d501c3b98cc8b875d265201aec1e3b2",
-     "q": "Yahoo",
-     "d": "2026-12-05",
-     "z": "Bitcoin (CRYPTO: $BTC) fell as low as $40,906.74 early Saturday, before recovering to trade back above $42,000. The..."
     }
    ],
    "quartalszahlen": null
@@ -18199,6 +18199,20 @@
   "DIS": {
    "meldungen": [
     {
+     "t": "‘Hunger Games’ Tops the Box Office Again as Hollywood Closes In on $10 Billion Record",
+     "u": "https://finnhub.io/api/news?id=8a275dbc44344b22729c0407899e42c8f4da0cb0ce5cbf2f8df71fa31c77b0e9",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Lionsgate’s latest movie in the Hunger Games franchise thrashed two offerings from Comcast Universal Pictures—Focker In-Law and Violent Night 2."
+    },
+    {
+     "t": "Walt Disney (DIS) Locked In A Permanent AI License For $20 Million",
+     "u": "https://finnhub.io/api/news?id=3dbb1a2e130044eea42491f0aa3bd5cf3b7d8aa743e990a837364ee2cb5bbab7",
+     "q": "Yahoo",
+     "d": "2026-12-06",
+     "z": "Walt Disney (NYSE:DIS) has secured a permanent, nonexclusive license to use Character.AI intellectual property through that firm's bankruptcy auction. The license covers Character.AI technology and related assets, giving Disney rights to de"
+    },
+    {
      "t": "Netflix Is Down 36% This Year and Looks Cheap. Is a $2.8 Billion One-Time Fee Hiding the Real Picture?",
      "u": "https://finnhub.io/api/news?id=b49a9d59e8e35702e264cccc969f9410df279df66316a2397ddba175826510f5",
      "q": "Yahoo",
@@ -18218,20 +18232,6 @@
      "q": "Yahoo",
      "d": "2026-12-05",
      "z": "Disney went four years without paying shareholders a dime, then restarted and kept raising. Free cash flow looks healthy, but billions in buybacks and a massive parks buildout compete for the same dollars. Which spending gives way first if "
-    },
-    {
-     "t": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More",
-     "u": "https://finnhub.io/api/news?id=cf8a54c60778d74d17be762c6dc0cef627f6d5d3a672170b8802c4119402a72e",
-     "q": "Benzinga",
-     "d": "2026-12-05",
-     "z": "Trump introduces new electricity cost requirements for AI data centers and Bitcoin miners, while his AI task force sets safety and compliance deadlines for Big Tech."
-    },
-    {
-     "t": "Disney Has Ripped 23% in a Year. Josh Brown Expects Avengers to Be “Gigantic.” Is It Too Late to Buy?",
-     "u": "https://finnhub.io/api/news?id=0ec77ffa84e0fdde36198bab3dbaa5dac1028fc8445d1dd366cf539fb03db689",
-     "q": "Yahoo",
-     "d": "2026-12-05",
-     "z": "Key TakeawaysDisney stock is up 23% in the past year as fiscal 2026 adjusted EPS rose 18% and streaming operating income nearly doubled. Disney’s parks profit grew 20% in its fiscal fourth quarter, helped by an extra week, while profit at U"
     }
    ],
    "quartalszahlen": null
@@ -18265,13 +18265,6 @@
      "q": "Benzinga",
      "d": "2026-12-01",
      "z": ""
-    },
-    {
-     "t": "Teledyne to Participate in the UBS and Goldman Sachs Industrials Conferences",
-     "u": "https://finnhub.io/api/news?id=c33cc0daf9626da3acda3db1de0890c36107ffad7199be43e0d2a219f224847a",
-     "q": "Yahoo",
-     "d": "2026-11-30",
-     "z": "THOUSAND OAKS, Calif., November 30, 2026--Teledyne Technologies Incorporated (NYSE:TDY) today announced that Jason VanWees, Vice Chairman, and Mary Grace DeForest Berg, Vice President, Investor Relations and Mergers & Acquisitions, will hol"
     }
    ],
    "quartalszahlen": null
