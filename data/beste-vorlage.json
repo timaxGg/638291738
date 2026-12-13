@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-13-mittags",
+ "id": "b-2026-12-13-abends",
  "datum": "2026-12-13",
- "slot": "mittags",
- "erstellt": "2026-12-13T11:40:45.932Z",
+ "slot": "abends",
+ "erstellt": "2026-12-13T17:40:44.506Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -17507,6 +17507,13 @@
      "z": "Key TakeawaysJefferies upgraded Cloudflare to Buy from Hold on Dec. 11 and raised its price target to $500 from $315, 62% above the last close."
     },
     {
+     "t": "Palo Alto & CrowdStrike Stocks Are Soaring on AI Cyber Fears: Here’s Why Cramer & Burry Aren’t Buying",
+     "u": "https://finnhub.io/api/news?id=27fe876aa2cc3e59c513dc019510c81dcee82d3cfb36d33f00b747b8855d83c4",
+     "q": "Benzinga",
+     "d": "2026-12-12",
+     "z": "Palo Alto Networks and CrowdStrike stocks are soaring amid the rising AI cyber fears, but Jim Cramer and Michael Burry are not buying"
+    },
+    {
      "t": "AI Supervision “Could Be Bigger Than Cybersecurity,” Says Palo Alto’s CEO. Michael Burry Is Short. Who’s Right?",
      "u": "https://finnhub.io/api/news?id=3329a775c571bf15ea19210e8f3725bfcc2e850b92d4a7fdc7cda169a06768f1",
      "q": "Yahoo",
@@ -17526,13 +17533,6 @@
      "q": "Yahoo",
      "d": "2026-12-12",
      "z": "Cybersecurity demand is surging, AI threats are driving budgets, and Wall Street keeps raising targets. So why is Cramer's Investing Club quietly selling shares of two of the sector's biggest winners while a pending mega-deal shifts its loy"
-    },
-    {
-     "t": "Palo Alto’s CEO Sees “$1 Trillion Tech Debt” Paid Down in the Next Few Years. Michael Burry Is Short. Who’s Right?",
-     "u": "https://finnhub.io/api/news?id=29c93edcbd98699ed2b0f9353948dbfe09ecb0f5aeb5fdd815f93f425a1fe92b",
-     "q": "Yahoo",
-     "d": "2026-12-12",
-     "z": "Key TakeawaysCEO Nikesh Arora expects $1 trillion of tech debt to be paid over the next few years. Revenue grew 39% last quarter, but adjusted EPS rose 13% as stock-paid deals added shares."
     }
    ],
    "quartalszahlen": null
@@ -17632,6 +17632,20 @@
   "DIS": {
    "meldungen": [
     {
+     "t": "Wall Street Week Ahead",
+     "u": "https://finnhub.io/api/news?id=3a78ef9c8ceaa10a20910307b5596aa21141bd78c45001e333d24b97dfb4e956",
+     "q": "SeekingAlpha",
+     "d": "2026-12-13",
+     "z": "Wall Street's week ahead features Anthropic's IPO quiet period ending Monday, opening analyst coverage, and a block of 303M shares coming off."
+    },
+    {
+     "t": "Ted Cruz Sounds Alarm on College Sports Bill After House Setback: 'May Never Be Another Chance'",
+     "u": "https://finnhub.io/api/news?id=2436ef6ad8697362abaa006ff571aa8c945c3f0049118d720f529fd9222e6352",
+     "q": "Benzinga",
+     "d": "2026-12-13",
+     "z": "Ted Cruz urges House passage of college sports bill, warning delays could threaten athlete compensation and university athletic programs."
+    },
+    {
      "t": "Disney Is Up 21% in a Year. Morgan Stanley Sees More Upside",
      "u": "https://finnhub.io/api/news?id=6bdd20dcad267dfe06128d70bfb49ca95d419e320c2f9a58f76ca23bab198aca",
      "q": "Yahoo",
@@ -17651,20 +17665,6 @@
      "q": "SeekingAlpha",
      "d": "2026-12-11",
      "z": "The bull case for Netflix, Inc.: Q4 top-10 viewing hours fell 23%, but international regions contribute over 56% of revenue; valuation is 15x cash flow."
-    },
-    {
-     "t": "Disney Eyes Lucrative Growth Opportunity Beyond Streaming",
-     "u": "https://finnhub.io/api/news?id=d53208bfc80ba911609ca4a1d02654a9707721c319341d7c45d2d13a7f81226f",
-     "q": "Yahoo",
-     "d": "2026-12-11",
-     "z": "The entertainment giant is looking beyond its traditional playbook."
-    },
-    {
-     "t": "'AI Trade' Dead? Where Smart Money Is Moving Now",
-     "u": "https://finnhub.io/api/news?id=95cbe782ee56404723d550a0282a62b6b94df4d9336b51e07b0d9e39c31b7fe9",
-     "q": "SeekingAlpha",
-     "d": "2026-12-11",
-     "z": "Tom Hayes, Founder-Chairman of Great Hill Capital, and Jonathan Hoenig, Portfolio Manager, Capitalistpig Asset Management, discuss the market landscape and opportunities beyond the AI trade."
     }
    ],
    "quartalszahlen": null
@@ -18129,6 +18129,13 @@
   "CBOE": {
    "meldungen": [
     {
+     "t": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
+     "u": "https://finnhub.io/api/news?id=c402602fab397d8a36bb809e43b10176601762be5497fc8794839c72d09061fe",
+     "q": "SeekingAlpha",
+     "d": "2026-12-13",
+     "z": "The bull case for 65 Dividend Contenders: 63 rank investment grade, while 37 trade more than 3% below consensus fair value."
+    },
+    {
      "t": "3 Defensive Stocks With At Least 25% Return On Equity",
      "u": "https://finnhub.io/api/news?id=4137475dcf9de9c3a0c62ff53929ddfbf070097f52d9c8c2bcba00420be60bab",
      "q": "Yahoo",
@@ -18155,19 +18162,19 @@
      "q": "Yahoo",
      "d": "2026-12-11",
      "z": "We recently published 10 Best Exchange, Brokerage, and Financial Market Stocks to Buy as 23-Hour Trading Begins, and Cboe Global Markets, Inc. (NASDAQ:CBOE) ranked 10th on that list. At three o’clock on a Tuesday morning in New York, the Am"
-    },
-    {
-     "t": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-     "u": "https://finnhub.io/api/news?id=b446ba93136310af6e934d57afb270f0f211c6115e31edc4a9922719e05fa2a5",
-     "q": "CNBC",
-     "d": "2026-12-10",
-     "z": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch."
     }
    ],
    "quartalszahlen": null
   },
   "MAR": {
    "meldungen": [
+    {
+     "t": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
+     "u": "https://finnhub.io/api/news?id=edec619a0149e3307cb5f5200cfd6a6cdd43886db571768d31cae6b4b517ceef",
+     "q": "Yahoo",
+     "d": "2026-12-13",
+     "z": "Marriott, Hilton, and Choice Hotels put their names on thousands of buildings they barely own, and the cash keeps piling up. One of them has a dividend with surprisingly thin cover, and one carries debt that should make retirees pause."
+    },
     {
      "t": "Marriott International (MAR) Maps Out 2027 Luxury Openings Across The Caribbean And Latin America",
      "u": "https://finnhub.io/api/news?id=c6bf4d85fb4e377ae4200d4e99a9d9795088fdffbb3c5160f37258b4b0fc1148",
@@ -18195,13 +18202,6 @@
      "q": "Yahoo",
      "d": "2026-12-09",
      "z": "The timeshare operator raised its 2026 outlook and is using private concerts, cruises, and other events to sell more to existing owners."
-    },
-    {
-     "t": "Marriott Vacations' growth outlook suggests its recovery has further to run, Jefferies says",
-     "u": "https://finnhub.io/api/news?id=2ddc99faef8a4cc2610244d6deb690930ed5c47ded10d548ddd26a0f0fe7882b",
-     "q": "Yahoo",
-     "d": "2026-12-09",
-     "z": "Marriott Vacations Worldwide's (NYSC:VAC) better-than-expected long-term outlook should be enough to push its shares higher, Jefferies says. The timeshare operator guided to double-digit compound annual growth in adjusted EBITDA, or earning"
     }
    ],
    "quartalszahlen": null
