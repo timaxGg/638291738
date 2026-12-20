@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-20-morgens",
+ "id": "b-2026-12-20-mittags",
  "datum": "2026-12-20",
- "slot": "morgens",
- "erstellt": "2026-12-20T05:40:51.687Z",
+ "slot": "mittags",
+ "erstellt": "2026-12-20T11:40:46.368Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18277,6 +18277,20 @@
   "IBM": {
    "meldungen": [
     {
+     "t": "IBM Stock Is Up About 21% in a Month. Here's My Take on It Now.",
+     "u": "https://finnhub.io/api/news?id=feb0a312b958eee706ec200e2a4836e0e5549e388d1c2e82f566681611a86f50",
+     "q": "Yahoo",
+     "d": "2026-12-20",
+     "z": "The tech giant's new quantum forecast is a lot smaller than it sounds."
+    },
+    {
+     "t": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
+     "u": "https://finnhub.io/api/news?id=edcc489045cb4aafc94ef637c6bb9008547b0e5fa94eb02b8ce367288a228df6",
+     "q": "Yahoo",
+     "d": "2026-12-20",
+     "z": "IBM's revenue consistently tops ServiceNow's, while ServiceNow's sales climbed faster, a contrast worth a closer look."
+    },
+    {
      "t": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti?",
      "u": "https://finnhub.io/api/news?id=1e144e102e1782d4896b657983175a0017ed3d77f60dd232a899ef89a58a9a71",
      "q": "Yahoo",
@@ -18296,20 +18310,6 @@
      "q": "Yahoo",
      "d": "2026-12-18",
      "z": "Rising aircraft production, digital thread engineering and stricter compliance and traceability requirements are driving adoption of configuration management platforms, with North America the largest region.Dublin, Dec. 18, 2026 (GLOBE NEWS"
-    },
-    {
-     "t": "GCC App Analytics Market Forecast to Grow from $238.25 Million (2025) to $1.43 Billion by 2034, Profiling Adobe, Amplitude, IBM & 4 Other Key Players",
-     "u": "https://finnhub.io/api/news?id=a582161198e10451996431b52c55e808f6eafa2c7640b67563d7e1491f32b1cf",
-     "q": "Yahoo",
-     "d": "2026-12-18",
-     "z": "Near-universal internet access, government digitalization programs and mobile-first banking, retail and travel services are driving demand for user, revenue and crash analytics across the GCC.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"GCC A"
-    },
-    {
-     "t": "Dow Jones Top Gainers in Today's US Session: Cisco Systems Leads",
-     "u": "https://finnhub.io/api/news?id=16281d6523e603d0c1bee5d51f1abed1525a2e6bc4e68d8c815523bc03d61de5",
-     "q": "ChartMill",
-     "d": "2026-12-18",
-     "z": "Dow Jones top gainers in today's US session: Cisco Systems rose 4.83% to lead, with Microsoft, IBM, Apple, Amazon, Honeywell, Boeing, 3M and Walt Disney also higher."
     }
    ],
    "quartalszahlen": "2027-01-26"
