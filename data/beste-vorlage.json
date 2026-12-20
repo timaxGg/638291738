@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-20-mittags",
+ "id": "b-2026-12-20-abends",
  "datum": "2026-12-20",
- "slot": "mittags",
- "erstellt": "2026-12-20T11:40:46.368Z",
+ "slot": "abends",
+ "erstellt": "2026-12-20T17:40:46.241Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18371,18 +18371,18 @@
      "z": "Leonardo steigert die Aufträge in den ersten neun Monaten 2026 um 28 %. Der italienische Konzern setzt auf Verteidigung, Luft- und Raumfahrt, Drohnen und neue Industriepartnerschaften; der Kauf der Iveco-Defense-Sparte stärkt seine Position"
     },
     {
-     "t": "NATO-Auftrag für Spezialkräfte treibt Aktien von Thales und Leonardo an",
-     "u": "https://de.finance.yahoo.com/nachrichten/thales-leonardo-aktien-steigen-nato-114129703.html?.tsrc=rss",
-     "q": "Yahoo Finanzen",
-     "d": "2026-07-06",
-     "z": "Investing.com – Die Aktien von Thales und Leonardo legten am Montag zu. Zuvor war bekannt geworden, dass ein von den beiden Rüstungsunternehmen angeführtes Konsortium von der NATO Communications and Information Agency (NCIA) den Zuschlag fü"
-    },
-    {
      "t": "Kuwaits Marine: Leonardo rüstet neue Patrouillenboote aus, Italiens Präsenz im Golf wächst",
      "u": "https://de.euronews.com/2026/05/22/kuwaits-marine-leonardo-rustet-neue-patrouillenboote-aus-italiens-prasenz-im-golf-wachst?utm_source=yahoo&amp;utm_campaign=feeds_business_articles_2024&amp;utm_medium=referral&amp;.tsrc=rss",
      "q": "Yahoo Finanzen",
      "d": "2026-05-23",
      "z": "Eine italienische Unternehmensgruppe schließt mit Abu Dhabi Ship Building einen Vertrag über 320 Millionen Euro für OPV-FALAJ-3-Kampfsysteme für Kuwait. Italiens wirtschaftlicher und militärischer Einfluss im Persischen Golf wächst.View on "
+    },
+    {
+     "t": "NATO-Auftrag für Spezialkräfte treibt Aktien von Thales und Leonardo an",
+     "u": "https://de.finance.yahoo.com/nachrichten/thales-leonardo-aktien-steigen-nato-114129703.html?.tsrc=rss",
+     "q": "Yahoo Finanzen",
+     "d": "2026-07-06",
+     "z": "Investing.com – Die Aktien von Thales und Leonardo legten am Montag zu. Zuvor war bekannt geworden, dass ein von den beiden Rüstungsunternehmen angeführtes Konsortium von der NATO Communications and Information Agency (NCIA) den Zuschlag fü"
     }
    ],
    "quartalszahlen": null
@@ -18536,6 +18536,13 @@
   "FTNT": {
    "meldungen": [
     {
+     "t": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+     "u": "https://finnhub.io/api/news?id=f5ab423b8e29cfc4ee3734c6b3f2e7031f4408e74f733f01e3a15d63d22fa0a9",
+     "q": "Yahoo",
+     "d": "2026-12-20",
+     "z": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones."
+    },
+    {
      "t": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
      "u": "https://finnhub.io/api/news?id=758a0a3b9c32e43ce7c718dd2258055ccb1054dc069b1fe6082ab7e9b0ecb718",
      "q": "Yahoo",
@@ -18561,13 +18568,6 @@
      "u": "https://finnhub.io/api/news?id=2bd1c7959f391eaddad06151c0e259db9a76baaeb72103b844b40fdd6bfe6c49",
      "q": "Yahoo",
      "d": "2026-12-19",
-     "z": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones."
-    },
-    {
-     "t": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-     "u": "https://finnhub.io/api/news?id=a224fd4108f5b020b3c89578d92c3787f96c1b7be2ac5b5b4b06f662e310509c",
-     "q": "Yahoo",
-     "d": "2026-12-18",
      "z": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones."
     }
    ],
@@ -18835,6 +18835,20 @@
   "DIS": {
    "meldungen": [
     {
+     "t": "2 Beaten-Down Consumer Growth Stocks to Buy Before 2027",
+     "u": "https://finnhub.io/api/news?id=08e9d7722374350a104b83cbefacd92f5fa46d0495306dd218d9fd038117079d",
+     "q": "Yahoo",
+     "d": "2026-12-20",
+     "z": "These top stocks have catalysts lined up for 2027 that the market may not be fully pricing in."
+    },
+    {
+     "t": "Wall Street Week Ahead",
+     "u": "https://finnhub.io/api/news?id=d0bcd4a61278df4eb999c68a9ca978d835443d1cac9cba352f562af37e1a1a32",
+     "q": "SeekingAlpha",
+     "d": "2026-12-20",
+     "z": "Investors face a holiday-shortened week with November core PCE data due Wednesday, a potentially historic SpaceX launch and Nasdaq 100 changes."
+    },
+    {
      "t": "Disney Stock: Can Avengers: Doomsday Break the Opening Weekend Record?",
      "u": "https://finnhub.io/api/news?id=b40758e6c30301812be2d6dca8b5360222624affc920d570c7d383fda1cef393",
      "q": "Yahoo",
@@ -18854,20 +18868,6 @@
      "q": "CNBC",
      "d": "2026-12-19",
      "z": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine."
-    },
-    {
-     "t": "Walt Disney (DIS) Expands Shanghai Disney Resort Digital Push With New China Partnership",
-     "u": "https://finnhub.io/api/news?id=188be3d7b148da0a594e1e54653d5f995d0e94df3dab2fde90494447d9edd59a",
-     "q": "Yahoo",
-     "d": "2026-12-19",
-     "z": "Walt Disney (NYSE:DIS) and Ant Group agreed a multi-year partnership focused on digital services at Shanghai Disney Resort. The alliance involves Walt Disney Company China, Shanghai Disney Resort and Ant Group’s Alipay platform to integrate"
-    },
-    {
-     "t": "Wall Street raises alarm over Disney's $400 million Marvel bet",
-     "u": "https://finnhub.io/api/news?id=eefbacc0e2aad3c76717c3d47d0d3823f4d18c9a8c38edf735c299d326520cb6",
-     "q": "Yahoo",
-     "d": "2026-12-19",
-     "z": "Despite a record-breaking preview night, disappointing reviews for “Avengers: Doomsday” have sparked concerns about Marvel’s future."
     }
    ],
    "quartalszahlen": null
