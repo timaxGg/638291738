@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-25-mittags",
+ "id": "b-2026-12-25-abends",
  "datum": "2026-12-25",
- "slot": "mittags",
- "erstellt": "2026-12-25T11:40:59.338Z",
+ "slot": "abends",
+ "erstellt": "2026-12-25T17:40:58.467Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -3666,64 +3666,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:55",
-       203.815
-      ],
-      [
-       "17:10",
-       202.92
-      ],
-      [
-       "17:25",
-       202.5595
-      ],
-      [
-       "17:40",
-       202.445
-      ],
-      [
-       "17:55",
-       202.265
-      ],
-      [
-       "18:10",
-       202.23
-      ],
-      [
-       "18:25",
-       202.4911
-      ],
-      [
-       "18:40",
-       201.62
-      ],
-      [
-       "18:55",
-       202.22
-      ],
-      [
-       "19:50",
-       202.9705
-      ],
-      [
-       "21:15",
-       202.63
-      ],
-      [
-       "22:20",
-       202.75
-      ],
-      [
-       "22:20",
-       202.75
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 6
@@ -4286,56 +4233,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:45",
-       227.02
-      ],
-      [
-       "17:00",
-       226.72
-      ],
-      [
-       "17:15",
-       227.23
-      ],
-      [
-       "17:30",
-       227.48
-      ],
-      [
-       "17:45",
-       227.05
-      ],
-      [
-       "18:00",
-       227.28
-      ],
-      [
-       "18:15",
-       227.27
-      ],
-      [
-       "18:30",
-       227.29
-      ],
-      [
-       "18:45",
-       227.005
-      ],
-      [
-       "19:00",
-       227.05
-      ],
-      [
-       "19:00",
-       227.05
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 7
@@ -5545,87 +5447,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
      "heute": [
-      [
-       "16:50",
-       502.76
-      ],
-      [
-       "17:05",
-       501.755
-      ],
-      [
-       "17:20",
-       502.53
-      ],
-      [
-       "17:35",
-       501.16
-      ],
-      [
-       "17:50",
-       500.86
-      ],
-      [
-       "18:05",
-       501.225
-      ],
-      [
-       "18:20",
-       499.93
-      ],
-      [
-       "18:35",
-       498.74
-      ],
-      [
-       "18:50",
-       500.855
-      ],
-      [
-       "19:05",
-       501.3
-      ],
-      [
-       "19:20",
-       501.633
-      ],
-      [
-       "19:40",
-       502.25
-      ],
-      [
-       "20:10",
-       501.79
-      ],
-      [
-       "20:35",
-       502.17
-      ],
-      [
-       "20:55",
-       501.5704
-      ],
-      [
-       "21:10",
-       501.45
-      ],
-      [
-       "21:35",
-       501.8
-      ],
-      [
-       "21:55",
-       501.9
-      ],
-      [
-       "22:40",
-       501.5
-      ],
       [
        "22:55",
        502.5001
@@ -6184,76 +6010,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:45",
-       181.66
-      ],
-      [
-       "17:00",
-       181.66
-      ],
-      [
-       "17:15",
-       181.66
-      ],
-      [
-       "17:30",
-       182.2
-      ],
-      [
-       "17:45",
-       181.935
-      ],
-      [
-       "18:00",
-       181.72
-      ],
-      [
-       "18:15",
-       181.075
-      ],
-      [
-       "18:30",
-       180.915
-      ],
-      [
-       "18:45",
-       180.53
-      ],
-      [
-       "19:00",
-       180.19
-      ],
-      [
-       "19:25",
-       179.0878
-      ],
-      [
-       "20:10",
-       180.0094
-      ],
-      [
-       "20:40",
-       179.5024
-      ],
-      [
-       "21:40",
-       179.6
-      ],
-      [
-       "22:10",
-       179.2683
-      ],
-      [
-       "22:13",
-       179.2683
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 10
@@ -9448,52 +9209,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:55",
-       783.4599
-      ],
-      [
-       "17:10",
-       780.43
-      ],
-      [
-       "17:25",
-       781.82
-      ],
-      [
-       "17:40",
-       782.381
-      ],
-      [
-       "17:55",
-       781.11
-      ],
-      [
-       "18:10",
-       781.81
-      ],
-      [
-       "18:25",
-       782.675
-      ],
-      [
-       "18:40",
-       781.22
-      ],
-      [
-       "18:55",
-       784.1
-      ],
-      [
-       "19:00",
-       783.73
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -1,
     "rechenRang": 5
@@ -10029,68 +9749,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:50",
-       77.39
-      ],
-      [
-       "17:05",
-       77.58
-      ],
-      [
-       "17:20",
-       77.6506
-      ],
-      [
-       "17:35",
-       77.56
-      ],
-      [
-       "17:50",
-       77.5
-      ],
-      [
-       "18:05",
-       77.71
-      ],
-      [
-       "18:20",
-       77.735
-      ],
-      [
-       "18:35",
-       77.77
-      ],
-      [
-       "19:05",
-       77.68
-      ],
-      [
-       "19:20",
-       77.75
-      ],
-      [
-       "19:40",
-       77.6536
-      ],
-      [
-       "20:30",
-       77.42
-      ],
-      [
-       "21:05",
-       77.58
-      ],
-      [
-       "22:36",
-       77.5892
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": -0.6,
     "rechenRang": 6
@@ -11313,56 +10976,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:45",
-       227.02
-      ],
-      [
-       "17:00",
-       226.72
-      ],
-      [
-       "17:15",
-       227.23
-      ],
-      [
-       "17:30",
-       227.48
-      ],
-      [
-       "17:45",
-       227.05
-      ],
-      [
-       "18:00",
-       227.28
-      ],
-      [
-       "18:15",
-       227.27
-      ],
-      [
-       "18:30",
-       227.29
-      ],
-      [
-       "18:45",
-       227.005
-      ],
-      [
-       "19:00",
-       227.05
-      ],
-      [
-       "19:00",
-       227.05
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 8
@@ -12594,48 +12212,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:55",
-       566.99
-      ],
-      [
-       "17:10",
-       567.155
-      ],
-      [
-       "17:25",
-       566.99
-      ],
-      [
-       "17:40",
-       567.24
-      ],
-      [
-       "17:55",
-       567.59
-      ],
-      [
-       "18:10",
-       567.06
-      ],
-      [
-       "18:25",
-       567.69
-      ],
-      [
-       "18:40",
-       567
-      ],
-      [
-       "19:02",
-       568.7
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 10
@@ -13195,48 +12776,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:55",
-       566.99
-      ],
-      [
-       "17:10",
-       567.155
-      ],
-      [
-       "17:25",
-       566.99
-      ],
-      [
-       "17:40",
-       567.24
-      ],
-      [
-       "17:55",
-       567.59
-      ],
-      [
-       "18:10",
-       567.06
-      ],
-      [
-       "18:25",
-       567.69
-      ],
-      [
-       "18:40",
-       567
-      ],
-      [
-       "19:02",
-       568.7
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 1
@@ -15136,76 +14680,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
-     "heute": [
-      [
-       "16:45",
-       136.5201
-      ],
-      [
-       "17:00",
-       136.155
-      ],
-      [
-       "17:15",
-       136.355
-      ],
-      [
-       "17:30",
-       136.38
-      ],
-      [
-       "17:45",
-       136.1575
-      ],
-      [
-       "18:00",
-       136.225
-      ],
-      [
-       "18:15",
-       136.1937
-      ],
-      [
-       "18:30",
-       136.045
-      ],
-      [
-       "18:45",
-       136.04
-      ],
-      [
-       "19:00",
-       136.27
-      ],
-      [
-       "19:30",
-       136.19
-      ],
-      [
-       "19:45",
-       136.18
-      ],
-      [
-       "20:10",
-       136.19
-      ],
-      [
-       "20:40",
-       136.3
-      ],
-      [
-       "21:15",
-       136.36
-      ],
-      [
-       "22:14",
-       136.208
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 4
@@ -18436,83 +17915,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 28.12.",
       "jetzt": false,
-      "start": 1798209000000
+      "start": 1798468200000
      },
      "heute": [
-      [
-       "16:45",
-       587.65
-      ],
-      [
-       "17:00",
-       586.835
-      ],
-      [
-       "17:15",
-       586.995
-      ],
-      [
-       "17:30",
-       586.3735
-      ],
-      [
-       "17:45",
-       586.03
-      ],
-      [
-       "18:00",
-       587
-      ],
-      [
-       "18:15",
-       587.315
-      ],
-      [
-       "18:30",
-       587.02
-      ],
-      [
-       "18:45",
-       587.459
-      ],
-      [
-       "19:00",
-       588.4897
-      ],
-      [
-       "19:30",
-       587.9
-      ],
-      [
-       "19:45",
-       587.95
-      ],
-      [
-       "20:00",
-       587.98
-      ],
-      [
-       "20:15",
-       588.5
-      ],
-      [
-       "20:40",
-       587.743
-      ],
-      [
-       "21:00",
-       587.7598
-      ],
-      [
-       "21:25",
-       588.0003
-      ],
-      [
-       "22:15",
-       587.6368
-      ],
       [
        "22:50",
        588.25
@@ -19323,6 +18730,20 @@
   "FTNT": {
    "meldungen": [
     {
+     "t": "Cybersecurity Momentum Leaders Trade at Premium Multiples With Little Room for Error",
+     "u": "https://finnhub.io/api/news?id=7a680912533515e6c0c93d797fae70bd959948c52323831d14a8f3f58bfac635",
+     "q": "ChartMill",
+     "d": "2026-12-25",
+     "z": "Cybersecurity stocks lead on resilient spending and momentum, but premium valuations leave little room for execution misses and risk-appetite shifts."
+    },
+    {
+     "t": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
+     "u": "https://finnhub.io/api/news?id=87709de67038a76c311d6eef78f78501a8147429b790f8a53a1dec26f68f7195",
+     "q": "Yahoo",
+     "d": "2026-12-25",
+     "z": "Palo Alto Networks now outweighs five of software's biggest names combined, yet its profits look tiny next to theirs. Michael Burry is betting against it, analysts sit below the price, and holders face a tougher question than whether the bu"
+    },
+    {
      "t": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
      "u": "https://finnhub.io/api/news?id=c6c10bbf3665a6839988150c6ddd905a18b705421f2a828ff598e87703f8aa56",
      "q": "Yahoo",
@@ -19342,20 +18763,6 @@
      "q": "Yahoo",
      "d": "2026-12-24",
      "z": "Synopsys stock fell 10.7% on Tuesday, December 22, a day the S&P 500 dipped 0.4% and Cadence Design Systems, on Trefis's peer list for Synopsys, fell even more. The earnings calendar and S&P index releases showed nothing for Synopsys from D"
-    },
-    {
-     "t": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
-     "u": "https://finnhub.io/api/news?id=487c9e6729f5f4334beeb359aa270e9f3ade5e3daf2e0a20e1e6e2b0182d8e84",
-     "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could h"
-    },
-    {
-     "t": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
-     "u": "https://finnhub.io/api/news?id=87a2fe981da6a014ebd4c9a3aa63ee3964c6d1ec15b7b459359c7c86d0a40453",
-     "q": "Yahoo",
-     "d": "2026-12-23",
-     "z": "As these cybersecurity stocks reach new highs amid AI expansion, can their impressive growth prospects justify their elevated valuations?"
     }
    ],
    "quartalszahlen": "2027-02-03"
@@ -19415,39 +18822,39 @@
   "PANW": {
    "meldungen": [
     {
-     "t": "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
-     "u": "https://finnhub.io/api/news?id=b41362fe578035fc89afd29b404cf1bcf7c79c32f27b00d6a6df214f78641b77",
+     "t": "Wall Street Bulls Look Optimistic About Palo Alto (PANW): Should You Buy?",
+     "u": "https://finnhub.io/api/news?id=6986a5a88c753396a6f9db061ce4e77b2ef7a5cd6b07a117e972d879f512db14",
      "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "The updated analyst narrative on Palo Alto Networks centers on a modest fair value move from US$418.88 to US$436.18, signaling a slightly higher price target in the latest model. This shift comes as investors weigh NSA warnings about AI and"
+     "d": "2026-12-25",
+     "z": "According to the average brokerage recommendation (ABR), one should invest in Palo Alto (PANW). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic."
     },
     {
-     "t": "Yorkville Ives Spots a $1 Trillion Opening for Palo Alto Networks",
-     "u": "https://finnhub.io/api/news?id=0075a832acbec7260e854b2162fc1bad72741a78cd32dfd6274b7cf90c71dc4d",
-     "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "Dan Ives Sees Palo Alto Networks Riding a Huge Cybersecurity Wave"
+     "t": "Cybersecurity Momentum Leaders Trade at Premium Multiples With Little Room for Error",
+     "u": "https://finnhub.io/api/news?id=7a680912533515e6c0c93d797fae70bd959948c52323831d14a8f3f58bfac635",
+     "q": "ChartMill",
+     "d": "2026-12-25",
+     "z": "Cybersecurity stocks lead on resilient spending and momentum, but premium valuations leave little room for execution misses and risk-appetite shifts."
     },
     {
-     "t": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
-     "u": "https://finnhub.io/api/news?id=c6c10bbf3665a6839988150c6ddd905a18b705421f2a828ff598e87703f8aa56",
+     "t": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
+     "u": "https://finnhub.io/api/news?id=87709de67038a76c311d6eef78f78501a8147429b790f8a53a1dec26f68f7195",
      "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "Cybersecurity is emerging as a top investment theme heading into 2027 as investors bet AI-powered attacks will push businesses to spend more on defense."
+     "d": "2026-12-25",
+     "z": "Palo Alto Networks now outweighs five of software's biggest names combined, yet its profits look tiny next to theirs. Michael Burry is betting against it, analysts sit below the price, and holders face a tougher question than whether the bu"
     },
     {
-     "t": "Palo Alto Networks Takes AI Cybersecurity in New Direction",
-     "u": "https://finnhub.io/api/news?id=db5a83c745ecb6615cf0eb92192932b74e5e08941660045f761149dd201e147e",
+     "t": "“Like Y2K Every Single Day”: Cloudflare Gained 38% in a Month to a New High. Take Profits, or Buy More?",
+     "u": "https://finnhub.io/api/news?id=f16dcf38cd846959f98f43ed91fe3cb650c34ca454df693bffd5a9660674b623",
      "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "A growing AI threat could unlock fresh revenue opportunities."
+     "d": "2026-12-25",
+     "z": "Key TakeawaysCloudflare stock is up 38% in the past month to a new 52-week high, after a run of AI cyber warnings and a seven-year AI deal worth more than $8. 6 billion."
     },
     {
-     "t": "How Rare Is BlackBerry's Record Operating Margin?",
-     "u": "https://finnhub.io/api/news?id=9beb0d46498ea148ff23099612254fe7426247e76dd7c1f833b356ed31d94096",
+     "t": "1 Analyst Says Cybersecurity Is an \"AI Winner in Nearly Every Scenario.\"  Here Are 2 Top Picks for 2027.",
+     "u": "https://finnhub.io/api/news?id=fcd29ce33ae2202ccfaf1d29106b252fdabe32993247fa48979dcd772740f714",
      "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "One software company now keeps nearly 18 cents of every dollar it sells after paying the costs of running the business. That company is BlackBerry, and its operating margin over the twelve months to November 2026, reported on December 17, i"
+     "d": "2026-12-25",
+     "z": "AI is making cyberattacks easier to launch, and these two cybersecurity leaders stand to benefit."
     }
    ],
    "quartalszahlen": null
@@ -19483,11 +18890,11 @@
      "z": "Coatue just built a stake in Shopify worth more than a billion dollars, and the business keeps delivering. So why might retirement investors hesitate before following the fund into the trade?"
     },
     {
-     "t": "What Is George Soros Buying? 5 New Stocks From His Latest Filing",
-     "u": "https://finnhub.io/api/news?id=5dc95135fa4750d721c838e2d7b2c3ba5d5148a4d7db06b27d8592c1308eccd7",
-     "q": "Yahoo",
+     "t": "What's Going On With Shopify Stock Thursday?",
+     "u": "https://finnhub.io/api/news?id=17915461fe2f8eb3e0d1e74a9e19ede633676058141aa6ed215af69a61ccfaf4",
+     "q": "Benzinga",
      "d": "2026-12-24",
-     "z": "Soros Fund Management has evolved significantly since George Soros founded the Quantum Fund on his theory of reflexivity and global macro trading, a strategy that resulted in a staggering $1 billion single-day profit when he broke the Bank "
+     "z": "SHOP stock technicals show bullish momentum above 20- and 200-day SMAs, but pullback risk looms near $181 resistance."
     }
    ],
    "quartalszahlen": null
@@ -19634,6 +19041,13 @@
   "RBLX": {
    "meldungen": [
     {
+     "t": "Roblox: The Real Money Is In Game Discovery",
+     "u": "https://finnhub.io/api/news?id=e6c9b47e7838f6cc8e96d6ef756cfc576b35ea8bc85520d59e477fc37173a5e2",
+     "q": "SeekingAlpha",
+     "d": "2026-12-25",
+     "z": "The bull case for Roblox: cheaper AI game creation could boost discovery; a model assumes 25% annual bookings growth and a 22% free cash flow margin."
+    },
+    {
      "t": "Roblox Strikes $75 Million Texas Settlement, Faces Sweeping Child Safety Overhaul",
      "u": "https://finnhub.io/api/news?id=1fc60c42fd7f78654c61133a5e035efeca7224b18a2bc422cb9e63a7800d1ff1",
      "q": "Benzinga",
@@ -19660,13 +19074,6 @@
      "q": "Yahoo",
      "d": "2026-12-23",
      "z": "Key TakeawaysThe FTC, Pennsylvania and Utah sued Roblox and CEO David Baszucki, alleging the company misled parents about child safety. A court order that changes how kids sign up and chat is a bigger risk than any fine."
-    },
-    {
-     "t": "AP Top Financial News at 7:39 a.m. EST",
-     "u": "https://finnhub.io/api/news?id=53f90b2abf696af93d596071e8f2014f2448347991f33baaf0bb8c8947869b7c",
-     "q": "Yahoo",
-     "d": "2026-12-23",
-     "z": "Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids"
     }
    ],
    "quartalszahlen": "2027-02-03"
@@ -19775,11 +19182,11 @@
      "z": "One media giant is boosting its payout at a blistering pace while the other prepares to split itself in two. For income-hungry investors, the better dividend depends on whether you need the cash now or a decade from now."
     },
     {
-     "t": "Disney Is Up 20% in a Year. Needham Sees Another 19%",
-     "u": "https://finnhub.io/api/news?id=e95eef418bee83cffb62b7ae1131e81a6b5d4d542aa0d29dc36e77f087afe05a",
-     "q": "Yahoo",
+     "t": "AMC Entertainment Stock Hits 52-Week High — What's Going On?",
+     "u": "https://finnhub.io/api/news?id=0e0d699806a4c0201688068d615dd1cf665312e9b3290e960db08855742c398f",
+     "q": "Benzinga",
      "d": "2026-12-24",
-     "z": "Key TakeawaysNeedham kept its Buy rating on Disney (DIS:NYSE) and raised its target to $160 from $135, 19% above the last close, after the stock gained 20% in a year. Needham argues that AI can’t replicate Disney’s assets, and it expects ea"
+     "z": "AMC stock rises past its 52-week high after a record weekend fueled by Avengers and Dune, while holiday demand strengthens bullish momentum."
     }
    ],
    "quartalszahlen": "2027-02-01"
