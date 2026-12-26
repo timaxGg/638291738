@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-26-mittags",
+ "id": "b-2026-12-26-abends",
  "datum": "2026-12-26",
- "slot": "mittags",
- "erstellt": "2026-12-26T11:40:49.993Z",
+ "slot": "abends",
+ "erstellt": "2026-12-26T17:40:53.191Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18679,6 +18679,20 @@
   "FTNT": {
    "meldungen": [
     {
+     "t": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
+     "u": "https://finnhub.io/api/news?id=680797ec541f673aba3d7fa05969a5e54b7326c49df10573a06222477f5a038d",
+     "q": "Yahoo",
+     "d": "2026-12-26",
+     "z": "Palo Alto just crossed $500 and cybersecurity stocks have doubled in a year, yet one veteran investor sees a reckoning built into the industry's fat margins. Which vendor is most exposed, and which looks safest if the price war starts?"
+    },
+    {
+     "t": "What Moved Markets This Week",
+     "u": "https://finnhub.io/api/news?id=7c13dc8fc69bd9d7163fed8244d0165c5eecf321712d12fc73f4129a5dd337eb",
+     "q": "SeekingAlpha",
+     "d": "2026-12-26",
+     "z": ""
+    },
+    {
      "t": "Warning for Palo Alto: Cyber’s 74% Margins Mean a Fight “Into the Stone Age,” per Josh Brown",
      "u": "https://finnhub.io/api/news?id=89df2917371cc6b4be1e053ec7ebe28ac0bda1a91bebfa13c8c65f6b5974d293",
      "q": "Yahoo",
@@ -18686,32 +18700,18 @@
      "z": "Key TakeawaysPalo Alto Networks closed above $500 for the first time on Dec. 24, which puts it up 172% in 2026."
     },
     {
+     "t": "Cybersecurity ETFs Are Breaking Records, But Investors May Be Walking Into the Same Trap",
+     "u": "https://finnhub.io/api/news?id=b576636c2098aaf68e1822128e7ea1a8bff46411aa96eeac35e08ca62bfdbd62",
+     "q": "Benzinga",
+     "d": "2026-12-25",
+     "z": "Cybersecurity ETFs are hitting records, but overlapping holdings and concentrated bets on AI winners raise questions about diversification in 2027."
+    },
+    {
      "t": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200?",
      "u": "https://finnhub.io/api/news?id=7aa957cc3040f2a17a10f0b3bfa6ffdf6d128115981bc7333b02a4d1179d4631",
      "q": "Yahoo",
      "d": "2026-12-25",
      "z": "A earnings beat sent Fortinet tumbling 20% in one day, yet eight weeks later the stock sits at a record. Overbought signals, fading tailwinds, and a split Wall Street raise the question of whether this rebound has earned its premium."
-    },
-    {
-     "t": "Cybersecurity Momentum Leaders Trade at Premium Multiples With Little Room for Error",
-     "u": "https://finnhub.io/api/news?id=7a680912533515e6c0c93d797fae70bd959948c52323831d14a8f3f58bfac635",
-     "q": "ChartMill",
-     "d": "2026-12-25",
-     "z": "Cybersecurity stocks lead on resilient spending and momentum, but premium valuations leave little room for execution misses and risk-appetite shifts."
-    },
-    {
-     "t": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
-     "u": "https://finnhub.io/api/news?id=87709de67038a76c311d6eef78f78501a8147429b790f8a53a1dec26f68f7195",
-     "q": "Yahoo",
-     "d": "2026-12-25",
-     "z": "Palo Alto Networks now outweighs five of software's biggest names combined, yet its profits look tiny next to theirs. Michael Burry is betting against it, analysts sit below the price, and holders face a tougher question than whether the bu"
-    },
-    {
-     "t": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
-     "u": "https://finnhub.io/api/news?id=c6c10bbf3665a6839988150c6ddd905a18b705421f2a828ff598e87703f8aa56",
-     "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "Cybersecurity is emerging as a top investment theme heading into 2027 as investors bet AI-powered attacks will push businesses to spend more on defense."
     }
    ],
    "quartalszahlen": "2027-02-03"
@@ -18759,6 +18759,20 @@
   "PANW": {
    "meldungen": [
     {
+     "t": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
+     "u": "https://finnhub.io/api/news?id=680797ec541f673aba3d7fa05969a5e54b7326c49df10573a06222477f5a038d",
+     "q": "Yahoo",
+     "d": "2026-12-26",
+     "z": "Palo Alto just crossed $500 and cybersecurity stocks have doubled in a year, yet one veteran investor sees a reckoning built into the industry's fat margins. Which vendor is most exposed, and which looks safest if the price war starts?"
+    },
+    {
+     "t": "Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban On Glasses & More",
+     "u": "https://finnhub.io/api/news?id=db7f038d9705a265f13ebaeb47ed829939c177e9cecea464a20266557dea24cc",
+     "q": "Benzinga",
+     "d": "2026-12-26",
+     "z": "President Donald Trump questions whether advanced chip export restrictions could hurt the U.S. semiconductor industry as Congress approves new legislation."
+    },
+    {
      "t": "Warning for Palo Alto: Cyber’s 74% Margins Mean a Fight “Into the Stone Age,” per Josh Brown",
      "u": "https://finnhub.io/api/news?id=89df2917371cc6b4be1e053ec7ebe28ac0bda1a91bebfa13c8c65f6b5974d293",
      "q": "Yahoo",
@@ -18773,25 +18787,11 @@
      "z": "Cybersecurity firm Palo Alto Networks, Inc. (PANW) up 5,651% since institutions first bought big in 2013."
     },
     {
-     "t": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200?",
-     "u": "https://finnhub.io/api/news?id=7aa957cc3040f2a17a10f0b3bfa6ffdf6d128115981bc7333b02a4d1179d4631",
-     "q": "Yahoo",
+     "t": "Cybersecurity ETFs Are Breaking Records, But Investors May Be Walking Into the Same Trap",
+     "u": "https://finnhub.io/api/news?id=b576636c2098aaf68e1822128e7ea1a8bff46411aa96eeac35e08ca62bfdbd62",
+     "q": "Benzinga",
      "d": "2026-12-25",
-     "z": "A earnings beat sent Fortinet tumbling 20% in one day, yet eight weeks later the stock sits at a record. Overbought signals, fading tailwinds, and a split Wall Street raise the question of whether this rebound has earned its premium."
-    },
-    {
-     "t": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
-     "u": "https://finnhub.io/api/news?id=0735112c6a1aed3b6616da68a9bc9192359f106742e4c14dd1aae30b69df6b3c",
-     "q": "Yahoo",
-     "d": "2026-12-25",
-     "z": "Key TakeawaysMicrosoft (MSFT:NASDAQ) CEO Satya Nadella warned that AI is making cyber defense “a permanent tax on the world,” and cybersecurity stocks hit a record this week. Specialists like Palo Alto Networks (PANW:NASDAQ) and CrowdStrike"
-    },
-    {
-     "t": "Wall Street Bulls Look Optimistic About Palo Alto (PANW): Should You Buy?",
-     "u": "https://finnhub.io/api/news?id=6986a5a88c753396a6f9db061ce4e77b2ef7a5cd6b07a117e972d879f512db14",
-     "q": "Yahoo",
-     "d": "2026-12-25",
-     "z": "According to the average brokerage recommendation (ABR), one should invest in Palo Alto (PANW). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic."
+     "z": "Cybersecurity ETFs are hitting records, but overlapping holdings and concentrated bets on AI winners raise questions about diversification in 2027."
     }
    ],
    "quartalszahlen": null
@@ -19011,6 +19011,13 @@
   "MSI": {
    "meldungen": [
     {
+     "t": "Axon Is Down 21.8% in 2026 While Motorola Gained 49.3%. Q4 Cash Is the Next Test",
+     "u": "https://finnhub.io/api/news?id=53a94a270cfc8c009eebe669eb7d5b5890ce987d6acb0cefeabbff1d78e44900",
+     "q": "Yahoo",
+     "d": "2026-12-26",
+     "z": "Key TakeawaysAxon Enterprise stock has a -21. 8% price return in 2026, while Motorola Solutions is up 49."
+    },
+    {
      "t": "6 Big Funds Bought Hewlett Packard Enterprise Last Quarter. It’s Down 24% Since. Time to Buy?",
      "u": "https://finnhub.io/api/news?id=6410dfdfb6cd5c85a7393eb120ff24b28ac7c99e8163363a8b9ae34e1aefd08a",
      "q": "Yahoo",
@@ -19037,19 +19044,19 @@
      "q": "Yahoo",
      "d": "2026-12-21",
      "z": "AI-driven video analytics and cloud and hybrid-cloud architectures support growth, while memory and storage shortages linked to AI data center demand push up hardware prices.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"The Global Video Survei"
-    },
-    {
-     "t": "What Is Behind BlackBerry Stock's Big Climb?",
-     "u": "https://finnhub.io/api/news?id=be58148105d2e5b56c51cb20e91578a609c0a2674c58e93db559003ec71d6718",
-     "q": "Yahoo",
-     "d": "2026-12-21",
-     "z": "BlackBerry shares rose about 194% in the year to Friday, December 18, while the S&P 500 gained 9%. In that year the company went from shrinking sales to growing ones, and on December 17 it raised its full-year revenue forecast for the third"
     }
    ],
    "quartalszahlen": null
   },
   "DIS": {
    "meldungen": [
+    {
+     "t": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies.",
+     "u": "https://finnhub.io/api/news?id=6b74379b647d8ff0a86b251147986af14fa41e4f3c88375e90b801d4b563630c",
+     "q": "Yahoo",
+     "d": "2026-12-26",
+     "z": "Disney is back in Wall Street's good graces after a record Avengers opening, but the last time a blockbuster powered a rally like this, the stock gave it all back. One detail in the numbers explains why this run may be different."
+    },
     {
      "t": "Disney (DIS) Stock Sees Modest Fair Value Lift As Analysts Split On Earnings Path",
      "u": "https://finnhub.io/api/news?id=383a771314623aeeb2ffce97467e4401f746d8aec66e7c4bdc4ec5d92e9b5dfa",
@@ -19077,13 +19084,6 @@
      "q": "Yahoo",
      "d": "2026-12-24",
      "z": "Three Buy-rated analysts just hiked their Disney targets, yet the Street average barely budges from the current price. Behind the rally sits a quarter padded by an extra week and a valuation reset that may decide what comes next."
-    },
-    {
-     "t": "What Can Make Netflix Stock A Buy?",
-     "u": "https://finnhub.io/api/news?id=1aa6aa7ab02d80d26bce60751ad6a311f5b448efc7833f9e3da652fe2d1fc9b5",
-     "q": "Yahoo",
-     "d": "2026-12-24",
-     "z": "You may still think of Netflix as a subscription business whose fastest growth is behind it. The stock lost about 30% over the past year, while the S&P 500 gained about 9%, both counting dividends. Yet the ads Netflix shows on its ad-suppor"
     }
    ],
    "quartalszahlen": "2027-02-01"
