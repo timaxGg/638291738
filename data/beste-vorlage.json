@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-26-morgens",
+ "id": "b-2026-12-26-mittags",
  "datum": "2026-12-26",
- "slot": "morgens",
- "erstellt": "2026-12-26T05:41:00.706Z",
+ "slot": "mittags",
+ "erstellt": "2026-12-26T11:40:49.993Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
