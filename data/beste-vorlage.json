@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-26-abends",
- "datum": "2026-12-26",
- "slot": "abends",
- "erstellt": "2026-12-26T17:40:53.191Z",
+ "id": "b-2026-12-27-morgens",
+ "datum": "2026-12-27",
+ "slot": "morgens",
+ "erstellt": "2026-12-27T05:40:52.789Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18,33 +18,33 @@
  "methode": {
   "text": "Aktien und ETFs gemischt (typ a = Aktie, e = ETF). Rangliste nach risikobereinigtem Kursanstieg (Anstieg geteilt durch normale Schwankung) plus Trend, abzüglich Überhitzung (RSI über 75). rechenRang 1 = beste Punktzahl.",
   "test": {
-   "d": "2026-12-26",
+   "d": "2026-12-27",
    "version": 1,
    "k": "[0.15000000000000002,0.26375,0.3968378704429121]",
-   "von": "2025-12-26",
+   "von": "2025-12-27",
    "werte": 234,
    "h": {
     "3": {
-     "tage": 248,
+     "tage": 247,
      "zielQuote": {
-      "1": 20,
+      "1": 21,
       "2": 9,
       "3": 4,
       "5": 1,
       "10": 0,
-      "0.5": 32
+      "0.5": 33
      },
-     "nachSteuer": 0.16,
+     "nachSteuer": 0.17,
      "ueberKosten": 49,
-     "ueberZiel": 31,
-     "topAvg": 0.22,
+     "ueberZiel": 32,
+     "topAvg": 0.23,
      "alleAvg": -0.14,
-     "vorsprung": 0.36,
+     "vorsprung": 0.37,
      "besser": 53,
      "plus": 49
     },
     "7": {
-     "tage": 244,
+     "tage": 243,
      "zielQuote": {
       "1": 14,
       "2": 6,
@@ -58,12 +58,12 @@
      "ueberZiel": 23,
      "topAvg": 0.53,
      "alleAvg": 0,
-     "vorsprung": 0.52,
+     "vorsprung": 0.53,
      "besser": 50,
      "plus": 48
     },
     "30": {
-     "tage": 222,
+     "tage": 221,
      "zielQuote": {
       "1": 5,
       "2": 2,
@@ -185,16 +185,16 @@
      "s20": 695.745,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -737,7 +737,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -845,16 +845,16 @@
      "s20": 52.97725,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -1392,7 +1392,7 @@
      "fenster": {
       "t": "09:05",
       "bis": "09:20",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798445100000
      },
@@ -1500,16 +1500,16 @@
      "s20": 342.15,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -2052,7 +2052,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -2160,16 +2160,16 @@
      "s20": 44.776,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -2712,7 +2712,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -2820,16 +2820,16 @@
      "s20": 26.365,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -3117,7 +3117,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -3225,16 +3225,16 @@
      "s20": 74.323,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -3777,7 +3777,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -3899,16 +3899,16 @@
      "s20": 173.507,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -4331,7 +4331,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -4466,16 +4466,16 @@
      "s20": 212.387,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -4898,7 +4898,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -5020,16 +5020,16 @@
      "s20": 451.231,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -5452,7 +5452,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -5574,16 +5574,16 @@
      "s20": 37.7035,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -6041,7 +6041,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -6178,16 +6178,16 @@
      "s20": 663.86,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -6720,7 +6720,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -6828,16 +6828,16 @@
      "s20": 342.15,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -7380,7 +7380,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -7488,16 +7488,16 @@
      "s20": 55.335,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -8040,7 +8040,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -8148,16 +8148,16 @@
      "s20": 695.745,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -8700,7 +8700,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -8808,16 +8808,16 @@
      "s20": 69.3875,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -9360,7 +9360,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -9468,16 +9468,16 @@
      "s20": 67.6965,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -9900,7 +9900,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -10008,16 +10008,16 @@
      "s20": 739.456,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -10440,7 +10440,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -10575,16 +10575,16 @@
      "s20": 212.387,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -11007,7 +11007,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -11142,13 +11142,13 @@
      "s20": 554.6435,
      "stat": {
       "3": {
-       "n": 33279,
+       "n": 33173,
        "avg": -0.23,
-       "plus": 46
+       "plus": 47
       },
       "7": {
-       "n": 32682,
-       "avg": -0.24,
+       "n": 32576,
+       "avg": -0.25,
        "plus": 47
       }
      },
@@ -11569,7 +11569,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -11691,16 +11691,16 @@
      "s20": 37.7035,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -12158,7 +12158,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -12295,13 +12295,13 @@
      "s20": 554.6435,
      "stat": {
       "3": {
-       "n": 33279,
+       "n": 33173,
        "avg": -0.23,
-       "plus": 46
+       "plus": 47
       },
       "7": {
-       "n": 32682,
-       "avg": -0.24,
+       "n": 32576,
+       "avg": -0.25,
        "plus": 47
       }
      },
@@ -12722,7 +12722,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -12857,16 +12857,16 @@
      "s20": 663.86,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -13399,7 +13399,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -13534,16 +13534,16 @@
      "s20": 130.959,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -13966,7 +13966,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -14074,16 +14074,16 @@
      "s20": 342.15,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -14626,7 +14626,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -14734,16 +14734,16 @@
      "s20": 69.3875,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -15286,7 +15286,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -15408,16 +15408,16 @@
      "s20": 44.0765,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -15960,7 +15960,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -16095,16 +16095,16 @@
      "s20": 137.065,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -16647,7 +16647,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -16755,16 +16755,16 @@
      "s20": 26.235,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -17307,7 +17307,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -17429,16 +17429,16 @@
      "s20": 573.1085,
      "stat": {
       "3": {
-       "n": 9770,
-       "avg": -0.04,
+       "n": 9748,
+       "avg": -0.03,
        "plus": 49
       },
       "7": {
-       "n": 9717,
+       "n": 9695,
        "avg": 0.34,
        "plus": 52
       },
-      "faelle": 9534,
+      "faelle": 9512,
       "erreicht": 23,
       "medTage": 5,
       "wartenAvg": 0.48,
@@ -17861,7 +17861,7 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798468200000
      },
@@ -17969,13 +17969,13 @@
      "s20": 98.778,
      "stat": {
       "3": {
-       "n": 33279,
+       "n": 33173,
        "avg": -0.23,
-       "plus": 46
+       "plus": 47
       },
       "7": {
-       "n": 32682,
-       "avg": -0.24,
+       "n": 32576,
+       "avg": -0.25,
        "plus": 47
       }
      },
@@ -18516,7 +18516,7 @@
      "fenster": {
       "t": "09:00",
       "bis": "09:15",
-      "tag": "Mo. 28.12.",
+      "tag": "morgen",
       "jetzt": false,
       "start": 1798444800000
      },
@@ -18759,6 +18759,20 @@
   "PANW": {
    "meldungen": [
     {
+     "t": "Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027",
+     "u": "https://finnhub.io/api/news?id=7cfb00d4a4aefb985b679244bc1cf1ea71955aa8bc2be133eb19e7f5596335b4",
+     "q": "Yahoo",
+     "d": "2026-12-26",
+     "z": "Despite the notable rally and high valuation, analysts are bullish about Palo Alto’s prospects heading into 2027."
+    },
+    {
+     "t": "Palo Alto Networks Stock and 2 Security Names in the Post Quantum Spending Shift",
+     "u": "https://finnhub.io/api/news?id=ae0969a85ef086d263bdbc5c004bc3015c0ae55682cd13b9ed1d2d02df1b2131",
+     "q": "Yahoo",
+     "d": "2026-12-26",
+     "z": "Post-quantum cryptography used to sound like a distant science project. Now AI tools are poking holes in old encryption methods, and boardrooms are treating cryptographic upgrades as a live operational risk. That shift could reshape where l"
+    },
+    {
      "t": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
      "u": "https://finnhub.io/api/news?id=680797ec541f673aba3d7fa05969a5e54b7326c49df10573a06222477f5a038d",
      "q": "Yahoo",
@@ -18778,20 +18792,6 @@
      "q": "Yahoo",
      "d": "2026-12-25",
      "z": "Key TakeawaysPalo Alto Networks closed above $500 for the first time on Dec. 24, which puts it up 172% in 2026."
-    },
-    {
-     "t": "Sales, Earnings Gains Push Palo Alto Shares Higher – Up 170% YTD",
-     "u": "https://finnhub.io/api/news?id=82094c9655f29c69daf562e3942779e1b210213313b2345e9d94c738f129f4c2",
-     "q": "Yahoo",
-     "d": "2026-12-25",
-     "z": "Cybersecurity firm Palo Alto Networks, Inc. (PANW) up 5,651% since institutions first bought big in 2013."
-    },
-    {
-     "t": "Cybersecurity ETFs Are Breaking Records, But Investors May Be Walking Into the Same Trap",
-     "u": "https://finnhub.io/api/news?id=b576636c2098aaf68e1822128e7ea1a8bff46411aa96eeac35e08ca62bfdbd62",
-     "q": "Benzinga",
-     "d": "2026-12-25",
-     "z": "Cybersecurity ETFs are hitting records, but overlapping holdings and concentrated bets on AI winners raise questions about diversification in 2027."
     }
    ],
    "quartalszahlen": null
