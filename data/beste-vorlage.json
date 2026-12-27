@@ -1,8 +1,8 @@
 {
- "id": "b-2026-12-27-mittags",
+ "id": "b-2026-12-27-abends",
  "datum": "2026-12-27",
- "slot": "mittags",
- "erstellt": "2026-12-27T11:40:53.245Z",
+ "slot": "abends",
+ "erstellt": "2026-12-27T17:41:00.522Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -18759,6 +18759,13 @@
   "PANW": {
    "meldungen": [
     {
+     "t": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
+     "u": "https://finnhub.io/api/news?id=c3dc857ca1a561c4e196bc6f588e414057dd404145f340c6b0e5321ffd219041",
+     "q": "Yahoo",
+     "d": "2026-12-27",
+     "z": "With AI cyber threats accelerating and Palantir priced for perfection, Palo Alto Networks is poised to close an $89 billion valuation gap."
+    },
+    {
      "t": "Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027",
      "u": "https://finnhub.io/api/news?id=7cfb00d4a4aefb985b679244bc1cf1ea71955aa8bc2be133eb19e7f5596335b4",
      "q": "Yahoo",
@@ -18785,13 +18792,6 @@
      "q": "Benzinga",
      "d": "2026-12-26",
      "z": "President Donald Trump questions whether advanced chip export restrictions could hurt the U.S. semiconductor industry as Congress approves new legislation."
-    },
-    {
-     "t": "Warning for Palo Alto: Cyber’s 74% Margins Mean a Fight “Into the Stone Age,” per Josh Brown",
-     "u": "https://finnhub.io/api/news?id=89df2917371cc6b4be1e053ec7ebe28ac0bda1a91bebfa13c8c65f6b5974d293",
-     "q": "Yahoo",
-     "d": "2026-12-25",
-     "z": "Key TakeawaysPalo Alto Networks closed above $500 for the first time on Dec. 24, which puts it up 172% in 2026."
     }
    ],
    "quartalszahlen": null
