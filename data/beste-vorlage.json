@@ -1,8 +1,8 @@
 {
- "id": "b-2027-01-01-mittags",
+ "id": "b-2027-01-01-abends",
  "datum": "2027-01-01",
- "slot": "mittags",
- "erstellt": "2027-01-01T11:40:50.102Z",
+ "slot": "abends",
+ "erstellt": "2027-01-01T17:40:49.431Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -617,103 +617,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 4.1.",
       "jetzt": false,
-      "start": 1798813800000
+      "start": 1799073000000
      },
      "heute": [
-      [
-       "16:55",
-       134.99
-      ],
-      [
-       "17:10",
-       134.4425
-      ],
-      [
-       "17:25",
-       134.27
-      ],
-      [
-       "17:40",
-       134.16
-      ],
-      [
-       "17:55",
-       134.37
-      ],
-      [
-       "18:10",
-       134.24
-      ],
-      [
-       "18:25",
-       134.2601
-      ],
-      [
-       "18:40",
-       133.57
-      ],
-      [
-       "18:55",
-       134.085
-      ],
-      [
-       "19:10",
-       133.92
-      ],
-      [
-       "19:25",
-       133.93
-      ],
-      [
-       "19:40",
-       134.07
-      ],
-      [
-       "19:55",
-       133.97
-      ],
-      [
-       "20:10",
-       134.18
-      ],
-      [
-       "20:25",
-       134.285
-      ],
-      [
-       "20:40",
-       134.225
-      ],
-      [
-       "20:55",
-       134.525
-      ],
-      [
-       "21:10",
-       134.535
-      ],
-      [
-       "21:25",
-       134.58
-      ],
-      [
-       "21:40",
-       134.45
-      ],
-      [
-       "21:55",
-       134.25
-      ],
-      [
-       "22:10",
-       134.92
-      ],
-      [
-       "22:40",
-       134.4886
-      ],
       [
        "22:55",
        134.4
@@ -4548,99 +4456,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 4.1.",
       "jetzt": false,
-      "start": 1798813800000
+      "start": 1799073000000
      },
      "heute": [
-      [
-       "16:45",
-       463.4
-      ],
-      [
-       "17:00",
-       462.91
-      ],
-      [
-       "17:15",
-       464.45
-      ],
-      [
-       "17:30",
-       464.28
-      ],
-      [
-       "17:45",
-       463.3025
-      ],
-      [
-       "18:00",
-       464.83
-      ],
-      [
-       "18:15",
-       464.535
-      ],
-      [
-       "18:30",
-       464.2
-      ],
-      [
-       "18:45",
-       464.81
-      ],
-      [
-       "19:00",
-       465.143
-      ],
-      [
-       "19:15",
-       464.29
-      ],
-      [
-       "19:30",
-       465.52
-      ],
-      [
-       "19:45",
-       465.01
-      ],
-      [
-       "20:00",
-       465.93
-      ],
-      [
-       "20:15",
-       466.81
-      ],
-      [
-       "20:30",
-       465.3
-      ],
-      [
-       "20:45",
-       465.43
-      ],
-      [
-       "21:00",
-       465.68
-      ],
-      [
-       "21:15",
-       465.345
-      ],
-      [
-       "21:30",
-       465.5
-      ],
-      [
-       "21:45",
-       463.48
-      ],
-      [
-       "22:00",
-       466.28
-      ],
       [
        "01:36",
        467
@@ -12442,99 +12262,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 4.1.",
       "jetzt": false,
-      "start": 1798813800000
+      "start": 1799073000000
      },
      "heute": [
-      [
-       "16:45",
-       78.3
-      ],
-      [
-       "17:00",
-       78.23
-      ],
-      [
-       "17:15",
-       78.265
-      ],
-      [
-       "17:30",
-       78.13
-      ],
-      [
-       "17:45",
-       77.88
-      ],
-      [
-       "18:00",
-       77.9
-      ],
-      [
-       "18:15",
-       77.41
-      ],
-      [
-       "18:30",
-       77.66
-      ],
-      [
-       "18:45",
-       77.61
-      ],
-      [
-       "19:00",
-       77.77
-      ],
-      [
-       "19:15",
-       77.71
-      ],
-      [
-       "19:30",
-       77.89
-      ],
-      [
-       "19:45",
-       77.78
-      ],
-      [
-       "20:00",
-       78.08
-      ],
-      [
-       "20:15",
-       78.17
-      ],
-      [
-       "20:30",
-       78.07
-      ],
-      [
-       "20:45",
-       78.37
-      ],
-      [
-       "21:00",
-       78.81
-      ],
-      [
-       "21:15",
-       78.95
-      ],
-      [
-       "21:30",
-       78.895
-      ],
-      [
-       "21:45",
-       78.52
-      ],
-      [
-       "22:00",
-       78.784
-      ],
       [
        "23:25",
        78.5
@@ -13756,99 +13488,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 4.1.",
       "jetzt": false,
-      "start": 1798813800000
+      "start": 1799073000000
      },
      "heute": [
-      [
-       "16:45",
-       196.995
-      ],
-      [
-       "17:00",
-       197
-      ],
-      [
-       "17:15",
-       197
-      ],
-      [
-       "17:30",
-       197.0052
-      ],
-      [
-       "17:45",
-       197
-      ],
-      [
-       "18:00",
-       197.06
-      ],
-      [
-       "18:15",
-       197.04
-      ],
-      [
-       "18:30",
-       197.01
-      ],
-      [
-       "18:45",
-       197.01
-      ],
-      [
-       "19:00",
-       197
-      ],
-      [
-       "19:15",
-       197.01
-      ],
-      [
-       "19:30",
-       197.06
-      ],
-      [
-       "19:45",
-       197.025
-      ],
-      [
-       "20:00",
-       197.05
-      ],
-      [
-       "20:15",
-       197.04
-      ],
-      [
-       "20:30",
-       197.05
-      ],
-      [
-       "20:45",
-       197.05
-      ],
-      [
-       "21:00",
-       197.06
-      ],
-      [
-       "21:15",
-       197.095
-      ],
-      [
-       "21:30",
-       197.11
-      ],
-      [
-       "21:45",
-       197.11
-      ],
-      [
-       "22:00",
-       197.14
-      ],
       [
        "00:10",
        197.076
@@ -15752,103 +15396,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 4.1.",
       "jetzt": false,
-      "start": 1798813800000
+      "start": 1799073000000
      },
      "heute": [
-      [
-       "16:45",
-       568.17
-      ],
-      [
-       "17:00",
-       567.97
-      ],
-      [
-       "17:15",
-       567.325
-      ],
-      [
-       "17:30",
-       566.49
-      ],
-      [
-       "17:45",
-       565.91
-      ],
-      [
-       "18:00",
-       566.56
-      ],
-      [
-       "18:15",
-       564.8912
-      ],
-      [
-       "18:30",
-       564.67
-      ],
-      [
-       "18:45",
-       564
-      ],
-      [
-       "19:00",
-       564.88
-      ],
-      [
-       "19:15",
-       564.53
-      ],
-      [
-       "19:30",
-       565.36
-      ],
-      [
-       "19:45",
-       565.425
-      ],
-      [
-       "20:00",
-       565.989
-      ],
-      [
-       "20:15",
-       565.61
-      ],
-      [
-       "20:30",
-       565.745
-      ],
-      [
-       "20:45",
-       565.66
-      ],
-      [
-       "21:00",
-       565.28
-      ],
-      [
-       "21:15",
-       564.94
-      ],
-      [
-       "21:30",
-       566.15
-      ],
-      [
-       "21:45",
-       565.9
-      ],
-      [
-       "22:00",
-       565.59
-      ],
-      [
-       "22:35",
-       565.59
-      ],
       [
        "23:25",
        564.82
@@ -18391,107 +17943,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 4.1.",
       "jetzt": false,
-      "start": 1798813800000
+      "start": 1799073000000
      },
      "heute": [
-      [
-       "16:50",
-       132.65
-      ],
-      [
-       "17:05",
-       132.4851
-      ],
-      [
-       "17:20",
-       132.61
-      ],
-      [
-       "17:35",
-       132.6301
-      ],
-      [
-       "17:50",
-       132.43
-      ],
-      [
-       "18:05",
-       132.455
-      ],
-      [
-       "18:20",
-       132.375
-      ],
-      [
-       "18:35",
-       132.18
-      ],
-      [
-       "18:50",
-       132.05
-      ],
-      [
-       "19:05",
-       132.23
-      ],
-      [
-       "19:20",
-       132.19
-      ],
-      [
-       "19:35",
-       132.415
-      ],
-      [
-       "19:50",
-       132.38
-      ],
-      [
-       "20:05",
-       132.53
-      ],
-      [
-       "20:20",
-       132.53
-      ],
-      [
-       "20:35",
-       132.52
-      ],
-      [
-       "20:50",
-       132.545
-      ],
-      [
-       "21:05",
-       132.71
-      ],
-      [
-       "21:20",
-       132.7582
-      ],
-      [
-       "21:35",
-       132.945
-      ],
-      [
-       "21:50",
-       133.12
-      ],
-      [
-       "22:05",
-       133.1549
-      ],
-      [
-       "22:20",
-       133
-      ],
-      [
-       "22:40",
-       132.8
-      ],
       [
        "23:10",
        132.6501
@@ -19740,92 +19196,11 @@
      "fenster": {
       "t": "15:30",
       "bis": "15:45",
-      "tag": "heute",
+      "tag": "Mo. 4.1.",
       "jetzt": false,
-      "start": 1798813800000
+      "start": 1799073000000
      },
-     "heute": [
-      [
-       "16:45",
-       272.8
-      ],
-      [
-       "17:00",
-       273.025
-      ],
-      [
-       "17:15",
-       272.3
-      ],
-      [
-       "17:45",
-       272.595
-      ],
-      [
-       "18:00",
-       272.43
-      ],
-      [
-       "18:15",
-       272.34
-      ],
-      [
-       "18:45",
-       272.55
-      ],
-      [
-       "19:00",
-       272.63
-      ],
-      [
-       "19:15",
-       272.26
-      ],
-      [
-       "19:30",
-       272.33
-      ],
-      [
-       "19:45",
-       272.445
-      ],
-      [
-       "20:00",
-       272.52
-      ],
-      [
-       "20:30",
-       272.33
-      ],
-      [
-       "20:45",
-       272.455
-      ],
-      [
-       "21:00",
-       272.2
-      ],
-      [
-       "21:15",
-       272.47
-      ],
-      [
-       "21:30",
-       272.265
-      ],
-      [
-       "21:45",
-       272.88
-      ],
-      [
-       "22:00",
-       273.58
-      ],
-      [
-       "22:10",
-       273.58
-      ]
-     ]
+     "heute": []
     },
     "vomHoch10": 0,
     "rechenRang": 10
@@ -19835,6 +19210,13 @@
  "werteInfo": {
   "CSCO": {
    "meldungen": [
+    {
+     "t": "Nvidia Or Anthropic? Being Right Can Still Cost You",
+     "u": "https://finnhub.io/api/news?id=432f03523c5fdc66ce3377495e340c222b9a83baa603def35d8676a75df725a4",
+     "q": "Yahoo",
+     "d": "2027-01-01",
+     "z": "You believe in AI and want shares of Nvidia or Claude's maker, Anthropic. In 2000, people believed in the internet and bought Cisco at its peak. They were right. More than 12 years later, their shares were still down 80."
+    },
     {
      "t": "These Were the Hottest S&P 500 Stocks of 2026",
      "u": "https://finnhub.io/api/news?id=d89fb6ae9b4cf89340bd7e8c97af292c4843e4eb9e4f714c5eb514eed6974af6",
@@ -19862,13 +19244,6 @@
      "q": "Yahoo",
      "d": "2026-12-31",
      "z": "CSCO made it to the Zacks Rank #1 (Strong Buy) momentum stocks list on December 31st, 2026."
-    },
-    {
-     "t": "Brokers Suggest Investing in Cisco (CSCO): Read This Before Placing a Bet",
-     "u": "https://finnhub.io/api/news?id=13ca394a131b1fd9a188146ca9c6ba397b405bfe9d50bf378227dcb246a6944e",
-     "q": "Yahoo",
-     "d": "2026-12-31",
-     "z": "The average brokerage recommendation (ABR) for Cisco (CSCO) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying"
     }
    ],
    "quartalszahlen": "2027-02-09"
@@ -20059,18 +19434,18 @@
      "z": "Einer der bisher größten deutschen Offshore-Windparks nimmt die Arbeit auf. \"Borkum Riffgrund 3\" habe seinen kommerziellen Betrieb aufgenommen, teilten die Betreiber Ørsted und Nuveen Infrastructure mit. Der Windpark hat eine Leistung von 9"
     },
     {
-     "t": "ANALYSE/BofA-Quartalsideen: Potenzial bei Airbus - BASF und Lanxess schwach",
-     "u": "https://de.finance.yahoo.com/nachrichten/analyse-bofa-quartalsideen-potenzial-airbus-105153135.html?.tsrc=rss",
-     "q": "Yahoo Finanzen",
-     "d": "2026-07-01",
-     "z": "Die Experten der Bank of Amerika (BofA) haben am Mittwoch ihre Top-Favoriten und die Wackelkandidaten für das dritte Quartal vorgestellt. In der ersten Kategorie nennt der Experte Eric Lopez die Aktien von Airbus , Atlas Copco, Compass Grou"
-    },
-    {
      "t": "ANALYSE-FLASH: UBS hebt Ziel für RWE auf 66 Euro - 'Buy'",
      "u": "https://de.finance.yahoo.com/nachrichten/analyse-flash-ubs-hebt-ziel-053504861.html?.tsrc=rss",
      "q": "Yahoo Finanzen",
      "d": "2026-07-08",
      "z": "Die Schweizer Großbank UBS hat das Kursziel für RWE  von 65 auf 66 Euro angehoben und die Einstufung auf \"Buy\" belassen. Der Energiekonzern bleibe mit Orsted und Grenergy einer ihrer Favoriten im Sektor, schrieb Wanda Serwinowska am Diensta"
+    },
+    {
+     "t": "ANALYSE/BofA-Quartalsideen: Potenzial bei Airbus - BASF und Lanxess schwach",
+     "u": "https://de.finance.yahoo.com/nachrichten/analyse-bofa-quartalsideen-potenzial-airbus-105153135.html?.tsrc=rss",
+     "q": "Yahoo Finanzen",
+     "d": "2026-07-01",
+     "z": "Die Experten der Bank of Amerika (BofA) haben am Mittwoch ihre Top-Favoriten und die Wackelkandidaten für das dritte Quartal vorgestellt. In der ersten Kategorie nennt der Experte Eric Lopez die Aktien von Airbus , Atlas Copco, Compass Grou"
     },
     {
      "t": "ANALYSE-FLASH: JPMorgan setzt Eon auf 'Positive Catalyst Watch'",
@@ -20360,6 +19735,13 @@
   "MSI": {
    "meldungen": [
     {
+     "t": "Opinion: Even at a 30x Exit Multiple, Axon’s Fair Price Is “Only About $260 per Share.” Time to Sell?",
+     "u": "https://finnhub.io/api/news?id=81771fd922ee91c017cc8e22f902377a7e6a0fd7c0a5a90973a30472749ab42b",
+     "q": "Yahoo",
+     "d": "2027-01-01",
+     "z": "Key TakeawaysAxon stock has lost about half its value since its 2025 peak. We Study Billionaires host Daniel Mahncke still puts its fair price at about $260 a share, even using a 30x exit multiple."
+    },
+    {
      "t": "3 Key Takeaways Investors Should Know About Motorola Solutions Stock",
      "u": "https://finnhub.io/api/news?id=24e4e90ef9cf21bc11c46a382b7fdb7b31f7c0d24d02d7d7fd945f059b9ca123",
      "q": "Yahoo",
@@ -20386,13 +19768,6 @@
      "q": "Yahoo",
      "d": "2026-12-29",
      "z": "Key TakeawaysAxon Enterprise is down 35% from its July 7 high. Most of the drop came after a Nov."
-    },
-    {
-     "t": "Motorola Solutions: Record Backlog Meets Elevated Valuation",
-     "u": "https://finnhub.io/api/news?id=e6b9b0b42ed6e4b86a29684874a618fed63f982751ded6b1fdda0ae1094b716d",
-     "q": "SeekingAlpha",
-     "d": "2026-12-29",
-     "z": "Motorola Solutions' record $16.6 billion backlog improves revenue visibility, while integrated communications, surveillance, and software support long-term customer relationships."
     }
    ],
    "quartalszahlen": "2027-02-09"
