@@ -1,8 +1,8 @@
 {
- "id": "b-2027-01-02-mittags",
+ "id": "b-2027-01-02-abends",
  "datum": "2027-01-02",
- "slot": "mittags",
- "erstellt": "2027-01-02T11:40:47.411Z",
+ "slot": "abends",
+ "erstellt": "2027-01-02T17:40:47.284Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -19235,6 +19235,20 @@
   "CSCO": {
    "meldungen": [
     {
+     "t": "What Cisco Shares AI Infrastructure Push Means For Shareholders",
+     "u": "https://finnhub.io/api/news?id=2481412d33c4c59a3038707decd313462d160e6bfcdaecece555cc3a794de9cf",
+     "q": "Yahoo",
+     "d": "2027-01-02",
+     "z": "Cisco Systems was the best performing Dow 30 stock in 2026, with management pointing to strong hyperscaler demand for networking gear and a forecast of US$9b in hyperscaler AI infrastructure revenue for fiscal 2027, more than double its 202"
+    },
+    {
+     "t": "Celestica Fell 24% in 2026 While Arista Networks Rose 74%: Which Is the Better Buy?",
+     "u": "https://finnhub.io/api/news?id=25ed8d616f3f6ef37668f3f085ef8cf5dadc144d596b6f28d4631d89cd9c6fcc",
+     "q": "Yahoo",
+     "d": "2027-01-02",
+     "z": "Key TakeawaysCelestica stock fell 24% in 2026 and Arista Networks rose 74%, even though analysts expect Celestica’s sales to grow faster in 2026. Celestica trades at 12x forward earnings, about the same as Jabil and far below its 3-year ave"
+    },
+    {
      "t": "2026 Portfolio Review: Benefitting From The Great Rotation",
      "u": "https://finnhub.io/api/news?id=a15e159296ea0a180fa4da3e67f72302be36f2a7f19dd9d1ea3d08bb7292527a",
      "q": "SeekingAlpha",
@@ -19254,20 +19268,6 @@
      "q": "Yahoo",
      "d": "2027-01-01",
      "z": "You believe in AI and want shares of Nvidia or Claude's maker, Anthropic. In 2000, people believed in the internet and bought Cisco at its peak. They were right. More than 12 years later, their shares were still down 80."
-    },
-    {
-     "t": "These Were the Hottest S&P 500 Stocks of 2026",
-     "u": "https://finnhub.io/api/news?id=d89fb6ae9b4cf89340bd7e8c97af292c4843e4eb9e4f714c5eb514eed6974af6",
-     "q": "Yahoo",
-     "d": "2026-12-31",
-     "z": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you."
-    },
-    {
-     "t": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
-     "u": "https://finnhub.io/api/news?id=c73c30c0c0f18129a15c5bcfde4d6fea6eb53b303792d060d62829a7c1da370d",
-     "q": "Yahoo",
-     "d": "2026-12-31",
-     "z": "Key TakeawaysArista Networks is up 74. 2% in 2026 near record highs, though Cisco did even better at 80."
     }
    ],
    "quartalszahlen": "2027-02-09"
