@@ -1,8 +1,8 @@
 {
- "id": "b-2027-01-02-morgens",
+ "id": "b-2027-01-02-mittags",
  "datum": "2027-01-02",
- "slot": "morgens",
- "erstellt": "2027-01-02T05:40:46.553Z",
+ "slot": "mittags",
+ "erstellt": "2027-01-02T11:40:47.411Z",
  "_anleitung": "Siehe trading/KI-AUFGABE.md. Kurz: Für jeden Zeitraum (3, 7, 30 Handelstage) aus den kandidaten genau 5 Werte auswählen und begründen, mit echter Websuche und Quellen-Links. Nur Werte aus der jeweiligen Kandidatenliste. Keine Zahlen erfinden. Ergebnis als data/beste.json.",
  "kostenUndZiel": {
   "kostenHinUndZurueck": 0.3,
@@ -19759,6 +19759,20 @@
   "MSI": {
    "meldungen": [
     {
+     "t": "Motorola Solutions (MSI) Is Getting Attention Again, What Is Behind It?",
+     "u": "https://finnhub.io/api/news?id=7c2546a16a6281c8382a4026163576444be1b5222aadc5649a12c40aca369f91",
+     "q": "Yahoo",
+     "d": "2027-01-02",
+     "z": "Motorola Solutions (MSI) drew fresh attention after a recent pullback, with the stock down about 1.4% on the latest trading day and slightly lower over the past week. That short-term softness contrasts with much stronger multi year total re"
+    },
+    {
+     "t": "Motorola Solutions (MSI) Stock Could Be 41% Overvalued On Cash Flow",
+     "u": "https://finnhub.io/api/news?id=fe1f265ac68050f018bc033daab69db430de50b861acde982e4d68e7794fb7cf",
+     "q": "Yahoo",
+     "d": "2027-01-02",
+     "z": "Motorola Solutions has rewarded long term shareholders, and the stock now trades at a level where the key issue is whether its cash flows are strong enough to back up that price. With so much of the story already told through the share char"
+    },
+    {
      "t": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
      "u": "https://finnhub.io/api/news?id=257294f5d2cf56551b2ffc5e4d50a4403a464dd377cec01862b4b4f3efcaec3a",
      "q": "SeekingAlpha",
@@ -19778,20 +19792,6 @@
      "q": "Yahoo",
      "d": "2027-01-01",
      "z": "Key TakeawaysAxon stock has lost about half its value since its 2025 peak. We Study Billionaires host Daniel Mahncke still puts its fair price at about $260 a share, even using a 30x exit multiple."
-    },
-    {
-     "t": "3 Key Takeaways Investors Should Know About Motorola Solutions Stock",
-     "u": "https://finnhub.io/api/news?id=24e4e90ef9cf21bc11c46a382b7fdb7b31f7c0d24d02d7d7fd945f059b9ca123",
-     "q": "Yahoo",
-     "d": "2027-01-01",
-     "z": "Memory chip costs could double in 2027, and the company is raising prices to protect margins."
-    },
-    {
-     "t": "Should I Buy Axon Stock Now?",
-     "u": "https://finnhub.io/api/news?id=6bdb5016cd6270a3bb5d2699b79abb640a92363f2581c44c619579107ce912f3",
-     "q": "Yahoo",
-     "d": "2026-12-31",
-     "z": "Should you buy Axon Enterprise stock now? Axon sells TASER devices, body cameras and software to police and other public safety agencies, and its sales grew about a third in the twelve months to September. Its shares, though, have lost abou"
     }
    ],
    "quartalszahlen": "2027-02-09"
